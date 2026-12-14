@@ -915,6 +915,11 @@
   0%, 100% { border-radius: 55% 45% 60% 40% / 45% 60% 40% 55%; transform: rotate(90deg); }
   50% { border-radius: 40% 60% 42% 58% / 58% 40% 60% 42%; transform: rotate(270deg); }
 }
+@keyframes heroKenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+.hero-kenburns { animation: heroKenburns 6.5s ease-out forwards; }
 .voice-blob-a { animation: voiceBlobA 14s ease-in-out infinite; }
 .voice-blob-b { animation: voiceBlobB 11s ease-in-out infinite; }
 .voice-blob-c { animation: voiceBlobC 17s ease-in-out infinite; }

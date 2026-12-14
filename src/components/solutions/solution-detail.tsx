@@ -79,11 +79,11 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
 
             <div className="relative">
               <div className="rounded-2xl border border-white/10 bg-[#111111]/[0.04] p-3 shadow-[0_50px_100px_-50px_rgba(0,0,0,0.9)] backdrop-blur-sm">
-                <div className="relative overflow-hidden rounded-xl bg-[radial-gradient(circle_at_50%_38%,rgba(191,255,60,0.12),transparent_68%),#0B0B0B]">
+                <div className="relative overflow-hidden rounded-xl bg-[#111111]">
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
-                    className={`h-auto w-full object-contain p-4 ${solution.image.endsWith(".svg") ? "brightness-[0.9] saturate-[0.95]" : ""}`}
+                    className="h-auto w-full object-cover"
                     loading="eager"
                     width={1200}
                     height={700}

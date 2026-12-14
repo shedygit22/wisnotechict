@@ -229,11 +229,11 @@ export default function SolutionsPage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 3) * 70}ms` }}
               >
-                <div className="relative h-52 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[radial-gradient(circle_at_50%_38%,rgba(191,255,60,0.12),transparent_68%),#0B0B0B]">
+                <div className="relative aspect-video overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
-                    className={`h-full w-full p-3 object-contain transition-transform duration-700 group-hover:scale-105 ${solution.image.endsWith(".svg") ? "brightness-[0.85] saturate-[0.92]" : ""}`}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                     width={600}
                     height={350}

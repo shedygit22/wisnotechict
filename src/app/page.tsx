@@ -5,8 +5,7 @@ import { CONTACT_INFO, WHATSAPP_URL, GMAIL_URL, TEL_URL } from "@/types";
 import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
-
-const HERO_IMAGE = "/images/courses/students-collaborating.jpg";
+import { HeroSlider } from "@/components/home/hero-slider";
 
 const TOOLS = [
   "HTML5",
@@ -200,21 +199,12 @@ export default function HomePage() {
     <div className="relative overflow-hidden">
       {/* Hero — full-screen centered, modeled on reference portfolio layout (image only, no video) */}
       <section className="relative overflow-hidden">
-        <div className="absolute inset-0" aria-hidden="true">
-          <img
-            src={HERO_IMAGE}
-            alt=""
-            className="h-full w-full object-cover object-center"
-            loading="eager"
-            width={896}
-            height={1200}
-          />
-          <div className="absolute inset-0 bg-black/60" />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.72)_0%,rgba(5,5,5,0.38)_42%,rgba(5,5,5,0.88)_100%)]" />
-          <div className="absolute inset-0 bg-grid-light opacity-40 [mask-image:radial-gradient(ellipse_75%_60%_at_50%_38%,black,transparent)]" />
-        </div>
+        <HeroSlider />
+        <div className="pointer-events-none absolute inset-0 bg-black/60" aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.72)_0%,rgba(5,5,5,0.38)_42%,rgba(5,5,5,0.88)_100%)]" aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-40 [mask-image:radial-gradient(ellipse_75%_60%_at_50%_38%,black,transparent)]" aria-hidden="true" />
 
-        <div className="container relative z-10 flex min-h-[94vh] flex-col items-center justify-center py-28 text-center">
+        <div className="pointer-events-none container relative z-10 flex min-h-[94vh] flex-col items-center justify-center py-28 text-center">
           <span
             className="hero-animate inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-black/30 px-5 py-2.5 text-[0.68rem] font-bold uppercase tracking-[0.22em] text-white/80 backdrop-blur"
             style={{ animationDelay: "40ms" }}
@@ -247,13 +237,13 @@ export default function HomePage() {
           >
             <Link
               href="/courses"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#BFFF3C]"
+              className="pointer-events-auto inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#BFFF3C]"
             >
               Explore Training
             </Link>
             <Link
               href="/solutions"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/[0.04] px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-white backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-white/60 hover:bg-white/10"
+              className="pointer-events-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/[0.04] px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-white backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-white/60 hover:bg-white/10"
             >
               Build a Solution
             </Link>
@@ -261,7 +251,7 @@ export default function HomePage() {
 
           <a
             href={WHATSAPP_URL}
-            className="hero-animate mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white/70 transition-colors hover:text-[#BFFF3C]"
+            className="hero-animate pointer-events-auto mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white/70 transition-colors hover:text-[#BFFF3C]"
             style={{ animationDelay: "320ms" }}
           >
             <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
