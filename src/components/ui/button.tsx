@@ -28,15 +28,15 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variants: Record<string, string> = {
       primary:
-        "bg-[linear-gradient(135deg,#102A56_0%,#0A1930_100%)] text-white shadow-[0_14px_30px_-18px_rgba(10,25,48,0.8)] hover:shadow-[0_22px_42px_-20px_rgba(10,25,48,0.9)] focus-visible:outline-[#102A56]",
+        "bg-[linear-gradient(135deg,#D4FF4D_0%,#A8E81A_100%)] text-black shadow-[0_14px_30px_-18px_rgba(191,255,60,0.5)] hover:shadow-[0_22px_42px_-20px_rgba(191,255,60,0.55)] focus-visible:outline-[#BFFF3C]",
       accent:
-        "bg-[linear-gradient(135deg,#D8B878_0%,#C9A25B_55%,#A87E34_100%)] text-[#0A1930] shadow-[0_14px_30px_-18px_rgba(168,126,52,0.7)] hover:shadow-[0_22px_42px_-20px_rgba(168,126,52,0.8)] focus-visible:outline-[#A87E34]",
+        "bg-[linear-gradient(135deg,#D9FF7A_0%,#BFFF3C_55%,#8FE000_100%)] text-black shadow-[0_14px_30px_-18px_rgba(143,224,0,0.7)] hover:shadow-[0_22px_42px_-20px_rgba(143,224,0,0.8)] focus-visible:outline-[#8FE000]",
       outline:
-        "bg-white/80 text-[#0A1930] border-2 border-[#E3E8EF] hover:border-[#102A56]/40 hover:bg-white hover:shadow-[0_16px_30px_-24px_rgba(10,25,48,0.55)] focus-visible:outline-[#102A56]",
+        "bg-[#111111]/80 text-[#FAFAFA] border-2 border-[#2A2A2A] hover:border-[#BFFF3C]/40 hover:bg-[#111111] hover:shadow-[0_16px_30px_-24px_rgba(10,25,48,0.55)] focus-visible:outline-[#BFFF3C]",
       whatsapp:
-        "bg-[#0A1930] text-white hover:bg-[#102A56] shadow-[0_14px_30px_-20px_rgba(10,25,48,0.8)] focus-visible:outline-[#102A56]",
+        "bg-[#111111] text-white border border-[#2A2A2A] hover:bg-[#222222] shadow-[0_14px_30px_-20px_rgba(0,0,0,0.8)] focus-visible:outline-[#BFFF3C]",
       ghost:
-        "text-[#0A1930] hover:bg-[#102A56]/[0.06] focus-visible:outline-[#102A56]",
+        "text-[#FAFAFA] hover:bg-[#BFFF3C]/[0.06] focus-visible:outline-[#BFFF3C]",
     };
 
     const sizes: Record<string, string> = {

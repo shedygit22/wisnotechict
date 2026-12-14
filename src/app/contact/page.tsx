@@ -88,7 +88,7 @@ export default function ContactPage() {
             <div data-reveal>
               <p className="eyebrow">Reach us directly</p>
               <h2 className="mt-4">Choose the channel that works for you.</h2>
-              <p className="mt-3 max-w-md leading-relaxed text-[#64748B]">
+              <p className="mt-3 max-w-md leading-relaxed text-[#A3A3A3]">
                 For the quickest response, message us on WhatsApp. For detailed
                 proposals or documentation, email is best.
               </p>
@@ -96,20 +96,20 @@ export default function ContactPage() {
               <div className="mt-7 space-y-3">
                 {CONTACT_METHODS.map((method) => {
                   const content = (
-                    <div className="group flex items-start gap-4 rounded-2xl border border-[#E3E8EF] bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#102A56]/25 hover:shadow-soft">
-                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#102A56]/[0.07] text-[#102A56] transition-colors group-hover:bg-[#102A56] group-hover:text-white">
+                    <div className="group flex items-start gap-4 rounded-2xl border border-[#2A2A2A] bg-[#111111] p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#BFFF3C]/25 hover:shadow-soft">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#BFFF3C]/[0.07] text-[#BFFF3C] transition-colors group-hover:bg-[#BFFF3C] group-hover:text-white">
                         <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={method.icon}></path>
                         </svg>
                       </span>
                       <div className="min-w-0">
-                        <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#A87E34]">
+                        <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#8FE000]">
                           {method.label}
                         </p>
-                        <p className="mt-1 break-words text-sm font-semibold text-[#0A1930]">
+                        <p className="mt-1 break-words text-sm font-semibold text-[#FAFAFA]">
                           {method.value}
                         </p>
-                        <p className="mt-1 text-xs text-[#64748B]">{method.note}</p>
+                        <p className="mt-1 text-xs text-[#A3A3A3]">{method.note}</p>
                       </div>
                     </div>
                   );
@@ -124,7 +124,7 @@ export default function ContactPage() {
                 })}
               </div>
 
-              <div className="mt-6 rounded-2xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 px-5 py-4">
+              <div className="mt-6 rounded-2xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 px-5 py-4">
                 <p className="text-sm leading-relaxed text-[#7A5A22]">
                   <strong className="font-bold">Note:</strong> {BRAND.name} does
                   not publish fixed prices for bespoke software. Projects are
@@ -134,19 +134,19 @@ export default function ContactPage() {
             </div>
 
             <div
-              className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-lift md:p-8"
+              className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-lift md:p-8"
               data-reveal
               style={{ transitionDelay: "80ms" }}
             >
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#A87E34]">
+                  <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#8FE000]">
                     Send a message
                   </p>
-                  <h2 className="mt-2 text-xl font-bold text-[#0A1930]">
+                  <h2 className="mt-2 text-xl font-bold text-[#FAFAFA]">
                     Tell us what you need.
                   </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                     Complete the form and we will open WhatsApp with your message
                     ready to send.
                   </p>
@@ -205,22 +205,22 @@ export default function ContactPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
                   </svg>
                 </Button>
-                <p className="text-xs leading-relaxed text-[#64748B]">
+                <p className="text-xs leading-relaxed text-[#A3A3A3]">
                   Prefer email? Write to{" "}
-                  <a href={GMAIL_URL} className="font-semibold text-[#102A56] hover:underline">
+                  <a href={GMAIL_URL} className="font-semibold text-[#BFFF3C] hover:underline">
                     {CONTACT_INFO.email}
                   </a>
                   . We do not share your details with third parties.
                 </p>
               </form>
 
-              <div className="mt-6 border-t border-[#E3E8EF] pt-5 text-center">
-                <p className="text-sm text-[#64748B]">
+              <div className="mt-6 border-t border-[#2A2A2A] pt-5 text-center">
+                <p className="text-sm text-[#A3A3A3]">
                   Looking to enroll in a course instead?
                 </p>
                 <Link
                   href="/enroll"
-                  className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-[#102A56] hover:text-[#A87E34]"
+                  className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-[#BFFF3C] hover:text-[#8FE000]"
                 >
                   Use the enrollment form
                   <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

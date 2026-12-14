@@ -47,17 +47,17 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
           { value: "3", label: "Delivery formats" },
         ]}
         aside={
-          <div className="relative overflow-hidden rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft md:p-7">
+          <div className="relative overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft md:p-7">
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#A87E34]">
+                <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#8FE000]">
                   Academy snapshot
                 </p>
-                <p className="mt-1 text-lg font-bold text-[#0A1930]">
+                <p className="mt-1 text-lg font-bold text-[#FAFAFA]">
                   Training that fits your schedule.
                 </p>
               </div>
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#102A56]/10 text-[#102A56]">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#BFFF3C]/10 text-[#BFFF3C]">
                 <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M12 6.25v5.25l3.5 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                 </svg>
@@ -71,15 +71,15 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
               ].map(([label, value]) => (
                 <div
                   key={label}
-                  className="flex items-center justify-between gap-4 rounded-xl border border-[#E3E8EF] bg-[#F8FAFC] px-4 py-3"
+                  className="flex items-center justify-between gap-4 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-3"
                 >
-                  <span className="text-sm font-semibold text-[#0A1930]">{label}</span>
-                  <span className="text-xs text-[#64748B]">{value}</span>
+                  <span className="text-sm font-semibold text-[#FAFAFA]">{label}</span>
+                  <span className="text-xs text-[#A3A3A3]">{value}</span>
                 </div>
               ))}
             </div>
-            <div className="mt-6 flex items-center gap-2 rounded-xl bg-[#C9A25B]/10 px-4 py-3 text-xs font-semibold text-[#7A5A22]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#A87E34]" />
+            <div className="mt-6 flex items-center gap-2 rounded-xl bg-[#BFFF3C]/10 px-4 py-3 text-xs font-semibold text-[#7A5A22]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#8FE000]" />
               No guaranteed income or employment claims. Practical skills only.
             </div>
           </div>
@@ -88,15 +88,15 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
 
       <section className="py-14 md:py-20">
         <div className="container">
-          <div className="mb-10 flex flex-col gap-4 border-b border-[#E3E8EF] pb-8" data-reveal>
+          <div className="mb-10 flex flex-col gap-4 border-b border-[#2A2A2A] pb-8" data-reveal>
             <div className="flex flex-wrap gap-2">
               <Link
                 href="/courses"
                 aria-current={!activeCategory ? "page" : undefined}
                 className={`rounded-full px-4 py-2 text-sm font-semibold transition-all ${
                   !activeCategory
-                    ? "bg-[#0A1930] text-white shadow-[0_12px_24px_-18px_rgba(10,25,48,0.8)]"
-                    : "border border-[#E3E8EF] bg-white text-[#475569] hover:border-[#102A56]/35 hover:text-[#102A56]"
+                    ? "bg-[#050505] text-white shadow-[0_12px_24px_-18px_rgba(10,25,48,0.8)]"
+                    : "border border-[#2A2A2A] bg-[#111111] text-[#A3A3A3] hover:border-[#BFFF3C]/35 hover:text-[#BFFF3C]"
                 }`}
               >
                 All Courses
@@ -108,15 +108,15 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
                   aria-current={activeCategory === slug ? "page" : undefined}
                   className={`rounded-full px-4 py-2 text-sm font-semibold transition-all ${
                     activeCategory === slug
-                      ? "bg-[#0A1930] text-white shadow-[0_12px_24px_-18px_rgba(10,25,48,0.8)]"
-                      : "border border-[#E3E8EF] bg-white text-[#475569] hover:border-[#102A56]/35 hover:text-[#102A56]"
+                      ? "bg-[#050505] text-white shadow-[0_12px_24px_-18px_rgba(10,25,48,0.8)]"
+                      : "border border-[#2A2A2A] bg-[#111111] text-[#A3A3A3] hover:border-[#BFFF3C]/35 hover:text-[#BFFF3C]"
                   }`}
                 >
                   {category.label}
                 </Link>
               ))}
             </div>
-            <p className="text-sm text-[#64748B]">
+            <p className="text-sm text-[#A3A3A3]">
               {activeCategory
                 ? `${available.length} course${available.length === 1 ? "" : "s"} in ${COURSE_CATEGORIES[activeCategory].label}.`
                 : "Showing all available courses."}
@@ -134,9 +134,9 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-[#CBD5E1] bg-[#F8FAFC] px-6 py-16 text-center" data-reveal>
+            <div className="rounded-2xl border border-dashed border-[#CBD5E1] bg-[#111111] px-6 py-16 text-center" data-reveal>
               <h2 className="text-xl">No available courses in this category yet.</h2>
-              <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#64748B]">
+              <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#A3A3A3]">
                 This category may be planned or awaiting confirmation. Contact us
                 to register your interest.
               </p>
@@ -152,11 +152,11 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
           )}
 
           {planned.length > 0 && (
-            <div className="mt-16 border-t border-[#E3E8EF] pt-12">
+            <div className="mt-16 border-t border-[#2A2A2A] pt-12">
               <div className="mb-7 max-w-2xl" data-reveal>
                 <p className="eyebrow">Coming soon</p>
                 <h2 className="mt-3">Planned courses</h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                   These courses are planned and awaiting confirmation. Contact us
                   to register your interest and be notified when enrollment opens.
                 </p>
@@ -176,13 +176,13 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
         </div>
       </section>
 
-      <section className="border-t border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
         <div className="container">
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#0A1930_0%,#102A56_60%,#0A1930_100%)] px-6 py-10 text-center text-white shadow-lift md:px-12 md:py-14" data-reveal>
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] px-6 py-10 text-center text-white shadow-lift md:px-12 md:py-14" data-reveal>
             <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
-            <div className="pointer-events-none absolute left-1/2 top-0 h-56 w-[32rem] -translate-x-1/2 rounded-full bg-[#C9A25B]/20 blur-3xl" aria-hidden="true" />
+            <div className="pointer-events-none absolute left-1/2 top-0 h-56 w-[32rem] -translate-x-1/2 rounded-full bg-[#BFFF3C]/20 blur-3xl" aria-hidden="true" />
             <div className="relative mx-auto max-w-2xl">
-              <p className="eyebrow justify-center text-[#D8B878]">Need guidance?</p>
+              <p className="eyebrow justify-center text-[#D9FF7A]">Need guidance?</p>
               <h2 className="mt-4 text-3xl text-white">Not sure which course is right for you?</h2>
               <p className="mt-3 leading-relaxed text-[#CBD5E1]">
                 Tell us about your goals and experience level. We will help you
@@ -198,7 +198,7 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
                   <Button
                     variant="outline"
                     size="lg"
-                    className="border-white/25 bg-white/5 text-white hover:border-white/40 hover:bg-white/10"
+                    className="border-white/25 bg-[#111111]/5 text-white hover:border-white/40 hover:bg-[#111111]/10"
                   >
                     Enroll Now
                   </Button>

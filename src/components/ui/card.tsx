@@ -66,7 +66,7 @@ export const CardTitle = React.forwardRef<HTMLHeadingElement, CardTitleProps>(
     return (
       <h3
         ref={ref}
-        className={`text-[#0A1930] text-xl font-semibold leading-tight mb-2 ${className}`}
+        className={`text-[#FAFAFA] text-xl font-semibold leading-tight mb-2 ${className}`}
         {...props}
       >
         {children}
@@ -90,7 +90,7 @@ export const CardDescription = React.forwardRef<
   return (
     <p
       ref={ref}
-      className={`text-[#344054] leading-relaxed ${className}`}
+      className={`text-[#D4D4D4] leading-relaxed ${className}`}
       {...props}
     >
       {children}

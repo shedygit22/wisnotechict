@@ -212,7 +212,7 @@ export default function HomePage() {
           <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
               <span
-                className="hero-animate inline-flex items-center gap-2.5 rounded-full border border-[#E3E8EF] bg-white/80 px-4 py-2 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-[#102A56] shadow-sm backdrop-blur"
+                className="hero-animate inline-flex items-center gap-2.5 rounded-full border border-[#2A2A2A] bg-[#111111]/80 px-4 py-2 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-[#BFFF3C] shadow-sm backdrop-blur"
                 style={{ animationDelay: "40ms" }}
               >
                 <span className="eyebrow-dot" />
@@ -220,7 +220,7 @@ export default function HomePage() {
               </span>
 
               <h1
-                className="hero-animate mt-6 max-w-2xl text-[2.4rem] leading-[1.05] text-[#0A1930] sm:text-5xl lg:text-[3.9rem]"
+                className="hero-animate mt-6 max-w-2xl text-[2.4rem] leading-[1.05] text-[#FAFAFA] sm:text-5xl lg:text-[3.9rem]"
                 style={{ animationDelay: "120ms" }}
               >
                 Technology skills and{" "}
@@ -229,7 +229,7 @@ export default function HomePage() {
               </h1>
 
               <p
-                className="hero-animate mt-6 max-w-xl text-lg leading-relaxed text-[#475569]"
+                className="hero-animate mt-6 max-w-xl text-lg leading-relaxed text-[#A3A3A3]"
                 style={{ animationDelay: "200ms" }}
               >
                 Wisnotech equips individuals with practical digital skills and
@@ -256,7 +256,7 @@ export default function HomePage() {
                 </Link>
                 <a
                   href={WHATSAPP_URL}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-[#102A56] transition-colors hover:bg-white/70 sm:w-auto sm:justify-start"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-[#BFFF3C] transition-colors hover:bg-[#111111]/70 sm:w-auto sm:justify-start"
                 >
                   <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M12 12a5.855 5.855 0 01-5.855-5.855H14m0 0v1.5m0 0a5.855 5.855 0 015.855 5.855H18m0 0v1.5m0 0a5.855 5.855 0 01-5.855 5.855h-1.5m0 0a5.855 5.855 0 01-5.855-5.855V12m0 0h-1.5m0 0a5.855 5.855 0 015.855-5.855h1.5m0 0a5.855 5.855 0 01-5.855 5.855V12z"></path>
@@ -266,7 +266,7 @@ export default function HomePage() {
               </div>
 
               <div
-                className="hero-animate mt-10 grid max-w-lg grid-cols-3 gap-5 border-t border-[#E3E8EF] pt-6"
+                className="hero-animate mt-10 grid max-w-lg grid-cols-3 gap-5 border-t border-[#2A2A2A] pt-6"
                 style={{ animationDelay: "360ms" }}
               >
                 {[
@@ -275,10 +275,10 @@ export default function HomePage() {
                   { value: "7", label: "Solution areas" },
                 ].map((stat) => (
                   <div key={stat.label}>
-                    <p className="font-display text-2xl font-bold text-[#0A1930]">
+                    <p className="font-display text-2xl font-bold text-[#FAFAFA]">
                       {stat.value}
                     </p>
-                    <p className="mt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#64748B]">
+                    <p className="mt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#A3A3A3]">
                       {stat.label}
                     </p>
                   </div>
@@ -291,7 +291,7 @@ export default function HomePage() {
               style={{ animationDelay: "260ms" }}
             >
               <div
-                className="absolute -inset-5 rounded-[2.2rem] bg-[radial-gradient(circle_at_40%_20%,rgba(201,162,91,0.3),transparent_55%),radial-gradient(circle_at_80%_80%,rgba(16,42,86,0.28),transparent_55%)] blur-2xl"
+                className="absolute -inset-5 rounded-[2.2rem] bg-[radial-gradient(circle_at_40%_20%,rgba(191,255,60,0.3),transparent_55%),radial-gradient(circle_at_80%_80%,rgba(16,42,86,0.28),transparent_55%)] blur-2xl"
                 aria-hidden="true"
               />
               <TiltCard className="relative">
@@ -314,8 +314,8 @@ export default function HomePage() {
                         Practical, project-based training
                       </p>
                     </div>
-                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/25 bg-white/15 px-3 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#D8B878]" />
+                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/25 bg-[#111111]/15 px-3 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#D9FF7A]" />
                       Now enrolling
                     </span>
                   </div>
@@ -323,14 +323,14 @@ export default function HomePage() {
               </TiltCard>
 
               <div className="floating-chip absolute -left-4 top-8 hidden items-center gap-2.5 rounded-xl px-4 py-3 md:flex">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#102A56] text-white">
+                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#BFFF3C] text-black">
                   <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path>
                   </svg>
                 </span>
                 <div>
-                  <p className="text-xs font-bold text-[#0A1930]">Learn by building</p>
-                  <p className="text-[0.65rem] text-[#64748B]">Real projects, real portfolios</p>
+                  <p className="text-xs font-bold text-[#FAFAFA]">Learn by building</p>
+                  <p className="text-[0.65rem] text-[#A3A3A3]">Real projects, real portfolios</p>
                 </div>
               </div>
 
@@ -338,15 +338,15 @@ export default function HomePage() {
                 className="floating-chip absolute -right-3 bottom-24 hidden items-center gap-2.5 rounded-xl px-4 py-3 md:flex"
                 style={{ animationDelay: "-3s" }}
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#C9A25B]/15 text-[#A87E34]">
+                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#BFFF3C]/15 text-[#8FE000]">
                   <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path>
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                   </svg>
                 </span>
                 <div>
-                  <p className="text-xs font-bold text-[#0A1930]">Uromi · Online · Hybrid</p>
-                  <p className="text-[0.65rem] text-[#64748B]">Flexible training formats</p>
+                  <p className="text-xs font-bold text-[#FAFAFA]">Uromi · Online · Hybrid</p>
+                  <p className="text-[0.65rem] text-[#A3A3A3]">Flexible training formats</p>
                 </div>
               </div>
             </div>
@@ -355,9 +355,9 @@ export default function HomePage() {
       </section>
 
       {/* Tools marquee */}
-      <section className="border-y border-[#E3E8EF] bg-white/80 py-5">
+      <section className="border-y border-[#2A2A2A] bg-[#111111]/80 py-5">
         <div className="container flex flex-col gap-4 md:flex-row md:items-center">
-          <p className="shrink-0 text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#64748B]">
+          <p className="shrink-0 text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#A3A3A3]">
             Tools & technologies
           </p>
           <div className="marquee flex-1">
@@ -365,10 +365,10 @@ export default function HomePage() {
               {[...TOOLS, ...TOOLS].map((tool, index) => (
                 <span
                   key={`${tool}-${index}`}
-                  className="whitespace-nowrap text-sm font-semibold text-[#475569]"
+                  className="whitespace-nowrap text-sm font-semibold text-[#A3A3A3]"
                 >
                   {tool}
-                  <span className="ml-12 text-[#C9A25B]">·</span>
+                  <span className="ml-12 text-[#BFFF3C]">·</span>
                 </span>
               ))}
             </div>
@@ -398,13 +398,13 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 3) * 70}ms` }}
               >
-                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 text-[#A87E34] transition-transform duration-300 group-hover:-translate-y-0.5">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 text-[#8FE000] transition-transform duration-300 group-hover:-translate-y-0.5">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.7" d={item.icon}></path>
                   </svg>
                 </div>
-                <h3 className="text-lg font-semibold text-[#0A1930]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#475569]">{item.desc}</p>
+                <h3 className="text-lg font-semibold text-[#FAFAFA]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">{item.desc}</p>
               </Card>
             ))}
           </div>
@@ -412,7 +412,7 @@ export default function HomePage() {
       </section>
 
       {/* Two journeys */}
-      <section className="relative overflow-hidden border-y border-[#E3E8EF] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="relative overflow-hidden border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
         <div className="pointer-events-none absolute inset-0 bg-grid opacity-40" aria-hidden="true" />
         <div className="container relative">
           <div className="section-header" data-reveal>
@@ -426,13 +426,13 @@ export default function HomePage() {
 
           <div className="grid gap-6 lg:grid-cols-2">
             <div
-              className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#E3E8EF] bg-white p-8 shadow-soft md:p-10"
+              className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#111111] p-8 shadow-soft md:p-10"
               data-reveal
             >
-              <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#C9A25B]/10 blur-2xl" />
+              <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#BFFF3C]/10 blur-2xl" />
               <span className="badge w-fit">For learners</span>
-              <h3 className="mt-5 text-2xl font-bold text-[#0A1930]">Learn a Digital Skill</h3>
-              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#475569]">
+              <h3 className="mt-5 text-2xl font-bold text-[#FAFAFA]">Learn a Digital Skill</h3>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#A3A3A3]">
                 Choose from practical, project-based courses in web development,
                 graphic design, UI/UX, video editing, AI content creation,
                 digital marketing, software development, and more.
@@ -445,8 +445,8 @@ export default function HomePage() {
                   "Student support and feedback",
                   "Transparent pricing",
                 ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#334155]">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#102A56]/10 text-[#102A56]">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#D4D4D4]">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#BFFF3C]/10 text-[#BFFF3C]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
@@ -462,13 +462,13 @@ export default function HomePage() {
             </div>
 
             <div
-              className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#0A1930_0%,#102A56_55%,#0A1930_100%)] p-8 text-white shadow-lift md:p-10"
+              className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_55%,#050505_100%)] p-8 text-white shadow-lift md:p-10"
               data-reveal
               style={{ transitionDelay: "80ms" }}
             >
               <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-60" aria-hidden="true" />
-              <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#C9A25B]/20 blur-3xl" aria-hidden="true" />
-              <span className="relative inline-flex w-fit items-center gap-2 rounded-full border border-[#C9A25B]/30 bg-[#C9A25B]/10 px-3 py-1.5 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-[#E6C988]">
+              <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#BFFF3C]/20 blur-3xl" aria-hidden="true" />
+              <span className="relative inline-flex w-fit items-center gap-2 rounded-full border border-[#BFFF3C]/30 bg-[#BFFF3C]/10 px-3 py-1.5 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-[#E6C988]">
                 For organizations
               </span>
               <h3 className="relative mt-5 text-2xl font-bold text-white">Build a Business Solution</h3>
@@ -486,7 +486,7 @@ export default function HomePage() {
                   "AI assistants and AI-powered customer service",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm text-[#CBD5E1]">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#D8B878]">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#111111]/10 text-[#D9FF7A]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
@@ -513,13 +513,13 @@ export default function HomePage() {
             <div>
               <p className="eyebrow">Featured training</p>
               <h2 className="mt-4 max-w-xl">Practical programs that build real capability.</h2>
-              <p className="mt-3 max-w-xl text-[#64748B]">
+              <p className="mt-3 max-w-xl text-[#A3A3A3]">
                 Project-based courses designed around the work you want to do.
               </p>
             </div>
             <Link
               href="/courses"
-              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#102A56] transition-colors hover:text-[#A87E34]"
+              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#BFFF3C] transition-colors hover:text-[#8FE000]"
             >
               View all courses
               <svg className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -537,7 +537,7 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 4) * 60}ms` }}
               >
-                <div className="relative h-40 overflow-hidden rounded-xl bg-[#F5F7FA]">
+                <div className="relative h-40 overflow-hidden rounded-xl bg-[#111111]">
                   <img
                     src={course.image}
                     alt={course.imageAlt}
@@ -546,22 +546,22 @@ export default function HomePage() {
                     width={400}
                     height={250}
                   />
-                  <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-[#102A56] backdrop-blur">
+                  <span className="absolute left-3 top-3 rounded-full bg-[#111111]/90 px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-[#BFFF3C] backdrop-blur">
                     {course.status === "available" ? "Available" : "Planned"}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-2 pt-4">
-                  <h3 className="text-base font-bold leading-snug text-[#0A1930]">{course.name}</h3>
-                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#64748B]">
+                  <h3 className="text-base font-bold leading-snug text-[#FAFAFA]">{course.name}</h3>
+                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#A3A3A3]">
                     {course.shortDescription}
                   </p>
-                  <div className="mt-4 flex items-center justify-between border-t border-[#E3E8EF] pt-3">
-                    <span className="text-sm font-bold text-[#0A1930]">
+                  <div className="mt-4 flex items-center justify-between border-t border-[#2A2A2A] pt-3">
+                    <span className="text-sm font-bold text-[#FAFAFA]">
                       {course.baseFee ? formatNaira(course.baseFee) : "Request details"}
                     </span>
                     <Link
                       href={`/courses/${course.slug}`}
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]"
                     >
                       View
                       <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -577,7 +577,7 @@ export default function HomePage() {
       </section>
 
       {/* Business solutions */}
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">For organizations</p>
@@ -597,26 +597,26 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 3) * 70}ms` }}
               >
-                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#102A56]/15 bg-[#102A56]/[0.06] text-[#102A56] transition-transform duration-300 group-hover:-translate-y-0.5">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#BFFF3C]/15 bg-[#BFFF3C]/[0.06] text-[#BFFF3C] transition-transform duration-300 group-hover:-translate-y-0.5">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.7" d={item.icon}></path>
                   </svg>
                 </div>
-                <h3 className="text-lg font-semibold text-[#0A1930]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#475569]">{item.desc}</p>
-                <div className="mt-5 space-y-3 border-t border-[#E3E8EF] pt-4">
+                <h3 className="text-lg font-semibold text-[#FAFAFA]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">{item.desc}</p>
+                <div className="mt-5 space-y-3 border-t border-[#2A2A2A] pt-4">
                   <div>
-                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#A87E34]">Problem</p>
-                    <p className="mt-1 text-xs leading-relaxed text-[#64748B]">{item.problem}</p>
+                    <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#8FE000]">Problem</p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#A3A3A3]">{item.problem}</p>
                   </div>
                   <div>
                     <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#0F766E]">Value</p>
-                    <p className="mt-1 text-xs leading-relaxed text-[#64748B]">{item.value}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#A3A3A3]">{item.value}</p>
                   </div>
                 </div>
                 <Link
                   href={item.href}
-                  className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]"
+                  className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]"
                 >
                   Explore solution
                   <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -642,29 +642,29 @@ export default function HomePage() {
           </div>
 
           <div className="grid gap-6 lg:grid-cols-2">
-            <div className="rounded-2xl border border-[#E3E8EF] bg-white p-7 shadow-soft md:p-9" data-reveal>
+            <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-7 shadow-soft md:p-9" data-reveal>
               <div className="mb-7 flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#102A56]/10 text-[#102A56]">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#BFFF3C]/10 text-[#BFFF3C]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M12 6.25v5.25l3.5 2M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                   </svg>
                 </span>
                 <div>
-                  <h3 className="text-xl font-bold text-[#0A1930]">How Training Works</h3>
-                  <p className="text-xs text-[#64748B]">A simple, guided enrollment process</p>
+                  <h3 className="text-xl font-bold text-[#FAFAFA]">How Training Works</h3>
+                  <p className="text-xs text-[#A3A3A3]">A simple, guided enrollment process</p>
                 </div>
               </div>
               <div className="timeline space-y-5">
                 {TRAINING_STEPS.map((step, index) => (
                   <div key={step} className="timeline-step">
                     <span className="timeline-marker">{index + 1}</span>
-                    <p className="text-sm leading-relaxed text-[#334155]">{step}</p>
+                    <p className="text-sm leading-relaxed text-[#D4D4D4]">{step}</p>
                   </div>
                 ))}
               </div>
               <Link
                 href="/courses"
-                className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#102A56] transition-colors hover:text-[#A87E34]"
+                className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#BFFF3C] transition-colors hover:text-[#8FE000]"
               >
                 Browse courses
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -674,13 +674,13 @@ export default function HomePage() {
             </div>
 
             <div
-              className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#0A1930_0%,#102A56_60%,#0A1930_100%)] p-7 text-white shadow-lift md:p-9"
+              className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] p-7 text-white shadow-lift md:p-9"
               data-reveal
               style={{ transitionDelay: "80ms" }}
             >
               <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
               <div className="relative mb-7 flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C9A25B]/15 text-[#D8B878]">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#BFFF3C]/15 text-[#D9FF7A]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                   </svg>
@@ -700,7 +700,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/contact"
-                className="relative mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D8B878] transition-colors hover:text-white"
+                className="relative mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D9FF7A] transition-colors hover:text-white"
               >
                 Start a conversation
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -713,7 +713,7 @@ export default function HomePage() {
       </section>
 
       {/* Practical learning */}
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
         <div className="container">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="relative order-2 lg:order-1" data-reveal>
@@ -727,7 +727,7 @@ export default function HomePage() {
                   height={1200}
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(7,17,31,0.55)_100%)]" />
-                <div className="absolute inset-x-5 bottom-5 rounded-xl border border-white/20 bg-white/10 px-5 py-4 backdrop-blur-md">
+                <div className="absolute inset-x-5 bottom-5 rounded-xl border border-white/20 bg-[#111111]/10 px-5 py-4 backdrop-blur-md">
                   <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-white/65">
                     Portfolio-first learning
                   </p>
@@ -738,14 +738,14 @@ export default function HomePage() {
               </div>
               <div className="floating-chip absolute -right-4 -top-5 hidden items-center gap-2 rounded-xl px-4 py-3 md:flex">
                 <span className="h-2 w-2 rounded-full bg-[#0F766E]" />
-                <span className="text-xs font-bold text-[#0A1930]">Guided projects in every course</span>
+                <span className="text-xs font-bold text-[#FAFAFA]">Guided projects in every course</span>
               </div>
             </div>
 
             <div className="order-1 lg:order-2" data-reveal>
               <p className="eyebrow">Practical learning</p>
               <h2 className="mt-4">Practice over theory. Results over promises.</h2>
-              <p className="mt-4 leading-relaxed text-[#475569]">
+              <p className="mt-4 leading-relaxed text-[#A3A3A3]">
                 Every Wisnotech course emphasizes hands-on practice. Students
                 build real projects, solve actual problems, and graduate with a
                 portfolio of work they can show employers and clients.
@@ -757,7 +757,7 @@ export default function HomePage() {
                   "Problem-solving focused curriculum",
                   "Real-world applications, not just theory",
                 ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 rounded-xl border border-[#E3E8EF] bg-white/70 px-4 py-3 text-sm text-[#334155]">
+                  <li key={item} className="flex items-start gap-3 rounded-xl border border-[#2A2A2A] bg-[#111111]/70 px-4 py-3 text-sm text-[#D4D4D4]">
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0F766E]/10 text-[#0F766E]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
@@ -784,14 +784,14 @@ export default function HomePage() {
             <div>
               <p className="eyebrow">Selected work</p>
               <h2 className="mt-4 max-w-xl">Demonstrations of what we build.</h2>
-              <p className="mt-3 max-w-xl text-[#64748B]">
+              <p className="mt-3 max-w-xl text-[#A3A3A3]">
                 We publish only verified project demonstrations. Demonstration
                 projects are clearly labeled.
               </p>
             </div>
             <Link
               href="/projects"
-              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#102A56] transition-colors hover:text-[#A87E34]"
+              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#BFFF3C] transition-colors hover:text-[#8FE000]"
             >
               View all projects
               <svg className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -809,7 +809,7 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${idx * 70}ms` }}
               >
-                <div className="relative h-44 overflow-hidden rounded-xl border border-[#E3E8EF] bg-[#F5F7FA]">
+                <div className="relative h-44 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
                   <img
                     src={item.image}
                     alt={item.imageAlt}
@@ -818,14 +818,14 @@ export default function HomePage() {
                     width={600}
                     height={350}
                   />
-                  <span className="absolute left-3 top-3 rounded-full bg-[#0A1930]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
+                  <span className="absolute left-3 top-3 rounded-full bg-[#050505]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
                     {item.type}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-2 pt-4">
-                  <h3 className="text-lg font-semibold text-[#0A1930]">{item.title}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#64748B]">{item.desc}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]">
+                  <h3 className="text-lg font-semibold text-[#FAFAFA]">{item.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#A3A3A3]">{item.desc}</p>
+                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]">
                     Demonstration project
                     <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
@@ -839,7 +839,7 @@ export default function HomePage() {
       </section>
 
       {/* What to expect */}
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">What to expect</p>
@@ -858,13 +858,13 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${idx * 70}ms` }}
               >
-                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 text-[#A87E34]">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 text-[#8FE000]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.7" d={item.icon}></path>
                   </svg>
                 </div>
-                <h3 className="text-lg font-semibold text-[#0A1930]">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#475569]">{item.desc}</p>
+                <h3 className="text-lg font-semibold text-[#FAFAFA]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">{item.desc}</p>
               </Card>
             ))}
           </div>
@@ -878,20 +878,20 @@ export default function HomePage() {
             <div data-reveal>
               <p className="eyebrow">FAQ</p>
               <h2 className="mt-4">Questions, answered.</h2>
-              <p className="mt-4 max-w-md leading-relaxed text-[#64748B]">
+              <p className="mt-4 max-w-md leading-relaxed text-[#A3A3A3]">
                 Quick answers about courses, pricing, location, and working with
                 our team.
               </p>
-              <div className="mt-8 rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft">
-                <p className="text-sm font-semibold text-[#0A1930]">
+              <div className="mt-8 rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft">
+                <p className="text-sm font-semibold text-[#FAFAFA]">
                   Still have a question?
                 </p>
-                <p className="mt-1 text-sm text-[#64748B]">
+                <p className="mt-1 text-sm text-[#A3A3A3]">
                   Speak directly with our team on WhatsApp.
                 </p>
                 <a
                   href={WHATSAPP_URL}
-                  className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#0A1930] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#102A56]"
+                  className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[#050505] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#BFFF3C]"
                 >
                   Chat with us
                   <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -908,12 +908,12 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA */}
-      <section className="relative overflow-hidden bg-[#07111F] py-20 md:py-28">
+      <section className="relative overflow-hidden bg-[#050505] py-20 md:py-28">
         <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
-        <div className="pointer-events-none absolute left-1/2 top-0 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(201,162,91,0.18),transparent_68%)] blur-2xl" aria-hidden="true" />
+        <div className="pointer-events-none absolute left-1/2 top-0 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(191,255,60,0.18),transparent_68%)] blur-2xl" aria-hidden="true" />
         <div className="container relative">
           <div className="mx-auto max-w-3xl text-center" data-reveal>
-            <p className="eyebrow justify-center text-[#D8B878]">Ready when you are</p>
+            <p className="eyebrow justify-center text-[#D9FF7A]">Ready when you are</p>
             <h2 className="mt-5 text-3xl text-white md:text-[2.8rem]">
               Build your next digital advantage with us.
             </h2>
@@ -931,7 +931,7 @@ export default function HomePage() {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="border-white/25 bg-white/5 text-white hover:border-white/40 hover:bg-white/10"
+                  className="border-white/25 bg-[#111111]/5 text-white hover:border-white/40 hover:bg-[#111111]/10"
                 >
                   Discuss a Business Project
                 </Button>
@@ -941,11 +941,11 @@ export default function HomePage() {
               <a href={TEL_URL} className="transition-colors hover:text-white">
                 {CONTACT_INFO.phone}
               </a>
-              <span className="h-1 w-1 rounded-full bg-white/25" />
+              <span className="h-1 w-1 rounded-full bg-[#111111]/25" />
               <a href={WHATSAPP_URL} className="transition-colors hover:text-white">
                 {CONTACT_INFO.whatsapp}
               </a>
-              <span className="h-1 w-1 rounded-full bg-white/25" />
+              <span className="h-1 w-1 rounded-full bg-[#111111]/25" />
               <a href={GMAIL_URL} className="transition-colors hover:text-white">
                 {CONTACT_INFO.email}
               </a>

@@ -56,7 +56,7 @@ export function PageHero({
         >
           <div className={centered ? "mx-auto max-w-3xl" : ""}>
             <span
-              className={`hero-animate inline-flex items-center gap-2.5 rounded-full border border-[#E3E8EF] bg-white/80 px-4 py-2 text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[#102A56] shadow-sm backdrop-blur ${
+              className={`hero-animate inline-flex items-center gap-2.5 rounded-full border border-[#2A2A2A] bg-[#111111]/80 px-4 py-2 text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[#BFFF3C] shadow-sm backdrop-blur ${
                 centered ? "justify-center" : ""
               }`}
             >
@@ -65,14 +65,14 @@ export function PageHero({
             </span>
 
             <h1
-              className="hero-animate mt-5 text-[2.3rem] leading-[1.06] text-[#0A1930] sm:text-5xl lg:text-[3.5rem]"
+              className="hero-animate mt-5 text-[2.3rem] leading-[1.06] text-[#FAFAFA] sm:text-5xl lg:text-[3.5rem]"
               style={{ animationDelay: "100ms" }}
             >
               {title}
             </h1>
 
             <p
-              className={`hero-animate mt-5 text-lg leading-relaxed text-[#475569] ${
+              className={`hero-animate mt-5 text-lg leading-relaxed text-[#A3A3A3] ${
                 centered ? "mx-auto max-w-2xl" : "max-w-2xl"
               }`}
               style={{ animationDelay: "180ms" }}
@@ -109,17 +109,17 @@ export function PageHero({
 
             {stats && stats.length > 0 && (
               <div
-                className={`hero-animate mt-9 grid max-w-lg gap-5 border-t border-[#E3E8EF] pt-6 ${
+                className={`hero-animate mt-9 grid max-w-lg gap-5 border-t border-[#2A2A2A] pt-6 ${
                   centered ? "mx-auto grid-cols-3 text-center" : "grid-cols-3"
                 }`}
                 style={{ animationDelay: "340ms" }}
               >
                 {stats.map((stat) => (
                   <div key={stat.label}>
-                    <p className="font-display text-2xl font-bold text-[#0A1930]">
+                    <p className="font-display text-2xl font-bold text-[#FAFAFA]">
                       {stat.value}
                     </p>
-                    <p className="mt-0.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[#64748B]">
+                    <p className="mt-0.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[#A3A3A3]">
                       {stat.label}
                     </p>
                   </div>

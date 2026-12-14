@@ -19,7 +19,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
         const panelId = `${baseId}-faq-panel-${idx}`;
 
         return (
-          <div key={faq.q} className="border border-[#E3E8EF] rounded-lg">
+          <div key={faq.q} className="border border-[#2A2A2A] rounded-lg">
             <h3>
               <button
                 type="button"
@@ -27,7 +27,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className="w-full flex justify-between items-center gap-4 px-5 py-4 text-left text-lg font-semibold text-[#0A1930] hover:text-[#102A56] transition-colors"
+                className="w-full flex justify-between items-center gap-4 px-5 py-4 text-left text-lg font-semibold text-[#FAFAFA] hover:text-[#BFFF3C] transition-colors"
               >
                 <span>{faq.q}</span>
                 <svg
@@ -46,7 +46,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               role="region"
               aria-labelledby={buttonId}
               hidden={!isOpen}
-              className="px-5 pb-5 text-sm text-[#344054] leading-relaxed"
+              className="px-5 pb-5 text-sm text-[#D4D4D4] leading-relaxed"
             >
               {faq.a}
             </div>

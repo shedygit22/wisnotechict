@@ -16,7 +16,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         {label && (
           <label
             htmlFor={inputId}
-            className="block text-sm font-semibold text-[#0A1930] mb-1.5"
+            className="block text-sm font-semibold text-[#FAFAFA] mb-1.5"
           >
             {label}
           </label>
@@ -24,7 +24,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         <input
           ref={ref}
           id={inputId}
-          className={`w-full px-4 py-3 text-base font-normal text-[#344054] bg-white border border-[#E3E8EF] rounded-md transition-all duration-200 focus:border-[#102A56] focus:outline-none focus:ring-1 focus:ring-[#102A56]/20 ${
+          className={`w-full px-4 py-3 text-base font-normal text-[#D4D4D4] bg-[#111111] border border-[#2A2A2A] rounded-md transition-all duration-200 focus:border-[#BFFF3C] focus:outline-none focus:ring-1 focus:ring-[#BFFF3C]/20 ${
             error ? "border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500/20" : ""
           } ${className}`}
           {...(error ? { "aria-invalid": true } : {})}
@@ -34,7 +34,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
           <p className="mt-1.5 text-xs text-red-500">{error}</p>
         )}
         {helper && !error && (
-          <p className="mt-1.5 text-xs text-[#64748B]">{helper}</p>
+          <p className="mt-1.5 text-xs text-[#A3A3A3]">{helper}</p>
         )}
       </div>
     );
@@ -60,7 +60,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
         {label && (
           <label
             htmlFor={textareaId}
-            className="block text-sm font-semibold text-[#0A1930] mb-1.5"
+            className="block text-sm font-semibold text-[#FAFAFA] mb-1.5"
           >
             {label}
           </label>
@@ -69,7 +69,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
           ref={ref}
           id={textareaId}
           rows={rows}
-          className={`w-full px-4 py-3 text-base font-normal text-[#344054] bg-white border border-[#E3E8EF] rounded-md transition-all duration-200 focus:border-[#102A56] focus:outline-none focus:ring-1 focus:ring-[#102A56]/20 ${
+          className={`w-full px-4 py-3 text-base font-normal text-[#D4D4D4] bg-[#111111] border border-[#2A2A2A] rounded-md transition-all duration-200 focus:border-[#BFFF3C] focus:outline-none focus:ring-1 focus:ring-[#BFFF3C]/20 ${
             error ? "border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500/20" : ""
           } ${className}`}
           {...(error ? { "aria-invalid": true } : {})}
@@ -79,7 +79,7 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
           <p className="mt-1.5 text-xs text-red-500">{error}</p>
         )}
         {helper && !error && (
-          <p className="mt-1.5 text-xs text-[#64748B]">{helper}</p>
+          <p className="mt-1.5 text-xs text-[#A3A3A3]">{helper}</p>
         )}
       </div>
     );
@@ -105,7 +105,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
         {label && (
           <label
             htmlFor={selectId}
-            className="block text-sm font-semibold text-[#0A1930] mb-1.5"
+            className="block text-sm font-semibold text-[#FAFAFA] mb-1.5"
           >
             {label}
           </label>
@@ -113,7 +113,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
         <select
           ref={ref}
           id={selectId}
-          className={`w-full px-4 py-3 text-base font-normal text-[#344054] bg-white border border-[#E3E8EF] rounded-md transition-all duration-200 focus:border-[#102A56] focus:outline-none focus:ring-1 focus:ring-[#102A56]/20 cursor-pointer ${
+          className={`w-full px-4 py-3 text-base font-normal text-[#D4D4D4] bg-[#111111] border border-[#2A2A2A] rounded-md transition-all duration-200 focus:border-[#BFFF3C] focus:outline-none focus:ring-1 focus:ring-[#BFFF3C]/20 cursor-pointer ${
             error ? "border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500/20" : ""
           } ${className}`}
           {...(error ? { "aria-invalid": true } : {})}
@@ -129,7 +129,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
           <p className="mt-1.5 text-xs text-red-500">{error}</p>
         )}
         {helper && !error && (
-          <p className="mt-1.5 text-xs text-[#64748B]">{helper}</p>
+          <p className="mt-1.5 text-xs text-[#A3A3A3]">{helper}</p>
         )}
       </div>
     );

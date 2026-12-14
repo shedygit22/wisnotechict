@@ -11,12 +11,12 @@ export interface LogoProps {
 
 export const Logo = React.forwardRef<HTMLSpanElement, LogoProps>(
   ({ className = "", inverted = false, href, ...props }, ref) => {
-    const textColor = inverted ? "text-white" : "text-black";
+    const textColor = "text-white";
 
     const renderLogo = () => (
       <>
         <img
-          src={inverted ? "/images/brand-logo.png" : "/images/brand-logo-navy.png"}
+          src="/images/brand-logo.png"
           alt="Wisnotech logo"
           className="h-8 w-auto"
           width={444}

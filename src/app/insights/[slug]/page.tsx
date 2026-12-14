@@ -83,31 +83,31 @@ export default async function InsightArticlePage({ params }: { params: { slug: s
         />
         <div className="hero-orb -right-24 top-0 h-72 w-72" aria-hidden="true" />
         <div className="container relative z-10">
-          <nav className="mb-8 text-xs text-[#64748B]" aria-label="Breadcrumb">
+          <nav className="mb-8 text-xs text-[#A3A3A3]" aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="transition-colors hover:text-[#102A56]">
+                <Link href="/" className="transition-colors hover:text-[#BFFF3C]">
                   Home
                 </Link>
               </li>
               <li aria-hidden="true" className="text-[#CBD5E1]">/</li>
               <li>
-                <Link href="/insights" className="transition-colors hover:text-[#102A56]">
+                <Link href="/insights" className="transition-colors hover:text-[#BFFF3C]">
                   Insights
                 </Link>
               </li>
               <li aria-hidden="true" className="text-[#CBD5E1]">/</li>
-              <li className="line-clamp-1 text-[#0A1930]">{article.title}</li>
+              <li className="line-clamp-1 text-[#FAFAFA]">{article.title}</li>
             </ol>
           </nav>
 
-          <span className="rounded-full border border-[#E3E8EF] bg-white/80 px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#102A56] shadow-sm">
+          <span className="rounded-full border border-[#2A2A2A] bg-[#111111]/80 px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#BFFF3C] shadow-sm">
             {article.category}
           </span>
-          <h1 className="mt-5 max-w-4xl text-[2.4rem] leading-[1.04] text-[#0A1930] sm:text-5xl lg:text-[3.4rem]">
+          <h1 className="mt-5 max-w-4xl text-[2.4rem] leading-[1.04] text-[#FAFAFA] sm:text-5xl lg:text-[3.4rem]">
             {article.title}
           </h1>
-          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#E3E8EF] pt-5 text-sm text-[#64748B]">
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#2A2A2A] pt-5 text-sm text-[#A3A3A3]">
             <span>{article.date}</span>
             <span aria-hidden="true" className="h-1 w-1 rounded-full bg-[#CBD5E1]" />
             <span>{article.readTime}</span>
@@ -126,10 +126,10 @@ export default async function InsightArticlePage({ params }: { params: { slug: s
                 dangerouslySetInnerHTML={{ __html: article.content }}
               />
 
-              <div className="mt-10 max-w-3xl rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft md:p-8" data-reveal>
+              <div className="mt-10 max-w-3xl rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft md:p-8" data-reveal>
                 <p className="eyebrow">Keep learning</p>
                 <h2 className="mt-3">Build practical skills with Wisnotech.</h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                   Explore project-based training at Wisnotech Academy or speak
                   with our team about a solution for your organization.
                 </p>
@@ -145,22 +145,22 @@ export default async function InsightArticlePage({ params }: { params: { slug: s
             </article>
 
             <aside className="space-y-5 lg:sticky lg:top-28">
-              <div className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft">
+              <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft">
                 <p className="eyebrow">More insights</p>
                 <div className="mt-4 space-y-4">
                   {related.map(([relatedSlug, relatedArticle]) => (
                     <Link
                       key={relatedSlug}
                       href={`/insights/${relatedSlug}`}
-                      className="group block border-b border-[#E3E8EF] pb-4 last:border-0 last:pb-0"
+                      className="group block border-b border-[#2A2A2A] pb-4 last:border-0 last:pb-0"
                     >
-                      <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-[#A87E34]">
+                      <p className="text-[0.62rem] font-bold uppercase tracking-[0.12em] text-[#8FE000]">
                         {relatedArticle.category}
                       </p>
-                      <p className="mt-1.5 text-sm font-semibold leading-snug text-[#0A1930] transition-colors group-hover:text-[#102A56]">
+                      <p className="mt-1.5 text-sm font-semibold leading-snug text-[#FAFAFA] transition-colors group-hover:text-[#BFFF3C]">
                         {relatedArticle.title}
                       </p>
-                      <p className="mt-1.5 text-xs text-[#64748B]">
+                      <p className="mt-1.5 text-xs text-[#A3A3A3]">
                         {relatedArticle.readTime}
                       </p>
                     </Link>
@@ -168,8 +168,8 @@ export default async function InsightArticlePage({ params }: { params: { slug: s
                 </div>
               </div>
 
-              <div className="rounded-2xl bg-[#0A1930] p-6 text-white shadow-lift">
-                <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#D8B878]">
+              <div className="rounded-2xl bg-[#050505] p-6 text-white shadow-lift">
+                <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#D9FF7A]">
                   Need guidance?
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">

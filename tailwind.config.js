@@ -9,15 +9,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        navy: "#102A56",
-        "deep-navy": "#0A1930",
-        ink: "#07111F",
-        accent: "#C9A25B",
-        "accent-strong": "#A87E34",
-        "light-bg": "#F5F7FA",
-        "body-text": "#344054",
-        "subtle-border": "#E3E8EF",
-        muted: "#64748B",
+        navy: "#BFFF3C",
+        "deep-navy": "#050505",
+        ink: "#050505",
+        accent: "#BFFF3C",
+        "accent-strong": "#8FE000",
+        "light-bg": "#0A0A0A",
+        "body-text": "#D4D4D4",
+        "subtle-border": "#262626",
+        muted: "#A3A3A3",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],

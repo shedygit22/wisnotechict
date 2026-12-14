@@ -4,19 +4,19 @@
 
 @layer base {
   :root {
-    --ink: 7 17 31;
-    --deep-navy: 10 25 48;
-    --navy: 16 42 86;
-    --navy-light: 30 64 124;
-    --accent: 201 162 91;
-    --accent-strong: 168 126 52;
-    --accent-soft: 247 240 226;
+    --ink: 5 5 5;
+    --deep-navy: 240 240 240;
+    --navy: 191 255 60;
+    --navy-light: 120 200 40;
+    --accent: 191 255 60;
+    --accent-strong: 143 224 0;
+    --accent-soft: 26 32 8;
     --white: 255 255 255;
-    --light-bg: 246 248 252;
-    --surface: 241 245 250;
-    --body-text: 51 65 85;
-    --muted-text: 100 116 139;
-    --border: 223 229 238;
+    --light-bg: 10 10 10;
+    --surface: 17 17 17;
+    --body-text: 212 212 212;
+    --muted-text: 163 163 163;
+    --border: 38 38 38;
     --font-display: var(--font-manrope), var(--font-inter), "Segoe UI", sans-serif;
     --radius: 0.75rem;
     --radius-sm: 0.5rem;
@@ -35,7 +35,7 @@
   }
 
   body {
-    background-color: rgb(var(--white));
+    background-color: rgb(var(--ink));
     color: rgb(var(--body-text));
     font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI",
       Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -90,7 +90,7 @@
 
   ::selection {
     background: rgba(var(--accent), 0.35);
-    color: rgb(var(--deep-navy));
+    color: #050505;
   }
 
   ::-webkit-scrollbar {
@@ -98,13 +98,13 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #f1f5f9;
+    background: #0a0a0a;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #cbd5e1;
+    background: #333333;
     border-radius: 9999px;
-    border: 2px solid #f1f5f9;
+    border: 2px solid #0a0a0a;
   }
 
   ::-webkit-scrollbar-thumb:hover {
@@ -127,8 +127,8 @@
     width: auto;
     height: auto;
     padding: 0.5rem 1rem;
-    background: rgb(var(--deep-navy));
-    color: rgb(var(--white));
+    background: rgb(var(--accent));
+    color: #050505;
     z-index: 9999;
     border-radius: var(--radius-sm);
     text-decoration: underline;
@@ -198,9 +198,9 @@
   .text-gradient-gold {
     background-image: linear-gradient(
       100deg,
-      #a87e34 0%,
-      #d8b878 45%,
-      #a87e34 100%
+      #8FE000 0%,
+      #D9FF7A 45%,
+      #8FE000 100%
     );
     -webkit-background-clip: text;
     background-clip: text;
@@ -217,10 +217,10 @@
   .bg-grid {
     background-image: linear-gradient(
         to right,
-        rgba(16, 42, 86, 0.055) 1px,
+        rgba(255, 255, 255, 0.05) 1px,
         transparent 1px
       ),
-      linear-gradient(to bottom, rgba(16, 42, 86, 0.055) 1px, transparent 1px);
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
     background-size: 64px 64px;
   }
 
@@ -243,7 +243,7 @@
         transparent 62%
       ),
       radial-gradient(900px 520px at -8% 8%, rgba(var(--navy), 0.11), transparent 58%),
-      linear-gradient(180deg, #ffffff 0%, #f7f9fc 72%, #f3f6fb 100%);
+      linear-gradient(180deg, #050505 0%, #0a0a0a 72%, #050505 100%);
   }
 
   .hero-orb {
@@ -269,8 +269,8 @@
   }
 
   .floating-chip {
-    background: rgba(255, 255, 255, 0.92);
-    border: 1px solid rgba(223, 229, 238, 0.9);
+    background: rgba(17, 17, 17, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     box-shadow: 0 18px 40px -24px rgba(7, 17, 31, 0.45);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -287,7 +287,7 @@
     letter-spacing: 0.04em;
     border-radius: 9999px;
     background-color: rgba(var(--accent), 0.14);
-    color: #7a5a22;
+    color: #BFFF3C;
     border: 1px solid rgba(var(--accent), 0.25);
   }
 
@@ -323,31 +323,31 @@
   }
 
   .btn-primary {
-    background-image: linear-gradient(135deg, #102a56 0%, #0a1930 100%);
-    color: rgb(var(--white));
-    box-shadow: 0 14px 30px -18px rgba(10, 25, 48, 0.8);
+    background-image: linear-gradient(135deg, #D4FF4D 0%, #A8E81A 100%);
+    color: #050505;
+    box-shadow: 0 14px 30px -18px rgba(191, 255, 60, 0.45);
   }
 
   .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 22px 40px -20px rgba(10, 25, 48, 0.9);
+    box-shadow: 0 22px 40px -20px rgba(191, 255, 60, 0.5);
   }
 
   .btn-outline {
-    background-color: rgba(255, 255, 255, 0.75);
+    background-color: rgba(255, 255, 255, 0.04);
     color: rgb(var(--deep-navy));
     border: 1.5px solid rgb(var(--border));
   }
 
   .btn-outline:hover {
     border-color: rgba(var(--navy), 0.45);
-    background-color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
     transform: translateY(-2px);
     box-shadow: 0 16px 30px -24px rgba(10, 25, 48, 0.55);
   }
 
   .btn-whatsapp {
-    background-color: rgb(var(--deep-navy));
+    background-color: #111111;
     color: rgb(var(--white));
     display: inline-flex;
     align-items: center;
@@ -363,7 +363,7 @@
   }
 
   .btn-whatsapp:hover {
-    background-color: rgb(var(--navy));
+    background-color: #222222;
     transform: translateY(-2px);
   }
 
@@ -388,7 +388,7 @@
 
   .card-base {
     position: relative;
-    background: linear-gradient(180deg, #ffffff 0%, #fdfefe 100%);
+    background: linear-gradient(180deg, #161616 0%, #0e0e0e 100%);
     border: 1px solid rgb(var(--border));
     border-radius: var(--radius-md);
     padding: 1.5rem;
@@ -429,7 +429,7 @@
   }
 
   .card {
-    background: #ffffff;
+    background: #111111;
     border: 1px solid rgb(var(--border));
     border-radius: var(--radius-md);
     padding: 1.75rem;
@@ -450,7 +450,7 @@
     font-family: inherit;
     border: 1.5px solid rgb(var(--border));
     border-radius: var(--radius-sm);
-    background: rgb(var(--white));
+    background: #111111;
     color: rgb(var(--body-text));
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
   }
@@ -488,7 +488,7 @@
     font-family: inherit;
     border: 1.5px solid rgb(var(--border));
     border-radius: var(--radius-sm);
-    background: rgb(var(--white));
+    background: #111111;
     color: rgb(var(--body-text));
     cursor: pointer;
     transition: border-color 0.2s ease;
@@ -679,7 +679,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #ffffff;
+    background: #111111;
     border: 1px solid rgba(var(--border), 1);
     color: rgb(var(--navy));
     font-weight: 800;
@@ -716,7 +716,7 @@
   }
 
   .bg-deep-navy {
-    background-color: rgb(var(--deep-navy));
+    background-color: rgb(var(--ink));
   }
 
   .bg-light {
@@ -745,7 +745,7 @@
 
   .article-body p {
     margin-bottom: 1.35rem;
-    color: #475569;
+    color: #A3A3A3;
     font-size: 1.0625rem;
     line-height: 1.85;
   }
@@ -765,7 +765,7 @@
   .article-body ol {
     margin-bottom: 1.35rem;
     padding-left: 1.25rem;
-    color: #475569;
+    color: #A3A3A3;
     line-height: 1.85;
   }
 

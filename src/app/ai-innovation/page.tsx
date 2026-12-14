@@ -83,16 +83,16 @@ export default function AIInnovationPage() {
         primaryAction={{ href: "/contact", label: "Discuss AI Solutions" }}
         secondaryAction={{ href: "/solutions/ai-solutions", label: "Explore AI Solutions" }}
         aside={
-          <div className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-lift">
+          <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-lift">
             <p className="eyebrow">Our filter</p>
             <h2 className="mt-3 text-2xl">Problem first. Tool second.</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+            <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
               We assess the workflow before recommending any AI tool. If a
               simpler process solves the problem, we will say so.
             </p>
             <ul className="mt-5 space-y-3">
               {["Use-case assessment", "Integration planning", "Team training"].map((item) => (
-                <li key={item} className="flex items-center gap-3 text-sm font-semibold text-[#334155]">
+                <li key={item} className="flex items-center gap-3 text-sm font-semibold text-[#D4D4D4]">
                   <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#0F766E]/10 text-[#0F766E]">
                     <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
@@ -102,8 +102,8 @@ export default function AIInnovationPage() {
                 </li>
               ))}
             </ul>
-            <div className="mt-6 rounded-xl bg-[#0A1930] p-5 text-white">
-              <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#D8B878]">
+            <div className="mt-6 rounded-xl bg-[#050505] p-5 text-white">
+              <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#D9FF7A]">
                 No hype-led promises
               </p>
               <p className="mt-2 text-xs leading-relaxed text-[#CBD5E1]">
@@ -120,7 +120,7 @@ export default function AIInnovationPage() {
           <div className="max-w-3xl" data-reveal>
             <p className="eyebrow">AI services</p>
             <h2 className="mt-3">Where AI can genuinely help.</h2>
-            <p className="mt-4 leading-relaxed text-[#475569]">
+            <p className="mt-4 leading-relaxed text-[#A3A3A3]">
               Six practical areas where we help organizations reduce manual
               work, improve response times, and use AI responsibly.
             </p>
@@ -131,33 +131,33 @@ export default function AIInnovationPage() {
               <article
                 key={service.title}
                 data-reveal
-                className="group flex flex-col rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A25B]/40 hover:shadow-lift md:p-7"
+                className="group flex flex-col rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-[#BFFF3C]/40 hover:shadow-lift md:p-7"
               >
                 <div className="flex items-start justify-between gap-4">
-                  <span className="font-display text-sm font-bold tracking-[0.14em] text-[#A87E34]">
+                  <span className="font-display text-sm font-bold tracking-[0.14em] text-[#8FE000]">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#102A56]/[0.06] text-[#102A56] transition-colors group-hover:bg-[#102A56] group-hover:text-white">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#BFFF3C]/[0.06] text-[#BFFF3C] transition-colors group-hover:bg-[#BFFF3C] group-hover:text-white">
                     <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.7" d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48l2.12 2.12m0-12.72l-2.12 2.12M7.76 16.24l-2.12 2.12"></path>
                     </svg>
                   </span>
                 </div>
 
-                <h3 className="mt-5 text-xl text-[#0A1930]">{service.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                  <span className="font-semibold text-[#334155]">The challenge: </span>
+                <h3 className="mt-5 text-xl text-[#FAFAFA]">{service.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
+                  <span className="font-semibold text-[#D4D4D4]">The challenge: </span>
                   {service.problem}
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                   {service.solution}
                 </p>
 
-                <div className="mt-auto border-t border-[#E3E8EF] pt-4">
-                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#A87E34]">
+                <div className="mt-auto border-t border-[#2A2A2A] pt-4">
+                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#8FE000]">
                     Operational benefit
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#334155]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#D4D4D4]">
                     {service.benefit}
                   </p>
                 </div>
@@ -167,13 +167,13 @@ export default function AIInnovationPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
         <div className="container">
           <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div className="lg:sticky lg:top-28" data-reveal>
               <p className="eyebrow">How we work</p>
               <h2 className="mt-3">A grounded approach to AI.</h2>
-              <p className="mt-4 max-w-xl leading-relaxed text-[#475569]">
+              <p className="mt-4 max-w-xl leading-relaxed text-[#A3A3A3]">
                 We keep the process focused and practical: understand the work,
                 select a useful use case, then implement and train your team.
               </p>
@@ -192,15 +192,15 @@ export default function AIInnovationPage() {
                 <li
                   key={step.title}
                   data-reveal
-                  className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft"
+                  className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#102A56] text-xs font-bold text-white">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#BFFF3C] text-xs font-bold text-white">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <h3 className="text-lg text-[#0A1930]">{step.title}</h3>
+                    <h3 className="text-lg text-[#FAFAFA]">{step.title}</h3>
                   </div>
-                  <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                     {step.text}
                   </p>
                 </li>

@@ -77,13 +77,13 @@ export default function CorporateTrainingPage() {
           { value: "Custom", label: "Scoped to you" },
         ]}
         aside={
-          <div className="relative overflow-hidden rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft md:p-7">
-            <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#C9A25B]/10 blur-2xl" aria-hidden="true" />
+          <div className="relative overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft md:p-7">
+            <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#BFFF3C]/10 blur-2xl" aria-hidden="true" />
             <div className="relative">
-              <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#A87E34]">
+              <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#8FE000]">
                 Who it is for
               </p>
-              <h2 className="mt-2 text-xl font-bold text-[#0A1930]">
+              <h2 className="mt-2 text-xl font-bold text-[#FAFAFA]">
                 Teams that need to work smarter with digital tools.
               </h2>
               <div className="mt-5 space-y-2.5">
@@ -97,7 +97,7 @@ export default function CorporateTrainingPage() {
                 ].map((item) => (
                   <div
                     key={item}
-                    className="flex items-center gap-3 rounded-xl border border-[#E3E8EF] bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#334155]"
+                    className="flex items-center gap-3 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-2.5 text-sm text-[#D4D4D4]"
                   >
                     <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#0F766E]/10 text-[#0F766E]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -108,8 +108,8 @@ export default function CorporateTrainingPage() {
                   </div>
                 ))}
               </div>
-              <div className="mt-5 rounded-xl bg-[#102A56]/[0.06] px-4 py-3">
-                <p className="text-xs leading-relaxed text-[#475569]">
+              <div className="mt-5 rounded-xl bg-[#BFFF3C]/[0.06] px-4 py-3">
+                <p className="text-xs leading-relaxed text-[#A3A3A3]">
                   Training is quoted based on team size, scope, and delivery
                   format.
                 </p>
@@ -125,7 +125,7 @@ export default function CorporateTrainingPage() {
             <div data-reveal>
               <p className="eyebrow">Training areas</p>
               <h2 className="mt-4">Skills your team can apply immediately.</h2>
-              <p className="mt-4 max-w-lg leading-relaxed text-[#64748B]">
+              <p className="mt-4 max-w-lg leading-relaxed text-[#A3A3A3]">
                 Choose from focused training areas or combine them into a custom
                 program for your organization.
               </p>
@@ -133,9 +133,9 @@ export default function CorporateTrainingPage() {
                 {TRAINING_AREAS.map((area) => (
                   <li
                     key={area}
-                    className="flex items-start gap-3 rounded-xl border border-[#E3E8EF] bg-white px-4 py-3.5 text-sm leading-relaxed text-[#334155] shadow-sm"
+                    className="flex items-start gap-3 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-3.5 text-sm leading-relaxed text-[#D4D4D4] shadow-sm"
                   >
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#C9A25B]/15 text-[#A87E34]">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#BFFF3C]/15 text-[#8FE000]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
@@ -147,13 +147,13 @@ export default function CorporateTrainingPage() {
             </div>
 
             <div
-              className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#0A1930_0%,#102A56_60%,#0A1930_100%)] p-7 text-white shadow-lift md:p-9"
+              className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] p-7 text-white shadow-lift md:p-9"
               data-reveal
               style={{ transitionDelay: "80ms" }}
             >
               <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
               <div className="relative">
-                <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#D8B878]">
+                <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#D9FF7A]">
                   How it works
                 </p>
                 <h2 className="mt-3 text-2xl text-white">
@@ -185,13 +185,13 @@ export default function CorporateTrainingPage() {
                 data-reveal
                 style={{ transitionDelay: `${idx * 70}ms` }}
               >
-                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 text-[#A87E34]">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 text-[#8FE000]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={outcome.icon}></path>
                   </svg>
                 </div>
-                <h3 className="text-lg font-bold text-[#0A1930]">{outcome.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                <h3 className="text-lg font-bold text-[#FAFAFA]">{outcome.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                   {outcome.description}
                 </p>
               </Card>
@@ -200,12 +200,12 @@ export default function CorporateTrainingPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
             <p className="eyebrow justify-center">Plan your training</p>
             <h2 className="mt-4">Tell us about your team and goals.</h2>
-            <p className="mt-3 leading-relaxed text-[#64748B]">
+            <p className="mt-3 leading-relaxed text-[#A3A3A3]">
               We will recommend a training plan and provide a quotation based on
               your team size, scope, and delivery format.
             </p>

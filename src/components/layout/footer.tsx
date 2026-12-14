@@ -34,13 +34,13 @@ const FOOTER_NAV: Record<string, { href: string; label: string }[]> = {
 
 export const Footer = () => {
   return (
-    <footer className="relative overflow-hidden border-t border-white/10 bg-[#07111F] text-[#E3E8EF]">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-[#050505] text-[#2A2A2A]">
       <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-[0.45]" aria-hidden="true" />
-      <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(201,162,91,0.16),transparent_65%)] blur-2xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -right-40 top-0 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(191,255,60,0.16),transparent_65%)] blur-2xl" aria-hidden="true" />
       <div className="container relative py-14 md:py-20">
         <div className="mb-14 grid gap-10 border-b border-white/10 pb-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
           <div>
-            <p className="eyebrow text-[#D8B878]">Start a conversation</p>
+            <p className="eyebrow text-[#D9FF7A]">Start a conversation</p>
             <h2 className="mt-4 max-w-2xl text-3xl leading-[1.12] text-white md:text-4xl">
               Let&apos;s build something useful, practical, and built to last.
             </h2>
@@ -51,7 +51,7 @@ export const Footer = () => {
           <div className="flex flex-wrap gap-3 lg:justify-end">
             <Link
               href="/enroll"
-              className="group inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D8B878_0%,#C9A25B_55%,#A87E34_100%)] px-5 py-3 text-sm font-semibold text-[#0A1930] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_20px_40px_-24px_rgba(201,162,91,0.8)]"
+              className="group inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D9FF7A_0%,#BFFF3C_55%,#8FE000_100%)] px-5 py-3 text-sm font-semibold text-black transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_20px_40px_-24px_rgba(191,255,60,0.8)]"
             >
               Enroll in a Course
               <svg className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -60,7 +60,7 @@ export const Footer = () => {
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/5"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:border-white/40 hover:bg-[#111111]/5"
             >
               Discuss a Project
             </Link>
@@ -79,7 +79,7 @@ export const Footer = () => {
             <div className="mt-6 flex gap-3">
               <a
                 href={GMAIL_URL}
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#C9A25B]/60 hover:text-[#D8B878]"
+                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#BFFF3C]/60 hover:text-[#D9FF7A]"
                 aria-label="Email Wisnotech"
               >
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -88,7 +88,7 @@ export const Footer = () => {
               </a>
               <a
                 href={WHATSAPP_URL}
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#C9A25B]/60 hover:text-[#D8B878]"
+                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#BFFF3C]/60 hover:text-[#D9FF7A]"
                 aria-label="Chat on WhatsApp"
               >
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -97,7 +97,7 @@ export const Footer = () => {
               </a>
               <a
                 href={TEL_URL}
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#C9A25B]/60 hover:text-[#D8B878]"
+                className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 text-[#CBD5E1] transition-colors hover:border-[#BFFF3C]/60 hover:text-[#D9FF7A]"
                 aria-label="Call Wisnotech"
               >
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -117,7 +117,7 @@ export const Footer = () => {
                   <li key={item.href}>
                     <Link
                       href={item.href}
-                      className="text-sm text-[#94A3B8] transition-colors hover:text-[#D8B878]"
+                      className="text-sm text-[#94A3B8] transition-colors hover:text-[#D9FF7A]"
                     >
                       {item.label}
                     </Link>
@@ -134,11 +134,11 @@ export const Footer = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <span>Uromi, Edo State, Nigeria</span>
-            <span className="hidden h-1 w-1 rounded-full bg-white/30 sm:block" />
+            <span className="hidden h-1 w-1 rounded-full bg-[#111111]/30 sm:block" />
             <a href={TEL_URL} className="transition-colors hover:text-white">
               {CONTACT_INFO.phone}
             </a>
-            <span className="hidden h-1 w-1 rounded-full bg-white/30 sm:block" />
+            <span className="hidden h-1 w-1 rounded-full bg-[#111111]/30 sm:block" />
             <a href={GMAIL_URL} className="transition-colors hover:text-white">
               {CONTACT_INFO.email}
             </a>

@@ -798,7 +798,7 @@ export const Chatbot = () => {
     <div className="fixed bottom-6 right-6 z-[60] font-sw">
       <button
         onClick={() => setIsOpen(true)}
-        className="w-14 h-14 rounded-full bg-[#102A56] text-white flex items-center justify-center shadow-lg hover:bg-[#0A1930] transition-colors focus:outline-none focus:ring-2 focus:ring-[#102A56]/30"
+        className="w-14 h-14 rounded-full bg-[#BFFF3C] text-black flex items-center justify-center shadow-lg hover:bg-[#D4FF4D] transition-colors focus:outline-none focus:ring-2 focus:ring-[#BFFF3C]/40"
         aria-label="Open chatbot"
       >
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

@@ -150,20 +150,20 @@ export default function SolutionsPage() {
           { value: "Clear", label: "Scoped delivery" },
         ]}
         aside={
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#0A1930_0%,#102A56_60%,#0A1930_100%)] p-6 text-white shadow-lift md:p-8">
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] p-6 text-white shadow-lift md:p-8">
             <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
-            <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#C9A25B]/20 blur-3xl" aria-hidden="true" />
+            <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#BFFF3C]/20 blur-3xl" aria-hidden="true" />
             <div className="relative">
               <div className="flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#D8B878]">
+                  <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-[#D9FF7A]">
                     What we build
                   </p>
                   <p className="mt-1 text-lg font-bold text-white">
                     Purpose-built digital systems.
                   </p>
                 </div>
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#D8B878]">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#111111]/10 text-[#D9FF7A]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M4 7h16M4 12h16M4 17h10"></path>
                   </svg>
@@ -179,9 +179,9 @@ export default function SolutionsPage() {
                 ].map((item) => (
                   <div
                     key={item}
-                    className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-[#E2E8F0]"
+                    className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#111111]/5 px-4 py-3 text-sm text-[#E2E8F0]"
                   >
-                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#C9A25B]/15 text-[#D8B878]">
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#BFFF3C]/15 text-[#D9FF7A]">
                       <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                       </svg>
@@ -195,7 +195,7 @@ export default function SolutionsPage() {
                 {SECTORS.map((sector) => (
                   <span
                     key={sector}
-                    className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[0.65rem] font-medium text-[#CBD5E1]"
+                    className="rounded-full border border-white/10 bg-[#111111]/5 px-2.5 py-1 text-[0.65rem] font-medium text-[#CBD5E1]"
                   >
                     {sector}
                   </span>
@@ -229,7 +229,7 @@ export default function SolutionsPage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 3) * 70}ms` }}
               >
-                <div className="relative h-44 overflow-hidden rounded-xl border border-[#E3E8EF] bg-[#F5F7FA]">
+                <div className="relative h-44 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
@@ -239,7 +239,7 @@ export default function SolutionsPage() {
                     height={350}
                   />
                   <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(7,17,31,0.35)_100%)]" />
-                  <span className="absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-lg bg-white/90 text-[#102A56] shadow-sm backdrop-blur">
+                  <span className="absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#111111]/90 text-[#BFFF3C] shadow-sm backdrop-blur">
                     <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={solution.icon}></path>
                     </svg>
@@ -247,17 +247,17 @@ export default function SolutionsPage() {
                 </div>
 
                 <div className="flex flex-1 flex-col p-2 pt-4">
-                  <h3 className="text-lg font-bold text-[#0A1930]">{solution.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                  <h3 className="text-lg font-bold text-[#FAFAFA]">{solution.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                     {solution.description}
                   </p>
 
-                  <div className="mt-4 space-y-2.5 border-t border-[#E3E8EF] pt-4">
+                  <div className="mt-4 space-y-2.5 border-t border-[#2A2A2A] pt-4">
                     <div>
-                      <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[#A87E34]">
+                      <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[#8FE000]">
                         Problem
                       </p>
-                      <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
+                      <p className="mt-1 text-xs leading-relaxed text-[#A3A3A3]">
                         {solution.problem}
                       </p>
                     </div>
@@ -265,7 +265,7 @@ export default function SolutionsPage() {
                       <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[#0F766E]">
                         Value
                       </p>
-                      <p className="mt-1 text-xs leading-relaxed text-[#64748B]">
+                      <p className="mt-1 text-xs leading-relaxed text-[#A3A3A3]">
                         {solution.value}
                       </p>
                     </div>
@@ -273,7 +273,7 @@ export default function SolutionsPage() {
 
                   <Link
                     href={`/solutions/${solution.id}`}
-                    className="mt-auto inline-flex items-center gap-1 pt-5 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]"
+                    className="mt-auto inline-flex items-center gap-1 pt-5 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]"
                   >
                     Explore solution
                     <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -287,7 +287,7 @@ export default function SolutionsPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">Delivery process</p>
@@ -302,15 +302,15 @@ export default function SolutionsPage() {
             {PROCESS.map((step, idx) => (
               <div
                 key={step.step}
-                className="relative overflow-hidden rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft"
+                className="relative overflow-hidden rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft"
                 data-reveal
                 style={{ transitionDelay: `${idx * 70}ms` }}
               >
-                <span className="font-display text-4xl font-bold text-[#C9A25B]/25">
+                <span className="font-display text-4xl font-bold text-[#BFFF3C]/25">
                   {step.step}
                 </span>
-                <h3 className="mt-3 text-lg font-bold text-[#0A1930]">{step.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                <h3 className="mt-3 text-lg font-bold text-[#FAFAFA]">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                   {step.description}
                 </p>
               </div>
@@ -321,11 +321,11 @@ export default function SolutionsPage() {
 
       <section className="py-16 md:py-24">
         <div className="container">
-          <div className="relative overflow-hidden rounded-2xl bg-[#07111F] px-6 py-12 text-center text-white shadow-lift md:px-12 md:py-16" data-reveal>
+          <div className="relative overflow-hidden rounded-2xl bg-[#050505] px-6 py-12 text-center text-white shadow-lift md:px-12 md:py-16" data-reveal>
             <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
-            <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[#C9A25B]/20 blur-3xl" aria-hidden="true" />
+            <div className="pointer-events-none absolute left-1/2 top-0 h-64 w-[36rem] -translate-x-1/2 rounded-full bg-[#BFFF3C]/20 blur-3xl" aria-hidden="true" />
             <div className="relative mx-auto max-w-2xl">
-              <p className="eyebrow justify-center text-[#D8B878]">Start a project</p>
+              <p className="eyebrow justify-center text-[#D9FF7A]">Start a project</p>
               <h2 className="mt-4 text-3xl text-white md:text-4xl">
                 Tell us what needs to work better.
               </h2>
@@ -343,7 +343,7 @@ export default function SolutionsPage() {
                   <Button
                     variant="outline"
                     size="lg"
-                    className="border-white/25 bg-white/5 text-white hover:border-white/40 hover:bg-white/10"
+                    className="border-white/25 bg-[#111111]/5 text-white hover:border-white/40 hover:bg-[#111111]/10"
                   >
                     Corporate Training
                   </Button>

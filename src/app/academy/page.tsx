@@ -96,7 +96,7 @@ export default function AcademyPage() {
         ]}
         aside={
           <div className="relative">
-            <div className="absolute -inset-4 rounded-[2rem] bg-[radial-gradient(circle_at_35%_20%,rgba(201,162,91,0.3),transparent_58%),radial-gradient(circle_at_80%_80%,rgba(16,42,86,0.25),transparent_55%)] blur-2xl" aria-hidden="true" />
+            <div className="absolute -inset-4 rounded-[2rem] bg-[radial-gradient(circle_at_35%_20%,rgba(191,255,60,0.3),transparent_58%),radial-gradient(circle_at_80%_80%,rgba(16,42,86,0.25),transparent_55%)] blur-2xl" aria-hidden="true" />
             <TiltCard className="relative">
               <div className="image-frame">
                 <img
@@ -108,7 +108,7 @@ export default function AcademyPage() {
                   height={1200}
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_40%,rgba(7,17,31,0.75)_100%)]" />
-                <div className="absolute inset-x-5 bottom-5 rounded-xl border border-white/20 bg-white/10 px-5 py-4 backdrop-blur-md">
+                <div className="absolute inset-x-5 bottom-5 rounded-xl border border-white/20 bg-[#111111]/10 px-5 py-4 backdrop-blur-md">
                   <p className="text-[0.65rem] font-bold uppercase tracking-[0.18em] text-white/65">
                     Portfolio-first learning
                   </p>
@@ -119,14 +119,14 @@ export default function AcademyPage() {
               </div>
             </TiltCard>
             <div className="floating-chip absolute -left-4 top-8 hidden items-center gap-2.5 rounded-xl px-4 py-3 md:flex">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#102A56] text-white">
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#BFFF3C] text-black">
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path>
                 </svg>
               </span>
               <div>
-                <p className="text-xs font-bold text-[#0A1930]">Guided practice</p>
-                <p className="text-[0.65rem] text-[#64748B]">Support at every stage</p>
+                <p className="text-xs font-bold text-[#FAFAFA]">Guided practice</p>
+                <p className="text-[0.65rem] text-[#A3A3A3]">Support at every stage</p>
               </div>
             </div>
           </div>
@@ -153,18 +153,18 @@ export default function AcademyPage() {
                 data-reveal
                 style={{ transitionDelay: `${idx * 80}ms` }}
               >
-                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 text-[#A87E34]">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 text-[#8FE000]">
                   <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={group.icon}></path>
                   </svg>
                 </div>
-                <h3 className="text-xl font-bold text-[#0A1930]">{group.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                <h3 className="text-xl font-bold text-[#FAFAFA]">{group.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                   {group.description}
                 </p>
-                <ul className="mt-5 space-y-3 border-t border-[#E3E8EF] pt-5">
+                <ul className="mt-5 space-y-3 border-t border-[#2A2A2A] pt-5">
                   {group.items.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-[#334155]">
+                    <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-[#D4D4D4]">
                       <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0F766E]/10 text-[#0F766E]">
                         <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
@@ -180,7 +180,7 @@ export default function AcademyPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">How it works</p>
@@ -195,24 +195,24 @@ export default function AcademyPage() {
             {STEPS.map((step, idx) => (
               <div
                 key={step.title}
-                className="relative rounded-2xl border border-[#E3E8EF] bg-white p-5 shadow-soft"
+                className="relative rounded-2xl border border-[#2A2A2A] bg-[#111111] p-5 shadow-soft"
                 data-reveal
                 style={{ transitionDelay: `${idx * 60}ms` }}
               >
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#102A56] font-display text-sm font-bold text-white">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#BFFF3C] font-display text-sm font-bold text-white">
                   {idx + 1}
                 </span>
-                <h3 className="mt-4 text-base font-bold text-[#0A1930]">{step.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                <h3 className="mt-4 text-base font-bold text-[#FAFAFA]">{step.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                   {step.description}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 px-6 py-5 sm:flex-row sm:items-center sm:justify-between" data-reveal>
+          <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 px-6 py-5 sm:flex-row sm:items-center sm:justify-between" data-reveal>
             <div className="flex items-start gap-3">
-              <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-[#A87E34] shadow-sm">
+              <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#111111] text-[#8FE000] shadow-sm">
                 <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"></path>
                 </svg>
@@ -237,7 +237,7 @@ export default function AcademyPage() {
             <div>
               <p className="eyebrow">Available now</p>
               <h2 className="mt-4">Available courses</h2>
-              <p className="mt-3 max-w-xl text-[#64748B]">
+              <p className="mt-3 max-w-xl text-[#A3A3A3]">
                 Start with a course that matches your goals. Each program includes
                 practical projects and guided support.
               </p>
@@ -258,11 +258,11 @@ export default function AcademyPage() {
           </div>
 
           {planned.length > 0 && (
-            <div className="mt-16 border-t border-[#E3E8EF] pt-12">
+            <div className="mt-16 border-t border-[#2A2A2A] pt-12">
               <div className="mb-7 max-w-2xl" data-reveal>
                 <p className="eyebrow">Coming soon</p>
                 <h2 className="mt-3">Planned courses</h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                   These courses are awaiting confirmation. Register your interest
                   and we will notify you when enrollment opens.
                 </p>
@@ -282,12 +282,12 @@ export default function AcademyPage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-[#07111F] py-16 md:py-24">
+      <section className="relative overflow-hidden bg-[#050505] py-16 md:py-24">
         <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />
-        <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-[40rem] -translate-x-1/2 rounded-full bg-[#C9A25B]/20 blur-3xl" aria-hidden="true" />
+        <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-[40rem] -translate-x-1/2 rounded-full bg-[#BFFF3C]/20 blur-3xl" aria-hidden="true" />
         <div className="container relative">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
-            <p className="eyebrow justify-center text-[#D8B878]">Ready to start?</p>
+            <p className="eyebrow justify-center text-[#D9FF7A]">Ready to start?</p>
             <h2 className="mt-4 text-3xl text-white md:text-4xl">
               Build practical skills that travel with you.
             </h2>
@@ -305,7 +305,7 @@ export default function AcademyPage() {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="border-white/25 bg-white/5 text-white hover:border-white/40 hover:bg-white/10"
+                  className="border-white/25 bg-[#111111]/5 text-white hover:border-white/40 hover:bg-[#111111]/10"
                 >
                   Ask a Question
                 </Button>

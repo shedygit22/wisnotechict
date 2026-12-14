@@ -74,7 +74,7 @@ export default function InsightsPage() {
               <p className="eyebrow">Latest reading</p>
               <h2 className="mt-3">Start with the essentials.</h2>
             </div>
-            <p className="max-w-md text-sm leading-relaxed text-[#64748B]">
+            <p className="max-w-md text-sm leading-relaxed text-[#A3A3A3]">
               Short, focused guides on skills, tools, and technology decisions
               that matter to individuals and organizations.
             </p>
@@ -87,7 +87,7 @@ export default function InsightsPage() {
               data-reveal
             >
               <Card hoverable className="flex h-full flex-col overflow-hidden p-4">
-                <div className="relative h-64 overflow-hidden rounded-xl bg-[#F5F7FA] md:h-80">
+                <div className="relative h-64 overflow-hidden rounded-xl bg-[#111111] md:h-80">
                   <img
                     src={featured.image}
                     alt={featured.imageAlt}
@@ -97,27 +97,27 @@ export default function InsightsPage() {
                     height={500}
                   />
                   <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgba(7,17,31,0.45)_100%)]" />
-                  <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-[#102A56] backdrop-blur">
+                  <span className="absolute left-3 top-3 rounded-full bg-[#111111]/90 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-[#BFFF3C] backdrop-blur">
                     Featured
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-2 pt-5">
-                  <div className="flex items-center gap-3 text-[0.68rem] font-semibold uppercase tracking-[0.1em] text-[#A87E34]">
+                  <div className="flex items-center gap-3 text-[0.68rem] font-semibold uppercase tracking-[0.1em] text-[#8FE000]">
                     <span>{featured.category}</span>
                     <span className="h-1 w-1 rounded-full bg-[#CBD5E1]" />
-                    <span className="text-[#64748B]">{featured.readTime}</span>
+                    <span className="text-[#A3A3A3]">{featured.readTime}</span>
                   </div>
-                  <h3 className="mt-3 text-2xl font-bold text-[#0A1930]">
+                  <h3 className="mt-3 text-2xl font-bold text-[#FAFAFA]">
                     {featured.title}
                   </h3>
-                  <p className="mt-3 flex-1 leading-relaxed text-[#64748B]">
+                  <p className="mt-3 flex-1 leading-relaxed text-[#A3A3A3]">
                     {featured.excerpt}
                   </p>
-                  <div className="mt-5 flex items-center justify-between border-t border-[#E3E8EF] pt-4">
-                    <span className="text-xs text-[#64748B]">
+                  <div className="mt-5 flex items-center justify-between border-t border-[#2A2A2A] pt-4">
+                    <span className="text-xs text-[#A3A3A3]">
                       {formatDate(featured.date)}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]">
                       Read article
                       <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
@@ -139,7 +139,7 @@ export default function InsightsPage() {
                 >
                   <Card hoverable className="flex h-full flex-col p-4">
                     <div className="flex items-start gap-4">
-                      <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-[#F5F7FA] sm:h-28 sm:w-32">
+                      <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-[#111111] sm:h-28 sm:w-32">
                         <img
                           src={article.image}
                           alt={article.imageAlt}
@@ -150,23 +150,23 @@ export default function InsightsPage() {
                         />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#A87E34]">
+                        <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#8FE000]">
                           {article.category}
                         </p>
-                        <h3 className="mt-2 text-base font-bold leading-snug text-[#0A1930]">
+                        <h3 className="mt-2 text-base font-bold leading-snug text-[#FAFAFA]">
                           {article.title}
                         </h3>
-                        <div className="mt-3 flex items-center gap-2 text-[0.68rem] text-[#64748B]">
+                        <div className="mt-3 flex items-center gap-2 text-[0.68rem] text-[#A3A3A3]">
                           <span>{formatDate(article.date)}</span>
                           <span className="h-1 w-1 rounded-full bg-[#CBD5E1]" />
                           <span>{article.readTime}</span>
                         </div>
                       </div>
                     </div>
-                    <p className="mt-4 text-sm leading-relaxed text-[#64748B]">
+                    <p className="mt-4 text-sm leading-relaxed text-[#A3A3A3]">
                       {article.excerpt}
                     </p>
-                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]">
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]">
                       Read article
                       <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
@@ -178,7 +178,7 @@ export default function InsightsPage() {
             </div>
           </div>
 
-          <p className="mt-10 text-center text-sm text-[#64748B]" data-reveal>
+          <p className="mt-10 text-center text-sm text-[#A3A3A3]" data-reveal>
             More articles are coming soon. Follow our updates for new guides.
           </p>
         </div>

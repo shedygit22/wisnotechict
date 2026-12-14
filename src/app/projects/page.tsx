@@ -74,7 +74,7 @@ export default function ProjectsPage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 2) * 80}ms` }}
               >
-                <div className="relative h-56 overflow-hidden rounded-xl border border-[#E3E8EF] bg-[#F5F7FA] md:h-64">
+                <div className="relative h-56 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111] md:h-64">
                   <img
                     src={project.image}
                     alt={project.imageAlt}
@@ -84,24 +84,24 @@ export default function ProjectsPage() {
                     height={350}
                   />
                   <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(7,17,31,0.4)_100%)]" />
-                  <span className="absolute left-3 top-3 rounded-full bg-[#0A1930]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
+                  <span className="absolute left-3 top-3 rounded-full bg-[#050505]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
                     {project.type}
                   </span>
                 </div>
 
                 <div className="flex flex-1 flex-col p-2 pt-5">
-                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#A87E34]">
+                  <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#8FE000]">
                     {project.category}
                   </p>
-                  <h2 className="mt-2 text-xl font-bold text-[#0A1930]">
+                  <h2 className="mt-2 text-xl font-bold text-[#FAFAFA]">
                     {project.title}
                   </h2>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#64748B]">
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#A3A3A3]">
                     {project.description}
                   </p>
                   <Link
                     href="/contact"
-                    className="mt-5 inline-flex items-center gap-1 border-t border-[#E3E8EF] pt-4 text-xs font-semibold text-[#102A56] transition-colors group-hover:text-[#A87E34]"
+                    className="mt-5 inline-flex items-center gap-1 border-t border-[#2A2A2A] pt-4 text-xs font-semibold text-[#BFFF3C] transition-colors group-hover:text-[#8FE000]"
                   >
                     Discuss a similar project
                     <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -113,7 +113,7 @@ export default function ProjectsPage() {
             ))}
           </div>
 
-          <div className="mt-12 rounded-2xl border border-[#C9A25B]/25 bg-[#C9A25B]/10 px-6 py-5 text-center" data-reveal>
+          <div className="mt-12 rounded-2xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 px-6 py-5 text-center" data-reveal>
             <p className="text-sm leading-relaxed text-[#7A5A22]">
               No verified client case studies are currently published. The work
               above is demonstration-only. Contact us to discuss your project.
@@ -122,12 +122,12 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#E3E8EF] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
             <p className="eyebrow justify-center">Your project next</p>
             <h2 className="mt-4">Bring us the problem. We will shape the solution.</h2>
-            <p className="mt-3 leading-relaxed text-[#64748B]">
+            <p className="mt-3 leading-relaxed text-[#A3A3A3]">
               Share your goals and requirements. We will respond with a clear
               scope, timeline, and quotation.
             </p>

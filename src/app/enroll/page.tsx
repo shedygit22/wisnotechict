@@ -202,10 +202,10 @@ export default function EnrollmentPage() {
     return (
       <Card className="p-0 md:p-8">
         <div className="px-6 md:px-0">
-          <h2 className="text-xl font-bold text-[#0A1930] mb-6">
+          <h2 className="text-xl font-bold text-[#FAFAFA] mb-6">
             Step 1: Select Your Training
           </h2>
-          <p className="text-[#344054] mb-8">
+          <p className="text-[#D4D4D4] mb-8">
             Choose one or more courses from our catalog. You can adjust
             quantities below.
           </p>
@@ -217,16 +217,16 @@ export default function EnrollmentPage() {
               return (
                 <Card key={course.id} className="p-4 border-b-0 last:border-b">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="font-semibold text-[#0A1930]">
+                    <span className="font-semibold text-[#FAFAFA]">
                       {course.name}
                     </span>
                     {isPlanned && (
-                      <span className="text-xs font-semibold text-[#64748B] bg-[#E3E8EF] px-2 py-0.5 rounded">
+                      <span className="text-xs font-semibold text-[#A3A3A3] bg-[#2A2A2A] px-2 py-0.5 rounded">
                         Planned
                       </span>
                     )}
                   </div>
-                  <p className="text-sm text-[#344054] mb-3">
+                  <p className="text-sm text-[#D4D4D4] mb-3">
                     {course.shortDescription}
                   </p>
                   <div className="flex items-center justify-between">
@@ -243,11 +243,11 @@ export default function EnrollmentPage() {
                           : "Register interest"}
                       </label>
                       {isSelected && (
-                        <div className="flex items-center gap-2 text-xs text-[#344054]">
+                        <div className="flex items-center gap-2 text-xs text-[#D4D4D4]">
                           <button
                             onClick={() => updateQuantity(course.id, -1)}
                             disabled={qty <= 1}
-                            className="w-6 h-6 rounded border border-[#E3E8EF] hover:bg-[#F5F7FA] flex items-center justify-center"
+                            className="w-6 h-6 rounded border border-[#2A2A2A] hover:bg-[#111111] flex items-center justify-center"
                             aria-label="Decrease quantity"
                           >
                             −
@@ -255,7 +255,7 @@ export default function EnrollmentPage() {
                           <span className="font-medium">{qty}</span>
                           <button
                             onClick={() => updateQuantity(course.id, 1)}
-                            className="w-6 h-6 rounded border border-[#E3E8EF] hover:bg-[#F5F7FA] flex items-center justify-center"
+                            className="w-6 h-6 rounded border border-[#2A2A2A] hover:bg-[#111111] flex items-center justify-center"
                             aria-label="Increase quantity"
                           >
                             +
@@ -263,7 +263,7 @@ export default function EnrollmentPage() {
                         </div>
                       )}
                     </div>
-                    <span className="font-bold text-[#0A1930]">
+                    <span className="font-bold text-[#FAFAFA]">
                       {course.baseFee ? formatNaira(course.baseFee) : "Request details"}
                     </span>
                   </div>
@@ -283,7 +283,7 @@ export default function EnrollmentPage() {
     return (
       <Card className="p-0 md:p-8">
         <div className="px-6 md:px-0">
-          <h2 className="text-xl font-bold text-[#0A1930] mb-6">
+          <h2 className="text-xl font-bold text-[#FAFAFA] mb-6">
             Step 2: Your Details & Location
           </h2>
           <form onSubmit={handleSubmit} className="space-y-6">
@@ -368,7 +368,7 @@ export default function EnrollmentPage() {
               error={error && !form.trainingFormat ? "Required" : undefined}
             />
             {isOutsideEdo && (
-              <Card className="p-4 bg-[#F5F7FA] border border-[#E3E8EF]">
+              <Card className="p-4 bg-[#111111] border border-[#2A2A2A]">
                 <div className="flex items-start gap-3 mb-3">
                   <input
                     type="checkbox"
@@ -380,10 +380,10 @@ export default function EnrollmentPage() {
                     className="mt-0.5"
                   />
                   <div>
-                    <label htmlFor="accommodation" className="font-semibold text-[#0A1930]">
+                    <label htmlFor="accommodation" className="font-semibold text-[#FAFAFA]">
                       I am interested in the accommodation arrangement
                     </label>
-                    <p className="text-xs text-[#64748B] mt-1">
+                    <p className="text-xs text-[#A3A3A3] mt-1">
                       Accommodation may be available for eligible students
                       travelling from outside Edo State for in-person programs,
                       where the offer has been confirmed.
@@ -391,10 +391,10 @@ export default function EnrollmentPage() {
                   </div>
                 </div>
                 {form.accommodationEligible && (
-                  <div className="text-xs text-[#64748B]">
+                  <div className="text-xs text-[#A3A3A3]">
                     {form.accommodationConfirmed ? (
                       <>
-                        <p className="text-[#102A56] font-medium">✓ Accommodation confirmed for this cohort.</p>
+                        <p className="text-[#BFFF3C] font-medium">✓ Accommodation confirmed for this cohort.</p>
                         <label className="flex items-start gap-2 mt-2">
                           <input
                             type="checkbox"
@@ -421,8 +421,8 @@ export default function EnrollmentPage() {
               </Card>
             )}
             {isInternational && (
-              <Card className="p-4 bg-[#F5F7FA] border border-[#E3E8EF]">
-                <p className="text-sm text-[#344054]">
+              <Card className="p-4 bg-[#111111] border border-[#2A2A2A]">
+                <p className="text-sm text-[#D4D4D4]">
                   International applicants: please specify your country above.
                   We will contact you to confirm availability, delivery format,
                   fees, and logistics. We do not assume that international
@@ -458,10 +458,10 @@ export default function EnrollmentPage() {
     return (
       <Card className="p-0 md:p-8">
         <div className="px-6 md:px-0">
-          <h2 className="text-xl font-bold text-[#0A1930] mb-6">
+          <h2 className="text-xl font-bold text-[#FAFAFA] mb-6">
             Step 3: Fee Breakdown
           </h2>
-          <p className="text-[#344054] mb-6">
+          <p className="text-[#D4D4D4] mb-6">
             Review your selected courses, location category, and the total
             amount before submission.
           </p>
@@ -471,42 +471,42 @@ export default function EnrollmentPage() {
                 (s: any) => s.course.id === course.id,
               );
               return (
-                <div key={course.id} className="flex justify-between items-center pb-2 border-b border-[#E3E8EF] last:border-b-0">
+                <div key={course.id} className="flex justify-between items-center pb-2 border-b border-[#2A2A2A] last:border-b-0">
                   <div>
-                    <p className="text-sm font-medium text-[#344054]">
+                    <p className="text-sm font-medium text-[#D4D4D4]">
                       {course.name}
                     </p>
-                    <p className="text-xs text-[#64748B]">
+                    <p className="text-xs text-[#A3A3A3]">
                       {sc.quantity} × {formatNaira(sc.fee / sc.quantity)}
                     </p>
                   </div>
-                  <span className="text-sm font-bold text-[#0A1930]">
+                  <span className="text-sm font-bold text-[#FAFAFA]">
                     {formatNaira(sc.fee)}
                   </span>
                 </div>
               );
             })}
             {pricing.locationAdjustment > 0 && (
-              <div className="flex justify-between items-center pt-2 border-t border-[#E3E8EF]">
-                <span className="text-sm text-[#344054]">
+              <div className="flex justify-between items-center pt-2 border-t border-[#2A2A2A]">
+                <span className="text-sm text-[#D4D4D4]">
                   Location adjustment ({form.locationCategory})
                 </span>
-                <span className="text-sm font-bold text-[#0A1930]">
+                <span className="text-sm font-bold text-[#FAFAFA]">
                   +{formatNaira(pricing.locationAdjustment)}
                 </span>
               </div>
             )}
             {pricing.accommodationIncluded && (
-              <div className="flex justify-between items-center pt-2 border-t border-[#E3E8EF]">
-                <span className="text-sm text-[#344054]">Accommodation included</span>
-                <span className="text-sm font-bold text-[#102A56]">Included</span>
+              <div className="flex justify-between items-center pt-2 border-t border-[#2A2A2A]">
+                <span className="text-sm text-[#D4D4D4]">Accommodation included</span>
+                <span className="text-sm font-bold text-[#BFFF3C]">Included</span>
               </div>
             )}
-            <div className="flex justify-between items-center pt-4 border-t border-[#E3E8EF]">
-              <span className="text-base font-semibold text-[#0A1930]">
+            <div className="flex justify-between items-center pt-4 border-t border-[#2A2A2A]">
+              <span className="text-base font-semibold text-[#FAFAFA]">
                 Total Amount
               </span>
-              <span className="text-xl font-bold text-[#0A1930]">
+              <span className="text-xl font-bold text-[#FAFAFA]">
                 {pricing.isEstimate ? "Estimate: " : ""}{formatNaira(
                   pricing.total,
                 )}
@@ -514,10 +514,10 @@ export default function EnrollmentPage() {
             </div>
           </div>
           {pricing.notes.length > 0 && (
-            <div className="space-y-2 mb-8 text-sm text-[#64748B]">
+            <div className="space-y-2 mb-8 text-sm text-[#A3A3A3]">
               {pricing.notes.map((note: string, i: number) => (
                 <div key={i} className="flex items-start gap-2">
-                  <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#102A56]/10 text-[#102A56] text-xs flex items-center justify-center">
+                  <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#BFFF3C]/10 text-[#BFFF3C] text-xs flex items-center justify-center">
                     •
                   </span>
                   {note}
@@ -542,54 +542,54 @@ export default function EnrollmentPage() {
     return (
       <Card className="p-0 md:p-8">
         <div className="px-6 md:px-0">
-          <h2 className="text-xl font-bold text-[#0A1930] mb-6">
+          <h2 className="text-xl font-bold text-[#FAFAFA] mb-6">
             Step 4: Review & Submit
           </h2>
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Full Name
                 </p>
-                <p className="text-sm text-[#344054]">{form.fullName}</p>
+                <p className="text-sm text-[#D4D4D4]">{form.fullName}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Email
                 </p>
-                <p className="text-sm text-[#344054]">{form.email}</p>
+                <p className="text-sm text-[#D4D4D4]">{form.email}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Phone / WhatsApp
                 </p>
-                <p className="text-sm text-[#344054]">{form.phone}</p>
+                <p className="text-sm text-[#D4D4D4]">{form.phone}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Location
                 </p>
-                <p className="text-sm text-[#344054]">
+                <p className="text-sm text-[#D4D4D4]">
                   {form.country} {form.state ? `(${form.state})` : ""}
                 </p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Training Format
                 </p>
-                <p className="text-sm text-[#344054]">{form.trainingFormat}</p>
+                <p className="text-sm text-[#D4D4D4]">{form.trainingFormat}</p>
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-1">
+                <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-1">
                   Location Category
                 </p>
-                <p className="text-sm text-[#344054]">
+                <p className="text-sm text-[#D4D4D4]">
                   {form.locationCategory.replace("-", " ")}
                 </p>
               </div>
             </div>
-            <div className="bg-[#F5F7FA] border border-[#E3E8EF] rounded-lg p-4">
-              <p className="text-xs font-semibold text-[#0A1930] uppercase tracking-wide mb-3">
+            <div className="bg-[#111111] border border-[#2A2A2A] rounded-lg p-4">
+              <p className="text-xs font-semibold text-[#FAFAFA] uppercase tracking-wide mb-3">
                 Selected Courses
               </p>
               <div className="space-y-2">
@@ -599,10 +599,10 @@ export default function EnrollmentPage() {
                   const fee = c?.baseFee ? c.baseFee * qty : 0;
                   return (
                     <div key={id} className="flex justify-between items-center text-sm">
-                      <span className="text-[#344054]">
+                      <span className="text-[#D4D4D4]">
                         {c?.name || id} (×{qty})
                       </span>
-                      <span className="font-medium text-[#0A1930]">
+                      <span className="font-medium text-[#FAFAFA]">
                         {formatNaira(fee)}
                       </span>
                     </div>
@@ -618,19 +618,19 @@ export default function EnrollmentPage() {
                 onChange={(e) => updateField("agreePrivacy", e.target.checked)}
                 className="mt-0.5"
               />
-              <label htmlFor="agree-privacy" className="text-sm text-[#344054] leading-relaxed">
+              <label htmlFor="agree-privacy" className="text-sm text-[#D4D4D4] leading-relaxed">
                 I agree to the{" "}
-                <Link href="/privacy-policy" className="text-[#102A56] underline">
+                <Link href="/privacy-policy" className="text-[#BFFF3C] underline">
                   Privacy Policy
                 </Link>
                 {" and "}
-                <Link href="/terms" className="text-[#102A56] underline">
+                <Link href="/terms" className="text-[#BFFF3C] underline">
                   Terms and Conditions
                 </Link>
                 {". Submission is an enrollment application, not proof of payment or guaranteed admission."}
               </label>
             </div>
-            <p className="text-xs text-[#64748B]">
+            <p className="text-xs text-[#A3A3A3]">
               {pricing?.isEstimate
                 ? "This is an estimate. The final fee will be confirmed by our team before payment."
                 : "The total shown is based on your current selections and location category."}
@@ -662,13 +662,13 @@ export default function EnrollmentPage() {
     return (
       <Card className="p-0 md:p-8 text-center">
         <div className="px-6 md:px-0 py-12">
-          <div className="w-16 h-16 rounded-full bg-[#102A56]/10 flex items-center justify-center mx-auto mb-6 text-[#102A56] font-bold text-2xl">
+          <div className="w-16 h-16 rounded-full bg-[#BFFF3C]/10 flex items-center justify-center mx-auto mb-6 text-[#BFFF3C] font-bold text-2xl">
             ✓
           </div>
-          <h2 className="text-2xl font-bold text-[#0A1930] mb-4">
+          <h2 className="text-2xl font-bold text-[#FAFAFA] mb-4">
             Enrollment Submitted
           </h2>
-          <p className="text-[#344054] leading-relaxed mb-8 max-w-md mx-auto">
+          <p className="text-[#D4D4D4] leading-relaxed mb-8 max-w-md mx-auto">
             Thank you, {form.fullName}. Your enrollment application has been
             submitted. A Wisnotech representative will contact you via WhatsApp
             to confirm your training format, schedule, and fee.
@@ -677,11 +677,11 @@ export default function EnrollmentPage() {
             <Button onClick={openWhatsApp} fullWidth className="md:w-auto">
               Continue on WhatsApp
             </Button>
-            <Link href="/" className="text-sm text-[#102A56] hover:underline">
+            <Link href="/" className="text-sm text-[#BFFF3C] hover:underline">
               Return to homepage
             </Link>
           </div>
-          <p className="mt-8 text-xs text-[#64748B]">
+          <p className="mt-8 text-xs text-[#A3A3A3]">
             Submission is an enrollment application, not proof of payment or
             guaranteed admission. Our team will confirm all details before any
             payment is requested.
@@ -711,21 +711,21 @@ export default function EnrollmentPage() {
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <span className="eyebrow">Wisnotech Academy</span>
-              <h1 className="mt-4 max-w-2xl text-[2.4rem] leading-[1.05] text-[#0A1930] sm:text-5xl lg:text-[3.25rem]">
+              <h1 className="mt-4 max-w-2xl text-[2.4rem] leading-[1.05] text-[#FAFAFA] sm:text-5xl lg:text-[3.25rem]">
                 Training Enrollment
               </h1>
-              <p className="mt-4 max-w-2xl leading-relaxed text-[#475569]">
+              <p className="mt-4 max-w-2xl leading-relaxed text-[#A3A3A3]">
                 Apply to join Wisnotech Academy. Select your courses, provide
                 your details, and review your fee before submission.
               </p>
             </div>
-            <div className="shrink-0 rounded-xl border border-[#E3E8EF] bg-white/80 px-4 py-3 shadow-sm backdrop-blur">
-              <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#64748B]">
+            <div className="shrink-0 rounded-xl border border-[#2A2A2A] bg-[#111111]/80 px-4 py-3 shadow-sm backdrop-blur">
+              <p className="text-[0.62rem] font-bold uppercase tracking-[0.14em] text-[#A3A3A3]">
                 Need help?
               </p>
               <Link
                 href="/contact"
-                className="mt-1 inline-flex text-sm font-semibold text-[#102A56] hover:text-[#0A1930]"
+                className="mt-1 inline-flex text-sm font-semibold text-[#BFFF3C] hover:text-[#FAFAFA]"
               >
                 Talk to our team
               </Link>
@@ -736,18 +736,18 @@ export default function EnrollmentPage() {
 
       <section className="pb-20 pt-8 md:pt-10">
         <div className="container mx-auto max-w-4xl">
-          <div className="rounded-2xl border border-[#E3E8EF] bg-white p-4 shadow-soft md:p-5">
+          <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-4 shadow-soft md:p-5">
             <div className="flex items-center justify-between gap-4 lg:hidden">
-              <span className="text-sm font-semibold text-[#0A1930]">
+              <span className="text-sm font-semibold text-[#FAFAFA]">
                 Step {step} of 5
               </span>
-              <span className="text-sm text-[#64748B]">
+              <span className="text-sm text-[#A3A3A3]">
                 {STEP_TITLES[step]}
               </span>
             </div>
-            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#E3E8EF] lg:hidden">
+            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#2A2A2A] lg:hidden">
               <div
-                className="h-full rounded-full bg-[linear-gradient(90deg,#102A56,#C9A25B)] transition-all duration-500"
+                className="h-full rounded-full bg-[linear-gradient(90deg,#BFFF3C,#BFFF3C)] transition-all duration-500"
                 style={{ width: `${(step / 5) * 100}%` }}
               />
             </div>
@@ -762,10 +762,10 @@ export default function EnrollmentPage() {
                       <div
                         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold transition-colors ${
                           isCompleted
-                            ? "bg-[#102A56] text-white"
+                            ? "bg-[#BFFF3C] text-black"
                             : isActive
-                              ? "border border-[#102A56] bg-[#102A56]/10 text-[#102A56]"
-                              : "border border-[#E3E8EF] bg-[#F5F7FA] text-[#64748B]"
+                              ? "border border-[#BFFF3C] bg-[#BFFF3C]/10 text-[#BFFF3C]"
+                              : "border border-[#2A2A2A] bg-[#111111] text-[#A3A3A3]"
                         }`}
                       >
                         {isCompleted ? (
@@ -778,7 +778,7 @@ export default function EnrollmentPage() {
                       </div>
                       <span
                         className={`whitespace-nowrap text-xs font-medium ${
-                          isCompleted || isActive ? "text-[#0A1930]" : "text-[#64748B]"
+                          isCompleted || isActive ? "text-[#FAFAFA]" : "text-[#A3A3A3]"
                         }`}
                       >
                         {STEP_TITLES[n]}
@@ -787,7 +787,7 @@ export default function EnrollmentPage() {
                     {index < 4 && (
                       <div
                         className={`mx-3 h-px flex-1 ${
-                          n < step ? "bg-[#102A56]" : "bg-[#E3E8EF]"
+                          n < step ? "bg-[#BFFF3C]" : "bg-[#2A2A2A]"
                         }`}
                       />
                     )}

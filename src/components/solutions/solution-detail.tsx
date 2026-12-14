@@ -19,7 +19,7 @@ export interface SolutionDetailData {
 export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
   return (
     <div className="relative">
-      <section className="relative overflow-hidden bg-[#07111F] px-4 pb-16 pt-10 text-white md:pb-24 md:pt-14">
+      <section className="relative overflow-hidden bg-[#050505] px-4 pb-16 pt-10 text-white md:pb-24 md:pt-14">
         <div
           className="pointer-events-none absolute inset-0 bg-grid-light opacity-[0.16] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_0%,black,transparent)]"
           aria-hidden="true"
@@ -46,7 +46,7 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
 
           <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14">
             <div>
-              <p className="eyebrow text-[#D8B878]">
+              <p className="eyebrow text-[#D9FF7A]">
                 Business solution
               </p>
               <h1 className="mt-5 max-w-3xl text-balance text-[2.4rem] leading-[1.04] text-white sm:text-5xl lg:text-[3.5rem] xl:text-[3.75rem]">
@@ -64,7 +64,7 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
                   <Button
                     variant="outline"
                     size="lg"
-                    className="border-white/25 bg-white/5 text-white hover:border-white/40 hover:bg-white/10 hover:text-white"
+                    className="border-white/25 bg-[#111111]/5 text-white hover:border-white/40 hover:bg-[#111111]/10 hover:text-white"
                   >
                     Discuss on WhatsApp
                   </Button>
@@ -78,8 +78,8 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
             </div>
 
             <div className="relative">
-              <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3 shadow-[0_50px_100px_-50px_rgba(0,0,0,0.9)] backdrop-blur-sm">
-                <div className="overflow-hidden rounded-xl bg-[#F8FAFC]">
+              <div className="rounded-2xl border border-white/10 bg-[#111111]/[0.04] p-3 shadow-[0_50px_100px_-50px_rgba(0,0,0,0.9)] backdrop-blur-sm">
+                <div className="overflow-hidden rounded-xl bg-[#111111]">
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
@@ -92,10 +92,10 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
               </div>
 
               <div className="floating-chip absolute -bottom-6 left-4 hidden max-w-[16rem] rounded-xl px-4 py-3 md:left-6 md:block">
-                <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[#A87E34]">
+                <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em] text-[#8FE000]">
                   Scoped around your operations
                 </p>
-                <p className="mt-1 text-xs leading-relaxed text-[#475569]">
+                <p className="mt-1 text-xs leading-relaxed text-[#A3A3A3]">
                   Requirements review, deployment, training, and handover included
                   in the agreed scope.
                 </p>
@@ -112,15 +112,15 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
               <div data-reveal>
                 <p className="eyebrow">The challenge</p>
                 <h2 className="mt-3">Why this matters.</h2>
-                <p className="mt-4 leading-relaxed text-[#475569]">
+                <p className="mt-4 leading-relaxed text-[#A3A3A3]">
                   {solution.problem}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft md:p-8" data-reveal>
+              <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft md:p-8" data-reveal>
                 <p className="eyebrow">Our approach</p>
                 <h2 className="mt-3">How Wisnotech solves it.</h2>
-                <p className="mt-4 leading-relaxed text-[#475569]">
+                <p className="mt-4 leading-relaxed text-[#A3A3A3]">
                   {solution.solution}
                 </p>
               </div>
@@ -132,7 +132,7 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
                   {solution.deliverables.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-3 rounded-xl border border-[#E3E8EF] bg-white px-4 py-3.5 text-sm leading-relaxed text-[#334155] shadow-sm"
+                      className="flex items-start gap-3 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-3.5 text-sm leading-relaxed text-[#D4D4D4] shadow-sm"
                     >
                       <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0F766E]/10 text-[#0F766E]">
                         <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -153,14 +153,14 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
                     <li key={step} className="relative flex gap-4 pb-7 last:pb-0">
                       {index < solution.process.length - 1 && (
                         <span
-                          className="absolute left-[0.9rem] top-8 h-[calc(100%-1.5rem)] w-px bg-[#E3E8EF]"
+                          className="absolute left-[0.9rem] top-8 h-[calc(100%-1.5rem)] w-px bg-[#2A2A2A]"
                           aria-hidden="true"
                         />
                       )}
-                      <span className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#102A56]/15 bg-[#102A56]/[0.06] text-xs font-bold text-[#102A56]">
+                      <span className="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#BFFF3C]/15 bg-[#BFFF3C]/[0.06] text-xs font-bold text-[#BFFF3C]">
                         {String(index + 1).padStart(2, "0")}
                       </span>
-                      <p className="pt-1.5 text-sm leading-relaxed text-[#475569]">
+                      <p className="pt-1.5 text-sm leading-relaxed text-[#A3A3A3]">
                         {step}
                       </p>
                     </li>
@@ -170,8 +170,8 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
             </div>
 
             <aside className="space-y-5 lg:sticky lg:top-28">
-              <div className="rounded-2xl bg-[#0A1930] p-6 text-white shadow-lift">
-                <p className="text-[0.62rem] font-bold uppercase tracking-[0.18em] text-[#D8B878]">
+              <div className="rounded-2xl bg-[#050505] p-6 text-white shadow-lift">
+                <p className="text-[0.62rem] font-bold uppercase tracking-[0.18em] text-[#D9FF7A]">
                   Business value
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-[#CBD5E1]">
@@ -179,20 +179,20 @@ export function SolutionDetail({ solution }: { solution: SolutionDetailData }) {
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#E3E8EF] bg-white p-6 shadow-soft">
-                <p className="text-[0.62rem] font-bold uppercase tracking-[0.18em] text-[#A87E34]">
+              <div className="rounded-2xl border border-[#2A2A2A] bg-[#111111] p-6 shadow-soft">
+                <p className="text-[0.62rem] font-bold uppercase tracking-[0.18em] text-[#8FE000]">
                   Who it is for
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                <p className="mt-3 text-sm leading-relaxed text-[#A3A3A3]">
                   {solution.intendedCustomer}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#102A56]/15 bg-[#102A56]/[0.05] p-6">
-                <h3 className="text-base font-bold text-[#0A1930]">
+              <div className="rounded-2xl border border-[#BFFF3C]/15 bg-[#BFFF3C]/[0.05] p-6">
+                <h3 className="text-base font-bold text-[#FAFAFA]">
                   Ready to discuss your project?
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#64748B]">
+                <p className="mt-2 text-sm leading-relaxed text-[#A3A3A3]">
                   Tell us about your organization and the workflow you want to
                   improve. We will recommend a practical next step.
                 </p>
