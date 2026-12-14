@@ -78,21 +78,21 @@ export default function FeesPage() {
               </thead>
               <tbody className="divide-y divide-[#EEF2F8]">
                 {FEE_ITEMS.map((item) => (
-                  <tr key={item.title} className="transition-colors hover:bg-[#F9FBFE]">
-                    <td className="px-5 py-3.5 font-medium text-[#0A1930] md:px-6">{item.title}</td>
-                    <td className="px-5 py-3.5 text-[#64748B]">{item.category}</td>
-                    <td className="px-5 py-3.5 text-right font-semibold text-[#0A1930] md:px-6">
+                  <tr key={item.title} className="transition-colors hover:bg-[#111111]">
+                    <td className="px-5 py-3.5 font-medium text-[#FAFAFA] md:px-6">{item.title}</td>
+                    <td className="px-5 py-3.5 text-[#A3A3A3]">{item.category}</td>
+                    <td className="px-5 py-3.5 text-right font-semibold text-[#FAFAFA] md:px-6">
                       {formatNaira(item.amount)}
                     </td>
                   </tr>
                 ))}
               </tbody>
               <tfoot>
-                <tr className="border-t border-[#E3E8EF] bg-[#F9FBFE]">
-                  <td colSpan={2} className="px-5 py-3.5 font-bold text-[#0A1930] md:px-6">
+                <tr className="border-t border-[#2A2A2A] bg-[#111111]">
+                  <td colSpan={2} className="px-5 py-3.5 font-bold text-[#FAFAFA] md:px-6">
                     Total
                   </td>
-                  <td className="px-5 py-3.5 text-right font-display text-base font-extrabold text-[#102A56] md:px-6">
+                  <td className="px-5 py-3.5 text-right font-display text-base font-extrabold text-[#BFFF3C] md:px-6">
                     {formatNaira(total)}
                   </td>
                 </tr>
@@ -103,8 +103,8 @@ export default function FeesPage() {
 
         <div className="space-y-6">
           <Panel className="overflow-hidden">
-            <div className="bg-[linear-gradient(150deg,#173A72,#0A1930)] p-6 text-white">
-              <p className="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[#E3C88A]">
+            <div className="bg-[linear-gradient(150deg,#171717,#050505)] p-6 text-white">
+              <p className="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[#BFFF3C]">
                 Outstanding Balance
               </p>
               <p className="mt-2 font-display text-3xl font-extrabold">{formatNaira(outstanding)}</p>
@@ -116,7 +116,7 @@ export default function FeesPage() {
               <button
                 onClick={() => setShowPay(true)}
                 disabled={outstanding === 0}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#E3C88A,#C9A25B)] px-5 py-3 text-sm font-bold text-[#0A1930] transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#BFFF3C,#BFFF3C)] px-5 py-3 text-sm font-bold text-black transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0"
               >
                 <IconWallet className="h-4 w-4" />
                 {outstanding === 0 ? "Fully Paid" : "Pay Now"}
@@ -127,12 +127,12 @@ export default function FeesPage() {
             </div>
           </Panel>
 
-          <Panel className="bg-[linear-gradient(160deg,#F9FBFE,#F1F5FA)] p-5">
-            <div className="flex items-center gap-2 text-[#A87E34]">
+          <Panel className="bg-[linear-gradient(160deg,#111111,#F1F5FA)] p-5">
+            <div className="flex items-center gap-2 text-[#8FE000]">
               <IconSparkle className="h-4 w-4" />
               <p className="text-xs font-bold uppercase tracking-wide">Payment Options</p>
             </div>
-            <ul className="mt-3 space-y-2 text-xs text-[#64748B]">
+            <ul className="mt-3 space-y-2 text-xs text-[#A3A3A3]">
               <li>• Debit / Credit card (Verve, Mastercard, Visa)</li>
               <li>• Bank transfer to university account</li>
               <li>• POS at designated bank branches</li>
@@ -156,16 +156,16 @@ export default function FeesPage() {
             </thead>
             <tbody className="divide-y divide-[#EEF2F8]">
               {payments.map((p) => (
-                <tr key={p.id} className="transition-colors hover:bg-[#F9FBFE]">
-                  <td className="px-5 py-3.5 font-mono text-xs font-semibold text-[#102A56] md:px-6">{p.reference}</td>
-                  <td className="px-5 py-3.5 text-[#64748B]">{formatDate(p.date)}</td>
-                  <td className="px-5 py-3.5 text-[#64748B]">{p.method}</td>
+                <tr key={p.id} className="transition-colors hover:bg-[#111111]">
+                  <td className="px-5 py-3.5 font-mono text-xs font-semibold text-[#BFFF3C] md:px-6">{p.reference}</td>
+                  <td className="px-5 py-3.5 text-[#A3A3A3]">{formatDate(p.date)}</td>
+                  <td className="px-5 py-3.5 text-[#A3A3A3]">{p.method}</td>
                   <td className="px-5 py-3.5">
                     <Badge tone={p.status === "Successful" ? "green" : p.status === "Pending" ? "gold" : "red"}>
                       {p.status}
                     </Badge>
                   </td>
-                  <td className="px-5 py-3.5 text-right font-semibold text-[#0A1930] md:px-6">
+                  <td className="px-5 py-3.5 text-right font-semibold text-[#FAFAFA] md:px-6">
                     {formatNaira(p.amount)}
                   </td>
                 </tr>
@@ -178,19 +178,19 @@ export default function FeesPage() {
       {/* Payment modal */}
       {showPay && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-          <div className="absolute inset-0 bg-[#0A1930]/60 backdrop-blur-sm" onClick={() => !processing && setShowPay(false)} />
-          <div className="relative w-full max-w-md rounded-2xl bg-white p-6 shadow-lift">
+          <div className="absolute inset-0 bg-[#050505]/60 backdrop-blur-sm" onClick={() => !processing && setShowPay(false)} />
+          <div className="relative w-full max-w-md rounded-2xl bg-[#111111] p-6 shadow-lift">
             <button
               onClick={() => setShowPay(false)}
               disabled={processing}
-              className="absolute right-4 top-4 rounded-lg p-1.5 text-[#94A3B8] hover:bg-[#F5F7FA]"
+              className="absolute right-4 top-4 rounded-lg p-1.5 text-[#94A3B8] hover:bg-[#111111]"
               aria-label="Close"
             >
               <IconClose className="h-5 w-5" />
             </button>
-            <h3 className="font-display text-lg font-bold text-[#0A1930]">Pay Outstanding Fees</h3>
-            <p className="mt-1 text-sm text-[#64748B]">
-              Amount to pay: <strong className="text-[#0A1930]">{formatNaira(outstanding)}</strong>
+            <h3 className="font-display text-lg font-bold text-[#FAFAFA]">Pay Outstanding Fees</h3>
+            <p className="mt-1 text-sm text-[#A3A3A3]">
+              Amount to pay: <strong className="text-[#FAFAFA]">{formatNaira(outstanding)}</strong>
             </p>
 
             <div className="mt-5 space-y-2">
@@ -198,7 +198,7 @@ export default function FeesPage() {
                 <label
                   key={m}
                   className={`flex cursor-pointer items-center justify-between rounded-xl border px-4 py-3 transition-colors ${
-                    method === m ? "border-[#102A56] bg-[#F4F7FB]" : "border-[#E3E8EF] hover:bg-[#F9FBFE]"
+                    method === m ? "border-[#BFFF3C] bg-[#161616]" : "border-[#2A2A2A] hover:bg-[#111111]"
                   }`}
                 >
                   <span className="flex items-center gap-3">
@@ -207,9 +207,9 @@ export default function FeesPage() {
                       name="pay-method"
                       checked={method === m}
                       onChange={() => setMethod(m)}
-                      className="h-4 w-4 accent-[#102A56]"
+                      className="h-4 w-4 accent-[#BFFF3C]"
                     />
-                    <span className="text-sm font-medium text-[#0A1930]">{m}</span>
+                    <span className="text-sm font-medium text-[#FAFAFA]">{m}</span>
                   </span>
                   {m === "Card" && <span className="text-xs font-semibold text-[#94A3B8]">Verve / Mastercard / Visa</span>}
                 </label>
@@ -219,7 +219,7 @@ export default function FeesPage() {
             <button
               onClick={handlePay}
               disabled={processing}
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#102A56,#0A1930)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D4FF4D,#A8E81A)] px-5 py-3 text-sm font-semibold text-black transition-transform hover:-translate-y-0.5 disabled:opacity-60"
             >
               {processing ? (
                 <>
@@ -240,30 +240,30 @@ export default function FeesPage() {
       {/* Receipt modal */}
       {receipt && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-          <div className="absolute inset-0 bg-[#0A1930]/60 backdrop-blur-sm" onClick={() => setReceipt(null)} />
-          <div className="relative w-full max-w-sm rounded-2xl bg-white p-7 text-center shadow-lift">
+          <div className="absolute inset-0 bg-[#050505]/60 backdrop-blur-sm" onClick={() => setReceipt(null)} />
+          <div className="relative w-full max-w-sm rounded-2xl bg-[#111111] p-7 text-center shadow-lift">
             <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
               <IconCheck className="h-7 w-7" />
             </span>
-            <h3 className="mt-4 font-display text-lg font-bold text-[#0A1930]">Payment Successful</h3>
-            <p className="mt-1 text-sm text-[#64748B]">Your fee payment has been recorded.</p>
-            <div className="mt-4 space-y-1.5 rounded-xl bg-[#F9FBFE] p-4 text-left text-xs">
+            <h3 className="mt-4 font-display text-lg font-bold text-[#FAFAFA]">Payment Successful</h3>
+            <p className="mt-1 text-sm text-[#A3A3A3]">Your fee payment has been recorded.</p>
+            <div className="mt-4 space-y-1.5 rounded-xl bg-[#111111] p-4 text-left text-xs">
               <div className="flex justify-between">
                 <span className="text-[#94A3B8]">Amount</span>
-                <span className="font-semibold text-[#0A1930]">{formatNaira(receipt.amount)}</span>
+                <span className="font-semibold text-[#FAFAFA]">{formatNaira(receipt.amount)}</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-[#94A3B8]">Method</span>
-                <span className="font-semibold text-[#0A1930]">{receipt.method}</span>
+                <span className="font-semibold text-[#FAFAFA]">{receipt.method}</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-[#94A3B8]">Reference</span>
-                <span className="font-mono font-semibold text-[#102A56]">{receipt.reference}</span>
+                <span className="font-mono font-semibold text-[#BFFF3C]">{receipt.reference}</span>
               </div>
             </div>
             <button
               onClick={() => setReceipt(null)}
-              className="mt-5 w-full rounded-xl bg-[#102A56] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#173A72]"
+              className="mt-5 w-full rounded-xl bg-[#BFFF3C] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#171717]"
             >
               Done
             </button>

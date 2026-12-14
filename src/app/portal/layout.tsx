@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function PortalLayout({ children }: { children: React.ReactNode }) {
   return (
     <AuthProvider>
-      <div id="main-content" className="min-h-screen bg-[#F4F7FB]">
+      <div id="main-content" className="min-h-screen bg-[#050505]">
         {children}
       </div>
     </AuthProvider>

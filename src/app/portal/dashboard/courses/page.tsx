@@ -71,7 +71,7 @@ export default function CoursesPage() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search by course code or title…"
               aria-label="Search courses"
-              className="w-full rounded-xl border border-[#E3E8EF] bg-white py-3 pl-11 pr-4 text-sm text-[#344054] focus:border-[#102A56] focus:outline-none focus:ring-1 focus:ring-[#102A56]/15"
+              className="w-full rounded-xl border border-[#2A2A2A] bg-[#111111] py-3 pl-11 pr-4 text-sm text-[#D4D4D4] focus:border-[#BFFF3C] focus:outline-none focus:ring-1 focus:ring-[#BFFF3C]/15"
             />
           </div>
 
@@ -94,23 +94,23 @@ export default function CoursesPage() {
                     const checked = selected.has(course.code);
                     return (
                       <li key={course.code}>
-                        <label className="flex cursor-pointer items-center gap-4 px-5 py-3.5 transition-colors hover:bg-[#F9FBFE] md:px-6">
+                        <label className="flex cursor-pointer items-center gap-4 px-5 py-3.5 transition-colors hover:bg-[#111111] md:px-6">
                           <input
                             type="checkbox"
                             checked={checked}
                             onChange={() => toggle(course.code)}
-                            className="h-5 w-5 shrink-0 rounded border-[#CBD5E1] accent-[#102A56]"
+                            className="h-5 w-5 shrink-0 rounded border-[#CBD5E1] accent-[#BFFF3C]"
                           />
                           <div className="min-w-0 flex-1">
                             <div className="flex flex-wrap items-center gap-2">
-                              <span className="rounded-md bg-[#F4F7FB] px-2 py-0.5 font-mono text-xs font-bold text-[#102A56]">
+                              <span className="rounded-md bg-[#161616] px-2 py-0.5 font-mono text-xs font-bold text-[#BFFF3C]">
                                 {course.code}
                               </span>
-                              <span className="text-sm font-semibold text-[#0A1930]">{course.title}</span>
+                              <span className="text-sm font-semibold text-[#FAFAFA]">{course.title}</span>
                             </div>
                             <p className="mt-0.5 text-xs text-[#94A3B8]">{course.lecturer}</p>
                           </div>
-                          <span className="shrink-0 rounded-full border border-[#E3E8EF] px-2.5 py-0.5 text-xs font-bold text-[#475569]">
+                          <span className="shrink-0 rounded-full border border-[#2A2A2A] px-2.5 py-0.5 text-xs font-bold text-[#A3A3A3]">
                             {course.units} units
                           </span>
                         </label>
@@ -123,7 +123,7 @@ export default function CoursesPage() {
           })}
 
           {filtered.length === 0 && (
-            <Panel className="p-10 text-center text-sm text-[#64748B]">
+            <Panel className="p-10 text-center text-sm text-[#A3A3A3]">
               No courses match “{query}”.
             </Panel>
           )}
@@ -139,7 +139,7 @@ export default function CoursesPage() {
                   <p className="text-[0.68rem] font-bold uppercase tracking-[0.14em] text-[#94A3B8]">
                     Selected Courses
                   </p>
-                  <p className="mt-1 font-display text-3xl font-extrabold text-[#0A1930]">
+                  <p className="mt-1 font-display text-3xl font-extrabold text-[#FAFAFA]">
                     {selectedCourses.length}
                   </p>
                 </div>
@@ -149,7 +149,7 @@ export default function CoursesPage() {
                   </p>
                   <p
                     className={`mt-1 font-display text-3xl font-extrabold ${
-                      withinRange ? "text-[#0A1930]" : "text-red-600"
+                      withinRange ? "text-[#FAFAFA]" : "text-red-600"
                     }`}
                   >
                     {totalUnits}
@@ -158,7 +158,7 @@ export default function CoursesPage() {
               </div>
 
               <div className="mt-4">
-                <div className="mb-1 flex justify-between text-xs text-[#64748B]">
+                <div className="mb-1 flex justify-between text-xs text-[#A3A3A3]">
                   <span>{MIN_UNITS} units min</span>
                   <span>{MAX_UNITS} units max</span>
                 </div>
@@ -174,14 +174,14 @@ export default function CoursesPage() {
 
               <ul className="mt-4 max-h-64 space-y-2 overflow-y-auto pr-1">
                 {selectedCourses.length === 0 && (
-                  <li className="rounded-lg bg-[#F9FBFE] px-3 py-2 text-xs text-[#94A3B8]">
+                  <li className="rounded-lg bg-[#111111] px-3 py-2 text-xs text-[#94A3B8]">
                     No courses selected yet.
                   </li>
                 )}
                 {selectedCourses.map((c) => (
-                  <li key={c.code} className="flex items-center justify-between gap-2 rounded-lg bg-[#F9FBFE] px-3 py-2">
-                    <span className="font-mono text-xs font-bold text-[#102A56]">{c.code}</span>
-                    <span className="text-xs text-[#64748B]">{c.units}u</span>
+                  <li key={c.code} className="flex items-center justify-between gap-2 rounded-lg bg-[#111111] px-3 py-2">
+                    <span className="font-mono text-xs font-bold text-[#BFFF3C]">{c.code}</span>
+                    <span className="text-xs text-[#A3A3A3]">{c.units}u</span>
                   </li>
                 ))}
               </ul>
@@ -202,7 +202,7 @@ export default function CoursesPage() {
               <button
                 onClick={handleSave}
                 disabled={!withinRange}
-                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#102A56,#0A1930)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D4FF4D,#A8E81A)] px-5 py-3 text-sm font-semibold text-black transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0"
               >
                 <IconBook className="h-4 w-4" />
                 {saved ? "Registration Submitted" : "Submit Registration"}
@@ -210,12 +210,12 @@ export default function CoursesPage() {
             </div>
           </Panel>
 
-          <Panel className="bg-[linear-gradient(160deg,#F9FBFE,#F1F5FA)] p-5">
-            <div className="flex items-center gap-2 text-[#A87E34]">
+          <Panel className="bg-[linear-gradient(160deg,#111111,#F1F5FA)] p-5">
+            <div className="flex items-center gap-2 text-[#8FE000]">
               <IconInfo className="h-4 w-4" />
               <p className="text-xs font-bold uppercase tracking-wide">Registration Rules</p>
             </div>
-            <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#64748B]">
+            <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#A3A3A3]">
               <li>• Register between 10th and 28th November, 2025.</li>
               <li>• Minimum {MIN_UNITS} units and maximum {MAX_UNITS} units.</li>
               <li>• Core courses are compulsory for your level.</li>
@@ -223,8 +223,8 @@ export default function CoursesPage() {
             </ul>
           </Panel>
 
-          <div className="flex items-center gap-2 rounded-xl border border-[#E3E8EF] bg-white px-4 py-3 text-xs text-[#64748B]">
-            <IconSparkle className="h-4 w-4 shrink-0 text-[#C9A25B]" />
+          <div className="flex items-center gap-2 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-3 text-xs text-[#A3A3A3]">
+            <IconSparkle className="h-4 w-4 shrink-0 text-[#BFFF3C]" />
             {student.level} Level · {PORTAL.currentSemester} Semester · {PORTAL.session}
           </div>
         </div>

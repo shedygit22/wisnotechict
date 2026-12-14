@@ -808,10 +808,10 @@ export const Chatbot = () => {
 
       {isOpen && (
         <div className="fixed inset-0 z-[61] flex items-end justify-end pr-4 pb-4">
-          <div className="w-full md:w-96 h-[85vh] bg-white border border-[#E3E8EF] rounded-2xl shadow-2xl flex flex-col">
+          <div className="w-full md:w-96 h-[85vh] bg-[#111111] border border-[#2A2A2A] rounded-2xl shadow-2xl flex flex-col">
             <div className="bg-[#0A1930] text-white p-4 rounded-t-2xl flex justify-between items-center">
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded bg-[#102A56] flex items-center justify-center text-xs font-bold">
+                <div className="w-8 h-8 rounded bg-[#BFFF3C] text-black flex items-center justify-center text-xs font-bold">
                   W
                 </div>
                 <span className="font-semibold">Wisnotech Assistant</span>
@@ -838,8 +838,8 @@ export const Chatbot = () => {
                   <div
                     className={`inline-block p-3 rounded-lg ${
                       m.role === "user"
-                        ? "bg-[#102A56] text-white"
-                        : "bg-[#F5F7FA] text-[#344054] border border-[#E3E8EF]"
+                        ? "bg-[#BFFF3C] text-black font-medium"
+                        : "bg-[#1C1C1C] text-[#D4D4D4] border border-[#2A2A2A]"
                     }`}
                   >
                     {m.text}
@@ -847,7 +847,7 @@ export const Chatbot = () => {
                   {m.role === "bot" && i > 0 && speakReplies && (
                     <button
                       onClick={() => void speak(m.text)}
-                      className="mt-1 text-xs text-[#102A56] hover:underline"
+                      className="mt-1 text-xs text-[#BFFF3C] hover:underline"
                     >
                       Listen
                     </button>
@@ -856,14 +856,14 @@ export const Chatbot = () => {
               ))}
               {panelListening && (
                 <div className="mr-auto max-w-[85%]">
-                  <div className="inline-block p-3 rounded-lg bg-[#EEF4FF] text-[#344054] border border-[#BFDBFE] italic animate-pulse">
+                  <div className="inline-block p-3 rounded-lg bg-[#1C1C1C] text-[#D4D4D4] border border-[#2A2A2A] italic animate-pulse">
                     Listening… speak now, then tap Talk again to send.
                   </div>
                 </div>
               )}
               {loading && (
                 <div className="mr-auto">
-                  <div className="inline-block p-3 rounded-lg bg-[#F5F7FA] border border-[#E3E8EF] text-[#344054] animate-pulse">
+                  <div className="inline-block p-3 rounded-lg bg-[#1C1C1C] border border-[#2A2A2A] text-[#D4D4D4] animate-pulse">
                     Typing…
                   </div>
                 </div>
@@ -881,7 +881,7 @@ export const Chatbot = () => {
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors disabled:opacity-50 ${
                     panelListening
                       ? "bg-red-600 text-white border-red-600 animate-pulse"
-                      : "bg-white text-[#102A56] border-[#102A56]/30 hover:bg-[#F5F7FA]"
+                      : "bg-[#1C1C1C] text-[#BFFF3C] border-[#BFFF3C]/30 hover:bg-[#222222]"
                   }`}
                 >
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -897,8 +897,8 @@ export const Chatbot = () => {
                   title="Read assistant replies aloud"
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
                     speakReplies
-                      ? "bg-[#102A56] text-white border-[#102A56]"
-                      : "bg-white text-[#102A56] border-[#102A56]/30 hover:bg-[#F5F7FA]"
+                      ? "bg-[#102A56] text-white border-[#BFFF3C]"
+                      : "bg-[#1C1C1C] text-[#BFFF3C] border-[#BFFF3C]/30 hover:bg-[#222222]"
                   }`}
                 >
                   {speakReplies ? "Voice replies on" : "Voice replies"}
@@ -908,7 +908,7 @@ export const Chatbot = () => {
                   type="button"
                   onClick={openLive}
                   title="Open full-screen live voice conversation"
-                  className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-[#2563EB] via-[#7C3AED] to-[#DB2777] hover:opacity-90 transition-opacity shadow-sm"
+                  className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-black bg-[#BFFF3C] hover:bg-[#D4FF4D] transition-colors shadow-sm"
                 >
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
@@ -918,14 +918,14 @@ export const Chatbot = () => {
               </div>
 
               {voiceError && (
-                <div className="mb-3 p-3 rounded bg-[#FEF3C7] border border-[#FDE68A] text-[#92400E] text-xs">
+                <div className="mb-3 p-3 rounded bg-[#2A2103] border border-[#665200] text-[#FACC15] text-xs">
                   {voiceError}
                 </div>
               )}
 
               <form onSubmit={handleSend} className="flex gap-2">
                 <input
-                  className="flex-1 px-4 py-3 border border-[#E3E8EF] rounded-md text-[#344054] focus:outline-none focus:border-[#102A56]"
+                  className="flex-1 px-4 py-3 border border-[#2A2A2A] bg-[#1C1C1C] rounded-md text-[#EDEDED] placeholder:text-[#737373] focus:outline-none focus:border-[#BFFF3C]"
                   placeholder={panelListening ? "Listening… speak now" : "Type your question, or tap Talk…"}
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
@@ -934,13 +934,13 @@ export const Chatbot = () => {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="px-4 py-3 bg-[#102A56] text-white rounded-md text-sm font-semibold hover:bg-[#0A1930] disabled:opacity-50"
+                  className="px-4 py-3 bg-[#BFFF3C] text-black rounded-md text-sm font-semibold hover:bg-[#0A1930] disabled:opacity-50"
                 >
                   Send
                 </button>
               </form>
               {!aiAvailable && (
-                <div className="mt-3 p-3 rounded bg-[#FEF3C7] border border-[#FDE68A] text-[#92400E] text-xs">
+                <div className="mt-3 p-3 rounded bg-[#2A2103] border border-[#665200] text-[#FACC15] text-xs">
                   AI assistant is currently unavailable. Please contact us on WhatsApp for direct assistance.
                 </div>
               )}

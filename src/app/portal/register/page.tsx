@@ -155,34 +155,34 @@ export default function RegisterPage() {
 
   if (submitted) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#F4F7FB] px-4 py-12">
+      <div className="flex min-h-screen items-center justify-center bg-[#161616] px-4 py-12">
         <Panel className="w-full max-w-lg p-8 text-center">
           <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
             <IconCheck className="h-8 w-8" />
           </span>
-          <h1 className="mt-5 font-display text-2xl font-bold text-[#0A1930]">
+          <h1 className="mt-5 font-display text-2xl font-bold text-[#FAFAFA]">
             Application Submitted
           </h1>
-          <p className="mt-2 text-sm text-[#64748B]">
+          <p className="mt-2 text-sm text-[#A3A3A3]">
             Your application has been received. Keep your application number safe — you will need
             it to check your admission status.
           </p>
-          <div className="mt-5 rounded-xl bg-[#F4F7FB] p-4">
+          <div className="mt-5 rounded-xl bg-[#161616] p-4">
             <p className="text-[0.68rem] font-bold uppercase tracking-[0.14em] text-[#94A3B8]">
               Application Number
             </p>
-            <p className="mt-1 font-mono text-xl font-bold text-[#102A56]">{appNumber}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-[#BFFF3C]">{appNumber}</p>
           </div>
           <div className="mt-6 space-y-3">
             <Link
               href="/portal/login"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#102A56,#0A1930)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D4FF4D,#A8E81A)] px-5 py-3 text-sm font-semibold text-black transition-transform hover:-translate-y-0.5"
             >
               Continue to Sign In <IconArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/portal"
-              className="inline-flex w-full items-center justify-center rounded-xl border border-[#E3E8EF] px-5 py-3 text-sm font-semibold text-[#0A1930] transition-colors hover:bg-[#F5F7FA]"
+              className="inline-flex w-full items-center justify-center rounded-xl border border-[#2A2A2A] px-5 py-3 text-sm font-semibold text-[#FAFAFA] transition-colors hover:bg-[#111111]"
             >
               Back to Portal Home
             </Link>
@@ -196,13 +196,13 @@ export default function RegisterPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F4F7FB]">
-      <header className="border-b border-[#E3E8EF]/80 bg-white/85 backdrop-blur">
+    <div className="min-h-screen bg-[#161616]">
+      <header className="border-b border-[#2A2A2A]/80 bg-[#0B0B0B]/85 backdrop-blur">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-5 py-4">
           <PortalBrand compact />
           <Link
             href="/portal/login"
-            className="text-sm font-semibold text-[#102A56] hover:text-[#A87E34]"
+            className="text-sm font-semibold text-[#BFFF3C] hover:text-[#8FE000]"
           >
             Already registered? Sign in
           </Link>
@@ -211,13 +211,13 @@ export default function RegisterPage() {
 
       <div className="mx-auto max-w-3xl px-4 py-8 md:py-12">
         <div className="mb-6">
-          <p className="text-[0.66rem] font-bold uppercase tracking-[0.18em] text-[#A87E34]">
+          <p className="text-[0.66rem] font-bold uppercase tracking-[0.18em] text-[#8FE000]">
             {PORTAL.session} Admissions
           </p>
-          <h1 className="mt-1 font-display text-2xl font-bold text-[#0A1930] md:text-3xl">
+          <h1 className="mt-1 font-display text-2xl font-bold text-[#FAFAFA] md:text-3xl">
             New Applicant Registration
           </h1>
-          <p className="mt-1.5 text-sm text-[#64748B]">
+          <p className="mt-1.5 text-sm text-[#A3A3A3]">
             Complete the steps below to apply for admission into the University of Lagos.
           </p>
         </div>
@@ -233,24 +233,24 @@ export default function RegisterPage() {
                   <span
                     className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold transition-colors ${
                       done
-                        ? "bg-[#C9A25B] text-[#0A1930]"
+                        ? "bg-[#BFFF3C] text-[#FAFAFA]"
                         : active
-                          ? "bg-[#102A56] text-white"
-                          : "bg-white text-[#94A3B8] border border-[#E3E8EF]"
+                          ? "bg-[#BFFF3C] text-black"
+                          : "bg-[#111111] text-[#94A3B8] border border-[#2A2A2A]"
                     }`}
                   >
                     {done ? <IconCheck className="h-4 w-4" /> : i + 1}
                   </span>
                   <span
                     className={`hidden text-xs font-semibold sm:block ${
-                      active ? "text-[#0A1930]" : "text-[#94A3B8]"
+                      active ? "text-[#FAFAFA]" : "text-[#94A3B8]"
                     }`}
                   >
                     {label}
                   </span>
                 </div>
                 {i < STEPS.length - 1 && (
-                  <span className={`mx-2 h-px flex-1 ${done ? "bg-[#C9A25B]" : "bg-[#E3E8EF]"}`} />
+                  <span className={`mx-2 h-px flex-1 ${done ? "bg-[#BFFF3C]" : "bg-[#2A2A2A]"}`} />
                 )}
               </li>
             );
@@ -363,8 +363,8 @@ export default function RegisterPage() {
                   </div>
                 </Field>
               </div>
-              <p className="mt-4 flex items-start gap-2 rounded-lg bg-[#F4F7FB] px-3.5 py-2.5 text-xs text-[#64748B]">
-                <IconInfo className="mt-0.5 h-4 w-4 shrink-0 text-[#102A56]" />
+              <p className="mt-4 flex items-start gap-2 rounded-lg bg-[#161616] px-3.5 py-2.5 text-xs text-[#A3A3A3]">
+                <IconInfo className="mt-0.5 h-4 w-4 shrink-0 text-[#BFFF3C]" />
                 Your department must belong to the faculty you select.
               </p>
             </div>
@@ -382,8 +382,8 @@ export default function RegisterPage() {
                   <input className="input" value={form.lga} onChange={(e) => set("lga", e.target.value)} placeholder="e.g. Surulere" />
                 </Field>
                 <Field label="Passport Photograph">
-                  <label className="flex cursor-pointer items-center gap-3 rounded-md border border-dashed border-[#CBD5E1] px-4 py-3 text-sm text-[#64748B] transition-colors hover:border-[#102A56] hover:bg-[#F9FBFE]">
-                    <IconUpload className="h-4 w-4 text-[#102A56]" />
+                  <label className="flex cursor-pointer items-center gap-3 rounded-md border border-dashed border-[#CBD5E1] px-4 py-3 text-sm text-[#A3A3A3] transition-colors hover:border-[#BFFF3C] hover:bg-[#111111]">
+                    <IconUpload className="h-4 w-4 text-[#BFFF3C]" />
                     <span className="truncate">{form.photoName || "Click to upload a recent passport"}</span>
                     <input
                       type="file"
@@ -396,7 +396,7 @@ export default function RegisterPage() {
               </div>
 
               <div className="mt-6 border-t border-[#EEF2F8] pt-5">
-                <p className="mb-3 text-sm font-bold text-[#0A1930]">Next of Kin</p>
+                <p className="mb-3 text-sm font-bold text-[#FAFAFA]">Next of Kin</p>
                 <div className="grid gap-4 sm:grid-cols-3">
                   <Field label="Full Name" required error={errors.nextOfKinName}>
                     <input className="input" value={form.nextOfKinName} onChange={(e) => set("nextOfKinName", e.target.value)} placeholder="e.g. Emeka Okonkwo" />
@@ -446,7 +446,7 @@ export default function RegisterPage() {
                   <ReviewRow label="Kin Phone" value={form.nextOfKinPhone} />
                 </ReviewSection>
 
-                <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-[#E3E8EF] bg-[#F9FBFE] px-4 py-3">
+                <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-[#2A2A2A] bg-[#111111] px-4 py-3">
                   <input
                     type="checkbox"
                     checked={declared}
@@ -454,9 +454,9 @@ export default function RegisterPage() {
                       setDeclared(e.target.checked);
                       setErrors((prev) => ({ ...prev, declaration: undefined }));
                     }}
-                    className="mt-0.5 h-4 w-4 accent-[#102A56]"
+                    className="mt-0.5 h-4 w-4 accent-[#BFFF3C]"
                   />
-                  <span className="text-xs leading-relaxed text-[#475569]">
+                  <span className="text-xs leading-relaxed text-[#A3A3A3]">
                     I declare that the information provided is true and complete. I understand that
                     giving false information may lead to the cancellation of my application.
                   </span>
@@ -474,7 +474,7 @@ export default function RegisterPage() {
               type="button"
               onClick={back}
               disabled={step === 0}
-              className="rounded-xl border border-[#E3E8EF] px-5 py-2.5 text-sm font-semibold text-[#0A1930] transition-colors hover:bg-[#F5F7FA] disabled:opacity-40"
+              className="rounded-xl border border-[#2A2A2A] px-5 py-2.5 text-sm font-semibold text-[#FAFAFA] transition-colors hover:bg-[#111111] disabled:opacity-40"
             >
               Back
             </button>
@@ -483,7 +483,7 @@ export default function RegisterPage() {
               <button
                 type="button"
                 onClick={next}
-                className="inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#102A56,#0A1930)] px-6 py-2.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#D4FF4D,#A8E81A)] px-6 py-2.5 text-sm font-semibold text-black transition-transform hover:-translate-y-0.5"
               >
                 Continue <IconArrowRight className="h-4 w-4" />
               </button>
@@ -491,7 +491,7 @@ export default function RegisterPage() {
               <button
                 type="button"
                 onClick={submit}
-                className="inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#E3C88A,#C9A25B)] px-6 py-2.5 text-sm font-bold text-[#0A1930] transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 rounded-xl bg-[linear-gradient(135deg,#BFFF3C,#BFFF3C)] px-6 py-2.5 text-sm font-bold text-black transition-transform hover:-translate-y-0.5"
               >
                 <IconCheck className="h-4 w-4" /> Submit Application
               </button>
@@ -500,7 +500,7 @@ export default function RegisterPage() {
         </Panel>
 
         <p className="mt-5 flex items-center justify-center gap-1.5 text-center text-xs text-[#94A3B8]">
-          <IconSparkle className="h-3.5 w-3.5 text-[#C9A25B]" />
+          <IconSparkle className="h-3.5 w-3.5 text-[#BFFF3C]" />
           Your information is transmitted securely over an encrypted connection.
         </p>
       </div>
@@ -511,10 +511,10 @@ export default function RegisterPage() {
 function StepHeader({ icon, title, desc }: { icon: React.ReactNode; title: string; desc: string }) {
   return (
     <div className="flex items-center gap-3">
-      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#102A56] text-[#E3C88A]">{icon}</span>
+      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#BFFF3C] text-[#BFFF3C]">{icon}</span>
       <div>
-        <h2 className="font-display text-lg font-bold text-[#0A1930]">{title}</h2>
-        <p className="text-xs text-[#64748B]">{desc}</p>
+        <h2 className="font-display text-lg font-bold text-[#FAFAFA]">{title}</h2>
+        <p className="text-xs text-[#A3A3A3]">{desc}</p>
       </div>
     </div>
   );
@@ -535,7 +535,7 @@ function Field({
 }) {
   return (
     <div className={className}>
-      <span className="mb-1.5 block text-sm font-semibold text-[#0A1930]">
+      <span className="mb-1.5 block text-sm font-semibold text-[#FAFAFA]">
         {label}
         {required && <span className="ml-0.5 text-red-500">*</span>}
       </span>
@@ -555,10 +555,10 @@ function ReviewSection({
   children: React.ReactNode;
 }) {
   return (
-    <div className="rounded-xl border border-[#E3E8EF] p-4">
+    <div className="rounded-xl border border-[#2A2A2A] p-4">
       <div className="mb-2 flex items-center justify-between">
-        <p className="text-sm font-bold text-[#0A1930]">{title}</p>
-        <button type="button" onClick={onEdit} className="text-xs font-semibold text-[#102A56] hover:text-[#A87E34]">
+        <p className="text-sm font-bold text-[#FAFAFA]">{title}</p>
+        <button type="button" onClick={onEdit} className="text-xs font-semibold text-[#BFFF3C] hover:text-[#8FE000]">
           Edit
         </button>
       </div>
@@ -571,7 +571,7 @@ function ReviewRow({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex gap-2 py-0.5 text-xs">
       <dt className="shrink-0 text-[#94A3B8]">{label}:</dt>
-      <dd className="font-medium text-[#0A1930]">{value || "—"}</dd>
+      <dd className="font-medium text-[#FAFAFA]">{value || "—"}</dd>
     </div>
   );
 }

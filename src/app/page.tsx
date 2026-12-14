@@ -5,7 +5,6 @@ import { CONTACT_INFO, WHATSAPP_URL, GMAIL_URL, TEL_URL } from "@/types";
 import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
-import { TiltCard } from "@/components/ui/tilt-card";
 
 const HERO_IMAGE = "/images/courses/students-collaborating.jpg";
 
@@ -199,157 +198,96 @@ export default function HomePage() {
 
   return (
     <div className="relative overflow-hidden">
-      {/* Hero */}
-      <section className="hero-surface relative overflow-hidden px-4 pb-16 pt-12 md:pb-24 md:pt-20">
-        <div
-          className="pointer-events-none absolute inset-0 bg-grid opacity-70 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_20%,black,transparent)]"
-          aria-hidden="true"
-        />
-        <div className="hero-orb -right-24 top-10 h-72 w-72 md:h-[26rem] md:w-[26rem]" aria-hidden="true" />
-        <div className="hero-orb hero-orb-secondary -left-32 bottom-0 h-72 w-72" aria-hidden="true" />
+      {/* Hero — full-screen centered, modeled on reference portfolio layout (image only, no video) */}
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0" aria-hidden="true">
+          <img
+            src={HERO_IMAGE}
+            alt=""
+            className="h-full w-full object-cover object-center"
+            loading="eager"
+            width={896}
+            height={1200}
+          />
+          <div className="absolute inset-0 bg-black/60" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.72)_0%,rgba(5,5,5,0.38)_42%,rgba(5,5,5,0.88)_100%)]" />
+          <div className="absolute inset-0 bg-grid-light opacity-40 [mask-image:radial-gradient(ellipse_75%_60%_at_50%_38%,black,transparent)]" />
+        </div>
 
-        <div className="container relative z-10">
-          <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
-            <div>
-              <span
-                className="hero-animate inline-flex items-center gap-2.5 rounded-full border border-[#2A2A2A] bg-[#111111]/80 px-4 py-2 text-[0.7rem] font-bold uppercase tracking-[0.18em] text-[#BFFF3C] shadow-sm backdrop-blur"
-                style={{ animationDelay: "40ms" }}
-              >
-                <span className="eyebrow-dot" />
-                Digital Agency & Training Academy
-              </span>
+        <div className="container relative z-10 flex min-h-[94vh] flex-col items-center justify-center py-28 text-center">
+          <span
+            className="hero-animate inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-black/30 px-5 py-2.5 text-[0.68rem] font-bold uppercase tracking-[0.22em] text-white/80 backdrop-blur"
+            style={{ animationDelay: "40ms" }}
+          >
+            <span className="eyebrow-dot" />
+            Wisnotech — Digital Agency &amp; Training Academy
+          </span>
 
-              <h1
-                className="hero-animate mt-6 max-w-2xl text-[2.4rem] leading-[1.05] text-[#FAFAFA] sm:text-5xl lg:text-[3.9rem]"
-                style={{ animationDelay: "120ms" }}
-              >
-                Technology skills and{" "}
-                <span className="text-gradient-gold">digital solutions</span> for
-                a smarter future.
-              </h1>
+          <h1
+            className="hero-animate mt-8 max-w-4xl text-[2.7rem] font-extrabold leading-[1.04] tracking-tight text-white sm:text-6xl lg:text-[4.6rem]"
+            style={{ animationDelay: "120ms" }}
+          >
+            Technology skills and{" "}
+            <span className="text-gradient-gold">digital solutions</span> for a
+            smarter future.
+          </h1>
 
-              <p
-                className="hero-animate mt-6 max-w-xl text-lg leading-relaxed text-[#A3A3A3]"
-                style={{ animationDelay: "200ms" }}
-              >
-                Wisnotech equips individuals with practical digital skills and
-                helps organizations build software, automate workflows, and use
-                AI to solve real business problems.
-              </p>
+          <p
+            className="hero-animate mt-7 max-w-2xl text-lg leading-relaxed text-white/70"
+            style={{ animationDelay: "200ms" }}
+          >
+            Wisnotech equips individuals with practical digital skills and helps
+            organizations build software, automate workflows, and use AI to
+            solve real business problems.
+          </p>
 
-              <div
-                className="hero-animate mt-8 flex flex-wrap items-center gap-3"
-                style={{ animationDelay: "280ms" }}
-              >
-                <Link href="/courses" className="w-full sm:w-auto">
-                  <Button size="lg" fullWidth className="sm:w-auto">
-                    Explore Training
-                    <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                  </Button>
-                </Link>
-                <Link href="/solutions" className="w-full sm:w-auto">
-                  <Button variant="outline" size="lg" fullWidth className="sm:w-auto">
-                    Build a Solution
-                  </Button>
-                </Link>
-                <a
-                  href={WHATSAPP_URL}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-[#BFFF3C] transition-colors hover:bg-[#111111]/70 sm:w-auto sm:justify-start"
-                >
-                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M12 12a5.855 5.855 0 01-5.855-5.855H14m0 0v1.5m0 0a5.855 5.855 0 015.855 5.855H18m0 0v1.5m0 0a5.855 5.855 0 01-5.855 5.855h-1.5m0 0a5.855 5.855 0 01-5.855-5.855V12m0 0h-1.5m0 0a5.855 5.855 0 015.855-5.855h1.5m0 0a5.855 5.855 0 01-5.855 5.855V12z"></path>
-                  </svg>
-                  WhatsApp Inquiry
-                </a>
-              </div>
-
-              <div
-                className="hero-animate mt-10 grid max-w-lg grid-cols-3 gap-5 border-t border-[#2A2A2A] pt-6"
-                style={{ animationDelay: "360ms" }}
-              >
-                {[
-                  { value: `${allCourses.length}`, label: "Available courses" },
-                  { value: "3", label: "Delivery formats" },
-                  { value: "7", label: "Solution areas" },
-                ].map((stat) => (
-                  <div key={stat.label}>
-                    <p className="font-display text-2xl font-bold text-[#FAFAFA]">
-                      {stat.value}
-                    </p>
-                    <p className="mt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#A3A3A3]">
-                      {stat.label}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div
-              className="hero-animate relative mx-auto w-full max-w-md lg:max-w-none"
-              style={{ animationDelay: "260ms" }}
+          <div
+            className="hero-animate mt-10 flex flex-wrap items-center justify-center gap-3"
+            style={{ animationDelay: "280ms" }}
+          >
+            <Link
+              href="/courses"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#BFFF3C]"
             >
-              <div
-                className="absolute -inset-5 rounded-[2.2rem] bg-[radial-gradient(circle_at_40%_20%,rgba(191,255,60,0.3),transparent_55%),radial-gradient(circle_at_80%_80%,rgba(16,42,86,0.28),transparent_55%)] blur-2xl"
-                aria-hidden="true"
-              />
-              <TiltCard className="relative">
-                <div className="image-frame relative">
-                  <img
-                    src={HERO_IMAGE}
-                    alt="Students in a practical technology training session at Wisnotech Academy"
-                    className="h-[420px] w-full object-cover object-center md:h-[540px]"
-                    loading="eager"
-                    width={896}
-                    height={1200}
-                  />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,17,31,0.02)_35%,rgba(7,17,31,0.72)_100%)]" />
-                  <div className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-3">
-                    <div className="glass-panel rounded-xl px-4 py-3">
-                      <p className="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-white/65">
-                        Wisnotech Academy
-                      </p>
-                      <p className="mt-1 text-sm font-semibold text-white">
-                        Practical, project-based training
-                      </p>
-                    </div>
-                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/25 bg-[#111111]/15 px-3 py-1.5 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#D9FF7A]" />
-                      Now enrolling
-                    </span>
-                  </div>
-                </div>
-              </TiltCard>
+              Explore Training
+            </Link>
+            <Link
+              href="/solutions"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/[0.04] px-8 py-4 text-xs font-bold uppercase tracking-[0.18em] text-white backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:border-white/60 hover:bg-white/10"
+            >
+              Build a Solution
+            </Link>
+          </div>
 
-              <div className="floating-chip absolute -left-4 top-8 hidden items-center gap-2.5 rounded-xl px-4 py-3 md:flex">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#BFFF3C] text-black">
-                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path>
-                  </svg>
-                </span>
-                <div>
-                  <p className="text-xs font-bold text-[#FAFAFA]">Learn by building</p>
-                  <p className="text-[0.65rem] text-[#A3A3A3]">Real projects, real portfolios</p>
-                </div>
-              </div>
+          <a
+            href={WHATSAPP_URL}
+            className="hero-animate mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white/70 transition-colors hover:text-[#BFFF3C]"
+            style={{ animationDelay: "320ms" }}
+          >
+            <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M12 12a5.855 5.855 0 01-5.855-5.855H14m0 0v1.5m0 0a5.855 5.855 0 015.855 5.855V8m0 0a5.855 5.855 0 015.855-5.855V8z"></path>
+            </svg>
+            WhatsApp Inquiry
+          </a>
 
-              <div
-                className="floating-chip absolute -right-3 bottom-24 hidden items-center gap-2.5 rounded-xl px-4 py-3 md:flex"
-                style={{ animationDelay: "-3s" }}
-              >
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#BFFF3C]/15 text-[#8FE000]">
-                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path>
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                  </svg>
-                </span>
-                <div>
-                  <p className="text-xs font-bold text-[#FAFAFA]">Uromi · Online · Hybrid</p>
-                  <p className="text-[0.65rem] text-[#A3A3A3]">Flexible training formats</p>
-                </div>
+          <div
+            className="hero-animate mt-14 grid w-full max-w-xl grid-cols-3 gap-5 border-t border-white/15 pt-7"
+            style={{ animationDelay: "380ms" }}
+          >
+            {[
+              { value: `${allCourses.length}`, label: "Available courses" },
+              { value: "3", label: "Delivery formats" },
+              { value: "7", label: "Solution areas" },
+            ].map((stat) => (
+              <div key={stat.label}>
+                <p className="font-display text-2xl font-bold text-white">
+                  {stat.value}
+                </p>
+                <p className="mt-0.5 text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-white/55">
+                  {stat.label}
+                </p>
               </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

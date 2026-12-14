@@ -69,10 +69,10 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
   if (isLoading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#F4F7FB]">
+      <div className="flex min-h-screen items-center justify-center bg-[#161616]">
         <div className="flex flex-col items-center gap-3">
-          <span className="h-10 w-10 animate-spin rounded-full border-[3px] border-[#E3E8EF] border-t-[#102A56]" />
-          <p className="text-sm font-medium text-[#64748B]">Loading your portal…</p>
+          <span className="h-10 w-10 animate-spin rounded-full border-[3px] border-[#2A2A2A] border-t-[#BFFF3C]" />
+          <p className="text-sm font-medium text-[#A3A3A3]">Loading your portal…</p>
         </div>
       </div>
     );
@@ -94,11 +94,11 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
   const SidebarContent = (
     <div className="flex h-full flex-col">
-      <div className="flex h-16 items-center justify-between border-b border-[#E3E8EF] px-5">
+      <div className="flex h-16 items-center justify-between border-b border-[#2A2A2A] px-5">
         <PortalBrand compact />
         <button
           onClick={() => setMobileOpen(false)}
-          className="rounded-lg p-2 text-[#64748B] hover:bg-[#F5F7FA] lg:hidden"
+          className="rounded-lg p-2 text-[#A3A3A3] hover:bg-[#111111] lg:hidden"
           aria-label="Close menu"
         >
           <IconClose className="h-5 w-5" />
@@ -119,35 +119,35 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 href={href}
                 className={`group relative flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition-all ${
                   active
-                    ? "bg-[#102A56] text-white shadow-[0_12px_24px_-16px_rgba(10,25,48,0.9)]"
-                    : "text-[#475569] hover:bg-[#F4F7FB] hover:text-[#0A1930]"
+                    ? "bg-[#BFFF3C] text-black shadow-[0_12px_24px_-16px_rgba(10,25,48,0.9)]"
+                    : "text-[#A3A3A3] hover:bg-[#161616] hover:text-[#FAFAFA]"
                 }`}
               >
-                <Icon className={`h-[18px] w-[18px] ${active ? "text-[#E3C88A]" : "text-[#64748B] group-hover:text-[#102A56]"}`} />
+                <Icon className={`h-[18px] w-[18px] ${active ? "text-[#BFFF3C]" : "text-[#A3A3A3] group-hover:text-[#BFFF3C]"}`} />
                 <span>{label}</span>
               </Link>
             );
           })}
         </nav>
 
-        <div className="mt-6 rounded-2xl border border-[#E3E8EF] bg-[linear-gradient(160deg,#F9FBFE,#F4F7FB)] p-4">
-          <div className="flex items-center gap-2 text-[#102A56]">
+        <div className="mt-6 rounded-2xl border border-[#2A2A2A] bg-[linear-gradient(160deg,#111111,#161616)] p-4">
+          <div className="flex items-center gap-2 text-[#BFFF3C]">
             <IconShield className="h-4 w-4" />
             <p className="text-xs font-bold uppercase tracking-wide">Need assistance?</p>
           </div>
-          <p className="mt-2 text-xs leading-relaxed text-[#64748B]">
+          <p className="mt-2 text-xs leading-relaxed text-[#A3A3A3]">
             Contact the ICT helpdesk for login or registration issues.
           </p>
           <a
             href="mailto:ict-support@unilag.edu.ng"
-            className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#102A56] hover:text-[#A87E34]"
+            className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#BFFF3C] hover:text-[#8FE000]"
           >
             ict-support@unilag.edu.ng
           </a>
         </div>
       </div>
 
-      <div className="border-t border-[#E3E8EF] p-4">
+      <div className="border-t border-[#2A2A2A] p-4">
         <button
           onClick={handleLogout}
           className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-[#b91c1c] transition-colors hover:bg-red-50"
@@ -160,9 +160,9 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
   );
 
   return (
-    <div className="min-h-screen bg-[#F4F7FB]">
+    <div className="min-h-screen bg-[#161616]">
       {/* Desktop sidebar */}
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-72 border-r border-[#E3E8EF] bg-white lg:block">
+      <aside className="fixed inset-y-0 left-0 z-40 hidden w-72 border-r border-[#2A2A2A] bg-[#111111] lg:block">
         {SidebarContent}
       </aside>
 
@@ -173,12 +173,12 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
       >
         <div
           onClick={() => setMobileOpen(false)}
-          className={`absolute inset-0 bg-[#0A1930]/50 backdrop-blur-sm transition-opacity ${
+          className={`absolute inset-0 bg-[#050505]/50 backdrop-blur-sm transition-opacity ${
             mobileOpen ? "opacity-100" : "opacity-0"
           }`}
         />
         <div
-          className={`absolute inset-y-0 left-0 w-72 bg-white shadow-2xl transition-transform duration-300 ${
+          className={`absolute inset-y-0 left-0 w-72 bg-[#111111] shadow-2xl transition-transform duration-300 ${
             mobileOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
@@ -188,12 +188,12 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
 
       {/* Main column */}
       <div className="lg:pl-72">
-        <header className="sticky top-0 z-30 border-b border-[#E3E8EF]/80 bg-white/85 backdrop-blur-xl">
+        <header className="sticky top-0 z-30 border-b border-[#2A2A2A]/80 bg-[#0B0B0B]/85 backdrop-blur-xl">
           <div className="flex h-16 items-center justify-between gap-4 px-4 md:px-8">
             <div className="flex items-center gap-3">
               <button
                 onClick={() => setMobileOpen(true)}
-                className="rounded-lg border border-[#E3E8EF] p-2 text-[#0A1930] hover:bg-[#F5F7FA] lg:hidden"
+                className="rounded-lg border border-[#2A2A2A] p-2 text-[#FAFAFA] hover:bg-[#111111] lg:hidden"
                 aria-label="Open menu"
               >
                 <IconMenu className="h-5 w-5" />
@@ -202,7 +202,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-[#94A3B8]">
                   UNILAG Student Portal
                 </p>
-                <h1 className="font-display text-lg font-bold text-[#0A1930]">{title}</h1>
+                <h1 className="font-display text-lg font-bold text-[#FAFAFA]">{title}</h1>
               </div>
             </div>
 
@@ -213,30 +213,30 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                   type="search"
                   placeholder="Search portal…"
                   aria-label="Search portal"
-                  className="w-56 rounded-lg border border-[#E3E8EF] py-2 pl-10 pr-3 text-sm text-[#344054] focus:border-[#102A56] focus:outline-none focus:ring-1 focus:ring-[#102A56]/15"
+                  className="w-56 rounded-lg border border-[#2A2A2A] py-2 pl-10 pr-3 text-sm text-[#D4D4D4] focus:border-[#BFFF3C] focus:outline-none focus:ring-1 focus:ring-[#BFFF3C]/15"
                 />
               </div>
 
               <button
-                className="relative rounded-lg border border-[#E3E8EF] p-2 text-[#475569] transition-colors hover:bg-[#F5F7FA]"
+                className="relative rounded-lg border border-[#2A2A2A] p-2 text-[#A3A3A3] transition-colors hover:bg-[#111111]"
                 aria-label="Notifications"
               >
                 <IconBell className="h-5 w-5" />
-                <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-[#C9A25B] ring-2 ring-white" />
+                <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-[#BFFF3C] ring-2 ring-white" />
               </button>
 
               <div className="relative">
                 <button
                   onClick={() => setProfileOpen((v) => !v)}
-                  className="flex items-center gap-2.5 rounded-lg border border-[#E3E8EF] py-1.5 pl-1.5 pr-2.5 transition-colors hover:bg-[#F5F7FA]"
+                  className="flex items-center gap-2.5 rounded-lg border border-[#2A2A2A] py-1.5 pl-1.5 pr-2.5 transition-colors hover:bg-[#111111]"
                   aria-haspopup="menu"
                   aria-expanded={profileOpen}
                 >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[linear-gradient(135deg,#173A72,#0A1930)] text-xs font-bold text-[#E3C88A]">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[linear-gradient(135deg,#171717,#050505)] text-xs font-bold text-[#BFFF3C]">
                     {initials}
                   </span>
                   <span className="hidden text-left leading-tight sm:block">
-                    <span className="block text-xs font-bold text-[#0A1930]">
+                    <span className="block text-xs font-bold text-[#FAFAFA]">
                       {student?.firstName} {student?.lastName}
                     </span>
                     <span className="block text-[0.66rem] text-[#94A3B8]">
@@ -247,23 +247,23 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 </button>
 
                 {profileOpen && (
-                  <div className="absolute right-0 top-full z-40 mt-2 w-52 overflow-hidden rounded-xl border border-[#E3E8EF] bg-white shadow-lift">
-                    <div className="border-b border-[#E3E8EF] px-4 py-3">
-                      <p className="text-sm font-semibold text-[#0A1930]">
+                  <div className="absolute right-0 top-full z-40 mt-2 w-52 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111] shadow-lift">
+                    <div className="border-b border-[#2A2A2A] px-4 py-3">
+                      <p className="text-sm font-semibold text-[#FAFAFA]">
                         {student?.firstName} {student?.lastName}
                       </p>
-                      <p className="text-xs text-[#64748B]">{student?.department}</p>
+                      <p className="text-xs text-[#A3A3A3]">{student?.department}</p>
                     </div>
                     <div className="p-1">
                       <Link
                         href="/portal/dashboard/profile"
-                        className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[#475569] hover:bg-[#F4F7FB]"
+                        className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[#A3A3A3] hover:bg-[#161616]"
                       >
                         <IconUser className="h-4 w-4" /> My Profile
                       </Link>
                       <Link
                         href="/portal/dashboard/documents"
-                        className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[#475569] hover:bg-[#F4F7FB]"
+                        className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-[#A3A3A3] hover:bg-[#161616]"
                       >
                         <IconFile className="h-4 w-4" /> My Documents
                       </Link>
@@ -284,10 +284,10 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
         <main className="mx-auto max-w-6xl px-4 py-6 md:px-8 md:py-8">{children}</main>
 
         <footer className="mx-auto max-w-6xl px-4 pb-8 md:px-8">
-          <div className="flex flex-col items-center justify-between gap-2 border-t border-[#E3E8EF] pt-6 text-xs text-[#94A3B8] md:flex-row">
+          <div className="flex flex-col items-center justify-between gap-2 border-t border-[#2A2A2A] pt-6 text-xs text-[#94A3B8] md:flex-row">
             <p>&copy; {new Date().getFullYear()} University of Lagos. All rights reserved.</p>
             <p className="inline-flex items-center gap-1.5">
-              <IconSparkle className="h-3.5 w-3.5 text-[#C9A25B]" />
+              <IconSparkle className="h-3.5 w-3.5 text-[#BFFF3C]" />
               Powered by UNILAG ICT
             </p>
           </div>

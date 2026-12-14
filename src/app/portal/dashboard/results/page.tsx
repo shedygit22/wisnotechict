@@ -27,7 +27,7 @@ export default function ResultsPage() {
         title="My Results"
         description="View your semester results, grade points and cumulative GPA."
         actions={
-          <button className="inline-flex items-center gap-2 rounded-xl border border-[#E3E8EF] px-4 py-2.5 text-sm font-semibold text-[#0A1930] transition-colors hover:bg-[#F5F7FA]">
+          <button className="inline-flex items-center gap-2 rounded-xl border border-[#2A2A2A] px-4 py-2.5 text-sm font-semibold text-[#FAFAFA] transition-colors hover:bg-[#111111]">
             <IconDownload className="h-4 w-4" /> Download Transcript
           </button>
         }
@@ -47,8 +47,8 @@ export default function ResultsPage() {
             onClick={() => setSelectedId(r.id)}
             className={`rounded-xl border px-4 py-2 text-sm font-semibold transition-all ${
               selectedId === r.id
-                ? "border-[#102A56] bg-[#102A56] text-white"
-                : "border-[#E3E8EF] bg-white text-[#475569] hover:border-[#102A56]/30"
+                ? "border-[#BFFF3C] bg-[#BFFF3C] text-black"
+                : "border-[#2A2A2A] bg-[#111111] text-[#A3A3A3] hover:border-[#BFFF3C]/30"
             }`}
           >
             {r.level} Level · {r.semester} Sem ({r.session})
@@ -75,31 +75,31 @@ export default function ResultsPage() {
             </thead>
             <tbody className="divide-y divide-[#EEF2F8]">
               {current.rows.map((row) => (
-                <tr key={row.code} className="transition-colors hover:bg-[#F9FBFE]">
+                <tr key={row.code} className="transition-colors hover:bg-[#111111]">
                   <td className="px-5 py-3.5 md:px-6">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="rounded-md bg-[#F4F7FB] px-2 py-0.5 font-mono text-xs font-bold text-[#102A56]">
+                      <span className="rounded-md bg-[#161616] px-2 py-0.5 font-mono text-xs font-bold text-[#BFFF3C]">
                         {row.code}
                       </span>
-                      <span className="font-medium text-[#0A1930]">{row.title}</span>
+                      <span className="font-medium text-[#FAFAFA]">{row.title}</span>
                     </div>
                   </td>
-                  <td className="px-5 py-3.5 text-center text-[#475569]">{row.units}</td>
-                  <td className="px-5 py-3.5 text-center font-semibold text-[#0A1930]">{row.score}</td>
+                  <td className="px-5 py-3.5 text-center text-[#A3A3A3]">{row.units}</td>
+                  <td className="px-5 py-3.5 text-center font-semibold text-[#FAFAFA]">{row.score}</td>
                   <td className="px-5 py-3.5 text-center">
                     <Badge tone={gradeTone(row.grade)}>{row.grade}</Badge>
                   </td>
-                  <td className="px-5 py-3.5 text-center font-semibold text-[#0A1930]">{row.points}</td>
+                  <td className="px-5 py-3.5 text-center font-semibold text-[#FAFAFA]">{row.points}</td>
                 </tr>
               ))}
             </tbody>
             <tfoot>
-              <tr className="border-t border-[#E3E8EF] bg-[#F9FBFE]">
-                <td className="px-5 py-3.5 font-bold text-[#0A1930] md:px-6">Total / GPA</td>
-                <td className="px-5 py-3.5 text-center font-bold text-[#0A1930]">{totalUnits}</td>
+              <tr className="border-t border-[#2A2A2A] bg-[#111111]">
+                <td className="px-5 py-3.5 font-bold text-[#FAFAFA] md:px-6">Total / GPA</td>
+                <td className="px-5 py-3.5 text-center font-bold text-[#FAFAFA]">{totalUnits}</td>
                 <td className="px-5 py-3.5" />
                 <td className="px-5 py-3.5" />
-                <td className="px-5 py-3.5 text-center font-display text-base font-extrabold text-[#102A56]">
+                <td className="px-5 py-3.5 text-center font-display text-base font-extrabold text-[#BFFF3C]">
                   {totalPoints} pts
                 </td>
               </tr>
@@ -127,9 +127,9 @@ export default function ResultsPage() {
                     <td className="px-5 py-3 md:px-6">
                       <Badge tone={gradeTone(g.grade)}>{g.grade}</Badge>
                     </td>
-                    <td className="px-5 py-3 text-[#475569]">{g.range}</td>
-                    <td className="px-5 py-3 text-[#64748B]">{g.meaning}</td>
-                    <td className="px-5 py-3 text-right font-semibold text-[#0A1930] md:px-6">{g.points}</td>
+                    <td className="px-5 py-3 text-[#A3A3A3]">{g.range}</td>
+                    <td className="px-5 py-3 text-[#A3A3A3]">{g.meaning}</td>
+                    <td className="px-5 py-3 text-right font-semibold text-[#FAFAFA] md:px-6">{g.points}</td>
                   </tr>
                 ))}
               </tbody>
@@ -137,18 +137,18 @@ export default function ResultsPage() {
           </div>
         </Panel>
 
-        <Panel className="bg-[linear-gradient(160deg,#F9FBFE,#F1F5FA)] p-6">
-          <div className="flex items-center gap-2 text-[#102A56]">
+        <Panel className="bg-[linear-gradient(160deg,#111111,#F1F5FA)] p-6">
+          <div className="flex items-center gap-2 text-[#BFFF3C]">
             <IconChart className="h-4 w-4" />
             <p className="text-xs font-bold uppercase tracking-wide">Academic Standing</p>
           </div>
-          <p className="mt-3 font-display text-3xl font-extrabold text-[#0A1930]">
+          <p className="mt-3 font-display text-3xl font-extrabold text-[#FAFAFA]">
             {student.cgpa >= 4.5 ? "First Class" : student.cgpa >= 3.5 ? "Second Class Upper" : student.cgpa >= 2.5 ? "Second Class Lower" : "Good Standing"}
           </p>
-          <p className="mt-1 text-sm text-[#64748B]">
+          <p className="mt-1 text-sm text-[#A3A3A3]">
             Your cumulative GPA of {student.cgpa.toFixed(2)} places you in good academic standing.
           </p>
-          <div className="mt-4 space-y-2 text-xs text-[#64748B]">
+          <div className="mt-4 space-y-2 text-xs text-[#A3A3A3]">
             <p className="flex items-center gap-2">
               <IconCheck className="h-4 w-4 text-emerald-600" /> No outstanding carries
             </p>

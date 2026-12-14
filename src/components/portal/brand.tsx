@@ -20,32 +20,32 @@ export function Crest({ className = "" }: CrestProps) {
       <defs>
         <linearGradient id="crestNavy" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%" stopColor="#173a72" />
-          <stop offset="100%" stopColor="#0A1930" />
+          <stop offset="100%" stopColor="#050505" />
         </linearGradient>
         <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#E3C88A" />
-          <stop offset="55%" stopColor="#C9A25B" />
-          <stop offset="100%" stopColor="#A87E34" />
+          <stop offset="0%" stopColor="#BFFF3C" />
+          <stop offset="55%" stopColor="#BFFF3C" />
+          <stop offset="100%" stopColor="#8FE000" />
         </linearGradient>
       </defs>
       <circle cx="50" cy="50" r="48" fill="url(#crestNavy)" stroke="url(#crestGold)" strokeWidth="2" />
-      <circle cx="50" cy="50" r="41" fill="none" stroke="#C9A25B" strokeWidth="0.8" opacity="0.55" />
+      <circle cx="50" cy="50" r="41" fill="none" stroke="#BFFF3C" strokeWidth="0.8" opacity="0.55" />
       <path
         d="M50 20 74 28v18c0 15-10 24-24 30-14-6-24-15-24-30V28z"
         fill="none"
-        stroke="#C9A25B"
+        stroke="#BFFF3C"
         strokeWidth="1.6"
         opacity="0.9"
       />
       {/* open book */}
       <path d="M32 52c6-3 12-3 18 0 6-3 12-3 18 0v8c-6-3-12-3-18 0-6-3-12-3-18 0z" fill="#E7D3A4" opacity="0.95" />
-      <path d="M50 52v8" stroke="#0A1930" strokeWidth="1.4" />
+      <path d="M50 52v8" stroke="#050505" strokeWidth="1.4" />
       {/* waves */}
-      <path d="M30 66c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3" stroke="#C9A25B" strokeWidth="2" fill="none" strokeLinecap="round" />
-      <path d="M30 71c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3" stroke="#C9A25B" strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.75" />
+      <path d="M30 66c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3" stroke="#BFFF3C" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <path d="M30 71c4 0 4 3 8 3s4-3 8-3 4 3 8 3 4-3 8-3" stroke="#BFFF3C" strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.75" />
       {/* sun rays */}
-      <circle cx="50" cy="34" r="4" fill="#C9A25B" />
-      <path d="M50 26v-3M50 45v3M42 34h-3M61 34h-3M44 28l-2-2M58 42l2 2M56 28l2-2M44 42l-2 2" stroke="#C9A25B" strokeWidth="1.4" strokeLinecap="round" />
+      <circle cx="50" cy="34" r="4" fill="#BFFF3C" />
+      <path d="M50 26v-3M50 45v3M42 34h-3M61 34h-3M44 28l-2-2M58 42l2 2M56 28l2-2M44 42l-2 2" stroke="#BFFF3C" strokeWidth="1.4" strokeLinecap="round" />
     </svg>
   );
 }
@@ -57,8 +57,8 @@ interface PortalBrandProps {
 }
 
 export function PortalBrand({ className = "", inverted = false, compact = false }: PortalBrandProps) {
-  const title = inverted ? "text-white" : "text-[#0A1930]";
-  const subtitle = inverted ? "text-[#B9C6DA]" : "text-[#64748B]";
+  const title = inverted ? "text-white" : "text-[#FAFAFA]";
+  const subtitle = inverted ? "text-[#B9C6DA]" : "text-[#A3A3A3]";
 
   return (
     <Link href="/portal" className={`flex items-center gap-3 ${className}`}>
