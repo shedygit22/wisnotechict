@@ -36,7 +36,7 @@ export function CourseCard({ course, planned, delay = 0 }: CourseCardProps) {
           className={`absolute left-3 top-3 rounded-full px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] backdrop-blur ${
             planned
               ? "bg-[#050505]/80 text-white"
-              : "bg-[#111111]/90 text-[#0F766E]"
+              : "bg-[#111111]/90 text-[#BFFF3C]"
           }`}
         >
           {planned ? "Planned" : "Available"}

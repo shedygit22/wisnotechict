@@ -78,12 +78,13 @@ export default function ProjectsPage() {
                   <img
                     src={project.image}
                     alt={project.imageAlt}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover brightness-[0.82] contrast-[1.06] saturate-[0.92] transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                     width={600}
                     height={350}
                   />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(7,17,31,0.4)_100%)]" />
+                  <div className="absolute inset-0 bg-black/25" />
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.08)_40%,rgba(5,5,5,0.55)_100%)]" />
                   <span className="absolute left-3 top-3 rounded-full bg-[#050505]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
                     {project.type}
                   </span>

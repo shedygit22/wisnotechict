@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    color-scheme: dark;
     --ink: 5 5 5;
     --deep-navy: 240 240 240;
     --navy: 191 255 60;

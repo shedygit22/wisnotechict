@@ -233,12 +233,13 @@ export default function SolutionsPage() {
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover brightness-[0.78] contrast-[1.06] saturate-[0.94] transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                     width={600}
                     height={350}
                   />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(7,17,31,0.35)_100%)]" />
+                  <div className="absolute inset-0 bg-black/25" />
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.05)_40%,rgba(5,5,5,0.5)_100%)]" />
                   <span className="absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#111111]/90 text-[#BFFF3C] shadow-sm backdrop-blur">
                     <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={solution.icon}></path>

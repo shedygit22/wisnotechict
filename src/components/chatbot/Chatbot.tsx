@@ -897,7 +897,7 @@ export const Chatbot = () => {
                   title="Read assistant replies aloud"
                   className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
                     speakReplies
-                      ? "bg-[#102A56] text-white border-[#BFFF3C]"
+                      ? "bg-[#BFFF3C] text-black border-[#BFFF3C]"
                       : "bg-[#1C1C1C] text-[#BFFF3C] border-[#BFFF3C]/30 hover:bg-[#222222]"
                   }`}
                 >
@@ -991,7 +991,7 @@ export const Chatbot = () => {
                 </p>
                 <button
                   onClick={() => void beginLive()}
-                  className="w-full py-3.5 rounded-full bg-white text-black font-semibold text-sm hover:bg-white/90 transition-colors mb-3"
+                  className="w-full py-3.5 rounded-full bg-[#BFFF3C] text-black font-semibold text-sm hover:bg-[#D4FF4D] transition-colors mb-3"
                 >
                   Allow microphone
                 </button>
@@ -1113,7 +1113,7 @@ export const Chatbot = () => {
                   aria-label="Toggle captions"
                   aria-pressed={captionsOn}
                   className={`h-11 px-4 rounded-full flex items-center gap-2 text-xs font-semibold backdrop-blur transition-colors ${
-                    captionsOn ? "bg-white text-black" : "bg-white/15 text-white hover:bg-white/25"
+                    captionsOn ? "bg-[#BFFF3C] text-black" : "bg-white/15 text-white hover:bg-white/25"
                   }`}
                 >
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
