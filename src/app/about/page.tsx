@@ -208,7 +208,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-t border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-24">
         <div className="container">
           <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] p-7 text-white shadow-lift md:p-10" data-reveal>
             <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />

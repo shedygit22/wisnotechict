@@ -155,21 +155,21 @@ const SELECTED_WORK = [
     title: "School Management System",
     desc: "A demonstration of a student information system with admission portal and administrative dashboard.",
     type: "Demonstration Project",
-    image: "/images/courses/data-processing.svg",
+    image: "/images/projects/school-management.jpg",
     imageAlt: "School management system dashboard demonstration",
   },
   {
     title: "Business Website",
     desc: "A responsive business website built for a professional services organization.",
     type: "Demonstration Project",
-    image: "/images/courses/web-development.svg",
+    image: "/images/projects/business-website.jpg",
     imageAlt: "Business website design demonstration",
   },
   {
     title: "E-commerce Platform",
     desc: "An online store platform with product catalog, cart, and payment integration.",
     type: "Demonstration Project",
-    image: "/images/courses/digital-marketing.svg",
+    image: "/images/projects/ecommerce-platform.jpg",
     imageAlt: "E-commerce platform demonstration",
   },
 ];
@@ -350,7 +350,7 @@ export default function HomePage() {
       </section>
 
       {/* Two journeys */}
-      <section className="relative overflow-hidden border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="relative overflow-hidden border-y border-[#2A2A2A] bg-[#0A0A0A] py-20 md:py-24">
         <div className="pointer-events-none absolute inset-0 bg-grid opacity-40" aria-hidden="true" />
         <div className="container relative">
           <div className="section-header" data-reveal>
@@ -515,7 +515,7 @@ export default function HomePage() {
       </section>
 
       {/* Business solutions */}
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-20 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">For organizations</p>
@@ -651,7 +651,7 @@ export default function HomePage() {
       </section>
 
       {/* Practical learning */}
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-20 md:py-24">
         <div className="container">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div className="relative order-2 lg:order-1" data-reveal>
@@ -747,11 +747,11 @@ export default function HomePage() {
                 data-reveal
                 style={{ transitionDelay: `${idx * 70}ms` }}
               >
-                <div className="relative h-44 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
                   <img
                     src={item.image}
                     alt={item.imageAlt}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                     width={600}
                     height={350}
@@ -777,7 +777,7 @@ export default function HomePage() {
       </section>
 
       {/* What to expect */}
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-20 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-20 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">What to expect</p>

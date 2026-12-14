@@ -32,7 +32,7 @@ const SOLUTION = {
   value:
     "Mobile access to your services, improved user engagement, and a modern channel to reach your audience.",
   imageAlt: "Mobile application development",
-  image: "/images/solutions/mobile-app-development.svg",
+  image: "/images/solutions/mobile-app-development.png",
 };
 
 export async function generateMetadata() {

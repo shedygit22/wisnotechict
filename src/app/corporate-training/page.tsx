@@ -200,7 +200,7 @@ export default function CorporateTrainingPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-20">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
             <p className="eyebrow justify-center">Plan your training</p>

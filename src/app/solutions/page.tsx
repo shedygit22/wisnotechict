@@ -13,7 +13,7 @@ const SOLUTIONS = [
       "Disconnected records, manual administration, and paper-based processes slow down school operations.",
     value:
       "Centralized student records, automated admissions, and streamlined administrative workflows.",
-    image: "/images/courses/data-processing.svg",
+    image: "/images/solutions/school-management-system.png",
     imageAlt: "School management system dashboard interface",
     icon: "M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1M9 13h1m4 0h1M9 17h1m4 0h1",
   },
@@ -25,7 +25,7 @@ const SOLUTIONS = [
     problem: "Generic off-the-shelf tools do not fit your specific business processes.",
     value:
       "Software built for your operations, reducing repetitive work and replacing disconnected spreadsheets.",
-    image: "/images/courses/software-development.svg",
+    image: "/images/solutions/custom-software-development.png",
     imageAlt: "Custom software development environment",
     icon: "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4",
   },
@@ -38,7 +38,7 @@ const SOLUTIONS = [
       "A weak online presence limits customer reach and organizational credibility.",
     value:
       "A digital presence that represents your organization and serves your audience effectively.",
-    image: "/images/courses/web-development.svg",
+    image: "/images/solutions/web-development.png",
     imageAlt: "Website design and development preview",
     icon: "M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18M21 12a9 9 0 11-18 0 9 9 0 0118 0z",
   },
@@ -50,7 +50,7 @@ const SOLUTIONS = [
     problem:
       "Customers increasingly expect mobile access to services and information.",
     value: "Mobile apps that bring your products and services directly to your users.",
-    image: "/images/solutions/mobile-app-development.svg",
+    image: "/images/solutions/mobile-app-development.png",
     imageAlt: "Mobile application design preview",
     icon: "M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2zM11 18h2",
   },
@@ -75,7 +75,7 @@ const SOLUTIONS = [
       "Customer inquiries and routine tasks overwhelm small teams and slow response times.",
     value:
       "AI assistants that handle common queries and qualify leads around the clock.",
-    image: "/images/courses/ai-content-creation.svg",
+    image: "/images/solutions/ai-solutions.png",
     imageAlt: "AI solutions and assistant interface",
     icon: "M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z",
   },
@@ -88,7 +88,7 @@ const SOLUTIONS = [
       "Media houses need flexible platforms to publish and manage content efficiently.",
     value:
       "CMS and publishing tools built for content teams and editorial workflows.",
-    image: "/images/courses/video-editing.svg",
+    image: "/images/solutions/media-and-publishing.png",
     imageAlt: "Media and publishing platform preview",
     icon: "M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M3 8a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z",
   },
@@ -229,17 +229,16 @@ export default function SolutionsPage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 3) * 70}ms` }}
               >
-                <div className="relative h-44 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
+                <div className="relative h-52 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[radial-gradient(circle_at_50%_38%,rgba(191,255,60,0.12),transparent_68%),#0B0B0B]">
                   <img
                     src={solution.image}
                     alt={solution.imageAlt}
-                    className="h-full w-full object-cover brightness-[0.78] contrast-[1.06] saturate-[0.94] transition-transform duration-700 group-hover:scale-105"
+                    className={`h-full w-full p-3 object-contain transition-transform duration-700 group-hover:scale-105 ${solution.image.endsWith(".svg") ? "brightness-[0.85] saturate-[0.92]" : ""}`}
                     loading="lazy"
                     width={600}
                     height={350}
                   />
-                  <div className="absolute inset-0 bg-black/25" />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.05)_40%,rgba(5,5,5,0.5)_100%)]" />
+                  <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,transparent_62%,rgba(5,5,5,0.45)_100%)]" />
                   <span className="absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#111111]/90 text-[#BFFF3C] shadow-sm backdrop-blur">
                     <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d={solution.icon}></path>
@@ -288,7 +287,7 @@ export default function SolutionsPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">Delivery process</p>

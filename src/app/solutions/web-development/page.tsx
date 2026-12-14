@@ -33,7 +33,7 @@ const SOLUTION = {
   value:
     "A digital presence that builds credibility, reaches more customers, and serves your audience 24/7.",
   imageAlt: "Website design and development",
-  image: "/images/courses/web-development.svg",
+  image: "/images/solutions/web-development.png",
 };
 
 export async function generateMetadata() {

@@ -10,7 +10,7 @@ const PROJECTS = [
     description:
       "A demonstration of a student information system with admission portal, attendance tracking, and administrative dashboard for schools.",
     type: "Demonstration Project",
-    image: "/images/courses/data-processing.svg",
+    image: "/images/projects/school-management.jpg",
     imageAlt: "School management system dashboard demonstration",
   },
   {
@@ -19,7 +19,7 @@ const PROJECTS = [
     description:
       "A responsive business website built for a professional services organization, with service pages, contact forms, and mobile-friendly design.",
     type: "Demonstration Project",
-    image: "/images/courses/web-development.svg",
+    image: "/images/projects/business-website.jpg",
     imageAlt: "Business website design demonstration",
   },
   {
@@ -28,7 +28,7 @@ const PROJECTS = [
     description:
       "An online store platform with product catalog, shopping cart, checkout, and order management for a retail business.",
     type: "Demonstration Project",
-    image: "/images/courses/digital-marketing.svg",
+    image: "/images/projects/ecommerce-platform.jpg",
     imageAlt: "E-commerce platform demonstration",
   },
   {
@@ -74,17 +74,16 @@ export default function ProjectsPage() {
                 data-reveal
                 style={{ transitionDelay: `${(idx % 2) * 80}ms` }}
               >
-                <div className="relative h-56 overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111] md:h-64">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-[#2A2A2A] bg-[#111111]">
                   <img
                     src={project.image}
                     alt={project.imageAlt}
-                    className="h-full w-full object-cover brightness-[0.82] contrast-[1.06] saturate-[0.92] transition-transform duration-700 group-hover:scale-105"
+                    className={`h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105 ${project.image.endsWith(".svg") ? "brightness-[0.82] contrast-[1.06] saturate-[0.92]" : ""}`}
                     loading="lazy"
                     width={600}
                     height={350}
                   />
-                  <div className="absolute inset-0 bg-black/25" />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,5,0.08)_40%,rgba(5,5,5,0.55)_100%)]" />
+                  <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,transparent_62%,rgba(5,5,5,0.45)_100%)]" />
                   <span className="absolute left-3 top-3 rounded-full bg-[#050505]/85 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
                     {project.type}
                   </span>
@@ -123,7 +122,7 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-20">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
             <p className="eyebrow justify-center">Your project next</p>

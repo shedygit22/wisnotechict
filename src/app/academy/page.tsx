@@ -180,7 +180,7 @@ export default function AcademyPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-24">
         <div className="container">
           <div className="section-header" data-reveal>
             <p className="eyebrow justify-center">How it works</p>

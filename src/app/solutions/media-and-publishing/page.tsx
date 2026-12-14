@@ -32,7 +32,7 @@ const SOLUTION = {
   value:
     "A publishing platform that helps content teams publish faster, manage content efficiently, and reach their audience effectively.",
   imageAlt: "Media and publishing platform",
-  image: "/images/courses/video-editing.svg",
+  image: "/images/solutions/media-and-publishing.png",
 };
 
 export async function generateMetadata() {

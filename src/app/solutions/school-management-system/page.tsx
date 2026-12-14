@@ -35,7 +35,7 @@ const SOLUTION = {
   value:
     "Reduce repetitive administrative work, improve student records and school operations, and give parents and students secure online access to information.",
   imageAlt: "School management system dashboard interface",
-  image: "/images/courses/data-processing.svg",
+  image: "/images/solutions/school-management-system.png",
 };
 
 export async function generateMetadata() {

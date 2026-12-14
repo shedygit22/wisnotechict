@@ -249,7 +249,7 @@ export default async function CoursePage({ params }: { params: { slug: string } 
               </div>
 
               <div className="grid gap-5 sm:grid-cols-2" data-reveal>
-                <div className="rounded-2xl border border-[#2A2A2A] bg-[#F6F8FC] p-6">
+                <div className="rounded-2xl border border-[#2A2A2A] bg-[#0A0A0A] p-6">
                   <h3 className="text-lg font-bold text-[#FAFAFA]">Practical projects</h3>
                   <ul className="mt-4 space-y-2.5">
                     {course.practicalProjects.map((item) => (

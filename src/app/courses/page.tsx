@@ -176,7 +176,7 @@ export default async function CoursesPage({ searchParams }: CoursesPageProps) {
         </div>
       </section>
 
-      <section className="border-t border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-20">
+      <section className="border-t border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-20">
         <div className="container">
           <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[linear-gradient(145deg,#050505_0%,#171717_60%,#050505_100%)] px-6 py-10 text-center text-white shadow-lift md:px-12 md:py-14" data-reveal>
             <div className="pointer-events-none absolute inset-0 bg-grid-light opacity-50" aria-hidden="true" />

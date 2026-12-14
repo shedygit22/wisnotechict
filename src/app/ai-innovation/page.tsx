@@ -167,7 +167,7 @@ export default function AIInnovationPage() {
         </div>
       </section>
 
-      <section className="border-y border-[#2A2A2A] bg-[#F6F8FC] py-16 md:py-24">
+      <section className="border-y border-[#2A2A2A] bg-[#0A0A0A] py-16 md:py-24">
         <div className="container">
           <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div className="lg:sticky lg:top-28" data-reveal>

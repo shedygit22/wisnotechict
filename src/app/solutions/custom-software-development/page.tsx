@@ -34,7 +34,7 @@ const SOLUTION = {
   value:
     "Replace disconnected spreadsheets with structured systems, reduce repetitive administrative work, and build digital infrastructure that grows with your organization.",
   imageAlt: "Custom software development workflow",
-  image: "/images/courses/software-development.svg",
+  image: "/images/solutions/custom-software-development.png",
 };
 
 export async function generateMetadata() {

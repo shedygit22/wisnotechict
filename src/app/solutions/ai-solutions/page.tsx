@@ -33,7 +33,7 @@ const SOLUTION = {
   value:
     "AI assistants that handle common queries, qualify leads, and free your team to focus on higher-value work — without exaggerated claims.",
   imageAlt: "AI solutions and chatbot",
-  image: "/images/courses/ai-content-creation.svg",
+  image: "/images/solutions/ai-solutions.png",
 };
 
 export async function generateMetadata() {
