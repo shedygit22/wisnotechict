@@ -63,6 +63,7 @@ export const Chatbot = () => {
   const [livePhase, setLivePhase] = React.useState<LivePhase>("starting");
   const [muted, setMuted] = React.useState(false);
   const [captionsOn, setCaptionsOn] = React.useState(true);
+  const [showHelp, setShowHelp] = React.useState(false);
   const [capUser, setCapUser] = React.useState("");
   const [capBot, setCapBot] = React.useState("");
   const [liveError, setLiveError] = React.useState<string | null>(null);
@@ -748,6 +749,14 @@ export const Chatbot = () => {
     if (!next) stopSpeaking();
   };
 
+  // External triggers (e.g. the AI Assistant demo on /projects) can open live voice.
+  React.useEffect(() => {
+    const handler = () => openLive();
+    window.addEventListener("open-live-voice", handler);
+    return () => window.removeEventListener("open-live-voice", handler);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // Stop voice when panel closes / on unmount
   React.useEffect(() => {
     if (!isOpen && !liveOpen) {
@@ -961,20 +970,62 @@ export const Chatbot = () => {
           aria-modal="true"
           aria-label="Live voice conversation"
         >
-          {/* Top bar */}
-          <div className="flex items-center justify-between px-4 sm:px-6 pt-4">
-            <button
-              onClick={endLive}
-              aria-label="Exit live voice"
-              className="w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:text-white hover:bg-white/10 transition-colors"
-            >
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
-              </svg>
-            </button>
-            <div className="text-sm text-white/70 font-medium tracking-wide">Wisnotech Voice</div>
-            <div className="w-10" />
+          {/* Top bar — modeled on ChatGPT Advanced Voice */}
+          <div className="flex items-center justify-between gap-3 px-4 sm:px-6 pt-4">
+            <div className="flex items-center gap-3">
+              <button
+                onClick={endLive}
+                aria-label="Exit live voice"
+                className="w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:text-white hover:bg-white/10 transition-colors"
+              >
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.06] backdrop-blur px-3.5 py-2 text-xs font-medium text-white/90">
+                <svg className="w-4 h-4 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M11 5L6 9H3v6h3l5 4V5zM15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13" />
+                </svg>
+                Wisnotech Voice · AI Assistant
+                <svg className="w-3.5 h-3.5 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </span>
+            </div>
+            <div className="flex items-center gap-1 sm:gap-2">
+              <button
+                onClick={() => setCaptionsOn((v) => !v)}
+                aria-pressed={captionsOn}
+                className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-medium transition-colors ${
+                  captionsOn ? "text-white" : "text-white/45 hover:text-white/80"
+                }`}
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 8H6a2 2 0 00-2 2v4a2 2 0 002 2h4m8-8h-4a2 2 0 00-2 2v4a2 2 0 002 2h4m-6-4h.01M9 12h6" />
+                </svg>
+                <span className="hidden sm:inline">Captions</span>
+              </button>
+              <button
+                onClick={() => setShowHelp((v) => !v)}
+                aria-expanded={showHelp}
+                className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-medium transition-colors ${
+                  showHelp ? "text-white" : "text-white/45 hover:text-white/80"
+                }`}
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8.5 9a4.5 4.5 0 107.3 3.3c-.6.5-1.3 1-1.3 2.2M12 18h.01" />
+                </svg>
+                <span className="hidden sm:inline">Help</span>
+              </button>
+            </div>
           </div>
+          {showHelp && (
+            <p className="voice-fade-up mx-auto mt-3 max-w-md px-6 text-center text-xs leading-relaxed text-white/55">
+              Allow microphone access, then speak. Wisnotech transcribes your
+              voice, answers from our knowledge base, and replies out loud —
+              hands-free until you tap End.
+            </p>
+          )}
 
           {livePhase === "permission" ? (
             /* Permission / error screen */
@@ -1008,32 +1059,39 @@ export const Chatbot = () => {
             </div>
           ) : (
             <>
-              {/* Orb */}
+              {/* Orb — morphing layered blob modeled on ChatGPT Advanced Voice */}
               <div className="flex-1 flex flex-col items-center justify-center px-6 min-h-0">
                 <div className="relative flex items-center justify-center">
+                  <div
+                    aria-hidden="true"
+                    className="absolute h-56 w-56 sm:h-72 sm:w-72 rounded-full bg-indigo-500/30 blur-3xl"
+                  />
                   {livePhase === "listening" && (
                     <>
-                      <div className="voice-ring absolute w-44 h-44 rounded-full border border-sky-300/50" />
-                      <div className="voice-ring-delay absolute w-44 h-44 rounded-full border border-violet-300/40" />
+                      <div className="voice-ring absolute w-48 h-48 sm:w-64 sm:h-64 rounded-full border border-sky-300/40" />
+                      <div className="voice-ring-delay absolute w-48 h-48 sm:w-64 sm:h-64 rounded-full border border-violet-300/30" />
                     </>
                   )}
                   <div
                     ref={orbRef}
-                    className="relative w-44 h-44 sm:w-56 sm:h-56 rounded-full will-change-transform"
+                    className="relative h-48 w-48 will-change-transform sm:h-64 sm:w-64"
                     style={{
-                      background:
-                        livePhase === "muted"
-                          ? "radial-gradient(circle at 35% 30%, #6B7280, #374151 70%)"
-                          : livePhase === "thinking"
-                            ? "radial-gradient(circle at 35% 30%, #93C5FD, #3B82F6 55%, #1D4ED8 100%)"
-                            : "radial-gradient(circle at 35% 30%, #E0F2FE 0%, #7DD3FC 25%, #818CF8 60%, #C026D3 100%)",
-                      boxShadow:
-                        livePhase === "muted"
-                          ? "0 0 60px rgba(107,114,128,0.35)"
-                          : "0 0 80px rgba(129,140,248,0.45), 0 0 160px rgba(192,38,211,0.25)",
-                      opacity: livePhase === "starting" ? 0.6 : 1,
+                      filter: livePhase === "muted" ? "grayscale(1) brightness(0.55)" : undefined,
+                      opacity: livePhase === "starting" ? 0.65 : 1,
                     }}
                   >
+                    <div
+                      className="voice-blob-a absolute inset-0 opacity-95"
+                      style={{ background: "linear-gradient(135deg,#22d3ee 0%,#3b82f6 52%,#8b5cf6 100%)" }}
+                    />
+                    <div
+                      className="voice-blob-b absolute inset-3 opacity-75"
+                      style={{ background: "radial-gradient(circle at 35% 30%, #a5f3fc 0%, #60a5fa 46%, #a78bfa 100%)" }}
+                    />
+                    <div
+                      className="voice-blob-c absolute inset-6 opacity-70"
+                      style={{ background: "radial-gradient(circle at 62% 68%, #ddd6fe 0%, #818cf8 58%, rgba(129,140,248,0) 78%)" }}
+                    />
                     {livePhase === "thinking" && (
                       <div
                         className="voice-thinking-ring absolute inset-0 rounded-full"
@@ -1050,25 +1108,25 @@ export const Chatbot = () => {
                   </div>
                 </div>
 
-                {/* Equalizer bars */}
-                <div className="mt-10 flex items-center gap-1.5 h-8" aria-hidden="true">
+                <div className="mt-9 text-lg font-semibold text-white">{phaseLabel}</div>
+
+                {/* Waveform bars */}
+                <div className="mt-3 flex items-center gap-1 h-6" aria-hidden="true">
                   {[0, 1, 2, 3, 4].map((i) => (
                     <div
                       key={i}
                       ref={(el) => {
                         barRefs.current[i] = el;
                       }}
-                      className={`w-1.5 h-8 rounded-full ${
+                      className={`w-1 h-6 rounded-full ${
                         livePhase === "speaking" || livePhase === "listening"
-                          ? "voice-bar bg-white/80"
+                          ? "voice-bar bg-sky-200/90"
                           : "bg-white/25"
                       }`}
                       style={{ animationDelay: `${i * 0.12}s` }}
                     />
                   ))}
                 </div>
-
-                <div className="mt-4 text-white/60 text-sm">{phaseLabel}</div>
               </div>
 
               {/* Captions */}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Card from "@/components/ui/card";
 import Button from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
+import { AiAssistantDemo } from "@/components/projects/ai-assistant-demo";
 
 const PROJECTS = [
   {
@@ -62,6 +63,11 @@ export default function ProjectsPage() {
           { value: "100%", label: "Clearly labeled" },
         ]}
       />
+
+      {/* AI Assistant live voice demonstration */}
+      <div className="container pt-12 md:pt-16">
+        <AiAssistantDemo />
+      </div>
 
       <section className="py-16 md:py-24">
         <div className="container">
