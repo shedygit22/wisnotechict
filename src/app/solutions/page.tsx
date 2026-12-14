@@ -62,7 +62,7 @@ const SOLUTIONS = [
     problem:
       "Repetitive administrative tasks consume staff time and create avoidable errors.",
     value: "Automated workflows that let your team focus on higher-value work.",
-    image: "/images/courses/business-automation.svg",
+    image: "/images/solutions/business-automation.png",
     imageAlt: "Business automation workflow diagram",
     icon: "M13 10V3L4 14h7v7l9-11h-7z",
   },

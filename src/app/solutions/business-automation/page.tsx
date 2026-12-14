@@ -34,7 +34,7 @@ const SOLUTION = {
   value:
     "Automated workflows that reduce manual effort, eliminate errors, and free your team to focus on higher-value work.",
   imageAlt: "Business automation workflow",
-  image: "/images/courses/business-automation.svg",
+  image: "/images/solutions/business-automation.png",
 };
 
 export async function generateMetadata() {
