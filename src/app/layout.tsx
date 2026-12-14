@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/header";
-import Footer from "@/components/layout/footer";
-import { Chatbot } from "@/components/chatbot/Chatbot";
-import { ScrollReveal } from "@/components/ui/scroll-reveal";
+import { ChromeGate } from "@/components/layout/chrome-gate";
 import { BRAND } from "@/types";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -35,11 +32,7 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        <Header />
-        <main id="main-content">{children}</main>
-        <Footer />
-        <Chatbot />
-        <ScrollReveal />
+        <ChromeGate>{children}</ChromeGate>
       </body>
     </html>
   );
