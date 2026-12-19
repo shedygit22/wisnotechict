@@ -1,6 +1,14 @@
 import Link from "next/link";
 import PageHero from "@/components/layout/page-hero";
 import Button from "@/components/ui/button";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "AI Training & AI Solutions for Business",
+  description:
+    "Practical AI for organizations: AI assistants, customer service automation, sales workflows and team training from Wisnotech, based in Uromi, Edo State, Nigeria.",
+  path: "/ai-innovation",
+});
 
 const AI_SERVICES = [
   {

@@ -11,8 +11,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const course = getCourseBySlug(slug);
   if (!course) return { title: "Course Not Found" };
   return {
-    title: course.seoTitle,
+    title: { absolute: course.seoTitle },
     description: course.seoDescription,
+    alternates: { canonical: `/courses/${course.slug}` },
     openGraph: {
       title: course.seoTitle,
       description: course.seoDescription,
@@ -38,8 +39,40 @@ export default async function CoursePage({ params }: { params: { slug: string } 
   const feeDisplay = course.baseFee ? formatNaira(course.baseFee) : "Request details";
   const faqs = course.faqs.map((faq) => ({ q: faq.question, a: faq.answer }));
 
+  const courseJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: course.name,
+    description: course.shortDescription,
+    url: `${SITE_URL}/courses/${course.slug}`,
+    image: `${SITE_URL}${course.image}`,
+    inLanguage: "en-NG",
+    provider: {
+      "@type": "Organization",
+      name: "Wisnotech Academy",
+      url: `${SITE_URL}/`,
+    },
+    ...(course.baseFee
+      ? {
+          offers: [
+            {
+              "@type": "Offer",
+              category: "Paid",
+              price: course.baseFee,
+              priceCurrency: "NGN",
+              url: `${SITE_URL}/courses/${course.slug}`,
+            },
+          ],
+        }
+      : {}),
+  };
+
   return (
     <div className="relative">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
+      />
       <section className="hero-surface relative overflow-hidden px-4 pb-14 pt-10 md:pb-20 md:pt-12">
         <div
           className="pointer-events-none absolute inset-0 bg-grid opacity-60 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_10%,black,transparent)]"

@@ -1,10 +1,15 @@
-export async function robots() {
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/types";
+
+export async function robots(): Promise<MetadataRoute.Robots> {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
+      // Portal and admin are private application areas, not public content.
+      disallow: ["/portal/", "/admin"],
     },
-    sitemap: "https://wisnotech.vercel.app/sitemap.xml",
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
 

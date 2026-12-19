@@ -6,6 +6,15 @@ import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
 import { HeroSlider } from "@/components/home/hero-slider";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Digital Skills & Tech Solutions in Uromi",
+  absoluteTitle: "Wisnotech | Digital Skills & Tech Solutions in Uromi",
+  description:
+    "Wisnotech is a technology company and training academy in Uromi, Edo State, Nigeria. Learn digital skills and AI, or hire us to build websites, apps, software and automation. Remote services worldwide.",
+  path: "/",
+});
 
 const TOOLS = [
   "HTML5",
@@ -647,7 +656,7 @@ export default function HomePage() {
             <div className="relative order-2 lg:order-1" data-reveal>
               <div className="image-frame">
                 <img
-                  src="/images/courses/web-development.jpg"
+                  src="/images/courses/web-development.webp"
                   alt="Students in practical training sessions building projects and portfolios at Wisnotech Academy"
                   className="h-[420px] w-full object-cover object-center md:h-[500px]"
                   loading="lazy"

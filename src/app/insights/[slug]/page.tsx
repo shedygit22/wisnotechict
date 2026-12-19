@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Button from "@/components/ui/button";
+import { SITE_URL } from "@/types";
 
 const ARTICLES: Record<string, { title: string; category: string; date: string; readTime: string; content: string }> = {
   "digital-skills-for-nigerian-youth": {
@@ -59,7 +60,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!article) return { title: "Article Not Found" };
   return {
     title: article.title,
-    description: `${article.category} • ${article.readTime}`,
+    description: `${article.title} — ${article.category} guide from Wisnotech (${article.readTime}).`,
+    alternates: { canonical: `/insights/${slug}` },
+    openGraph: {
+      title: article.title,
+      description: `${article.category} • ${article.readTime}`,
+      type: "article",
+    },
   };
 }
 
@@ -74,8 +81,26 @@ export default async function InsightArticlePage({ params }: { params: { slug: s
 
   const related = Object.entries(ARTICLES).filter(([key]) => key !== slug);
 
+  const published = new Date(article.date);
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: `${article.category} • ${article.readTime}`,
+    ...(isNaN(published.getTime()) ? {} : { datePublished: published.toISOString() }),
+    author: { "@type": "Organization", name: "Wisnotech" },
+    publisher: { "@type": "Organization", name: "Wisnotech" },
+    mainEntityOfPage: `${SITE_URL}/insights/${slug}`,
+    url: `${SITE_URL}/insights/${slug}`,
+    inLanguage: "en-NG",
+  };
+
   return (
     <div className="relative">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <section className="hero-surface relative overflow-hidden px-4 pb-12 pt-10 md:pb-16 md:pt-12">
         <div
           className="pointer-events-none absolute inset-0 bg-grid opacity-60 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_10%,black,transparent)]"

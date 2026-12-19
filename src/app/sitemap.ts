@@ -1,9 +1,12 @@
+import type { MetadataRoute } from "next";
 import { getAvailableCourses } from "@/lib/courses";
+import { SITE_URL } from "@/types";
 
-export async function generateSitemap() {
-  const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://wisnotech.vercel.app";
+export async function generateSitemap(): Promise<MetadataRoute.Sitemap> {
+  const baseUrl = SITE_URL.replace(/\/$/, "");
 
+  // Public, canonical, indexable pages only.
+  // Excluded on purpose: /portal/*, /admin, /thank-you, /404.
   const staticRoutes = [
     "",
     "/about",
@@ -26,17 +29,14 @@ export async function generateSitemap() {
     "/privacy-policy",
     "/terms",
     "/refund-policy",
-    "/thank-you",
   ].map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: new Date().toISOString(),
+    url: route === "" ? baseUrl : `${baseUrl}${route}`,
     changeFrequency: "weekly" as const,
     priority: route === "" ? 1 : 0.8,
   }));
 
   const courseRoutes = getAvailableCourses().map((course) => ({
     url: `${baseUrl}/courses/${course.slug}`,
-    lastModified: new Date().toISOString(),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -47,7 +47,6 @@ export async function generateSitemap() {
     "school-management-systems-nigeria",
   ].map((slug) => ({
     url: `${baseUrl}/insights/${slug}`,
-    lastModified: new Date().toISOString(),
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));

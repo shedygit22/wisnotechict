@@ -39,10 +39,12 @@ const SOLUTION = {
 
 export async function generateMetadata() {
   return {
-    title: SOLUTION.seoTitle,
+    title: { absolute: SOLUTION.seoTitle },
+    alternates: { canonical: "/solutions/business-automation" },
     description: SOLUTION.seoDescription,
     openGraph: {
-      title: SOLUTION.seoTitle,
+      title: { absolute: SOLUTION.seoTitle },
+    alternates: { canonical: "/solutions/business-automation" },
       description: SOLUTION.seoDescription,
       type: "website",
     },

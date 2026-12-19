@@ -42,4 +42,5 @@ export const BRAND = {
   location: "Uromi, Edo State, Nigeria",
 } as const;
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://wisnotech.vercel.app";
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://wisnotechict.vercel.app";

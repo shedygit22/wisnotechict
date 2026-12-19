@@ -2,6 +2,14 @@ import Link from "next/link";
 import Card from "@/components/ui/card";
 import Button from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Digital Solutions & Software Services",
+  description:
+    "Websites, web and mobile apps, custom software, school management systems, business automation and AI solutions for organizations in Nigeria and worldwide.",
+  path: "/solutions",
+});
 
 const SOLUTIONS = [
   {

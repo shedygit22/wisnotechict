@@ -112,7 +112,7 @@ export const COURSES: Course[] = [
     seoTitle: "Web Design and Development Training | Wisnotech Academy",
     seoDescription:
       "Learn web design and development in Uromi, Edo State. Build responsive websites with HTML, CSS, and JavaScript. Practical, project-based training.",
-    image: "/images/courses/web-development.jpg",
+    image: "/images/courses/web-development.webp",
     imageAlt: "Web development training session at Wisnotech Academy",
   },
   {
@@ -166,7 +166,7 @@ export const COURSES: Course[] = [
     seoTitle: "Graphic Design Training | Wisnotech Academy, Uromi",
     seoDescription:
       "Learn graphic design and visual communication in Uromi, Edo State. Practical training in branding, layout, and design tools.",
-    image: "/images/courses/graphic-design.jpg",
+    image: "/images/courses/graphic-design.webp",
     imageAlt: "Graphic design training at Wisnotech Academy",
   },
   {
@@ -220,7 +220,7 @@ export const COURSES: Course[] = [
     seoTitle: "UI/UX Design Training | Wisnotech Academy",
     seoDescription:
       "Learn UI/UX design in Uromi, Edo State. User research, wireframing, prototyping, and interface design for web and mobile.",
-    image: "/images/courses/ui-ux-design.jpg",
+    image: "/images/courses/ui-ux-design.webp",
     imageAlt: "UI/UX design training session at Wisnotech Academy",
   },
   {
@@ -274,7 +274,7 @@ export const COURSES: Course[] = [
     seoTitle: "Video Editing Training | Wisnotech Academy, Uromi",
     seoDescription:
       "Learn video editing and post-production in Uromi, Edo State. Practical training in Premiere Pro, After Effects, and colour grading.",
-    image: "/images/courses/video-editing.jpg",
+    image: "/images/courses/video-editing.webp",
     imageAlt: "Video editing training at Wisnotech Academy",
   },
   {
@@ -335,7 +335,7 @@ export const COURSES: Course[] = [
     seoTitle: "AI Content Creation Course | Wisnotech Academy",
     seoDescription:
       "Learn AI content creation online. Practical training in generative AI tools for writing, images, audio, and video content.",
-    image: "/images/courses/ai-content-creation.jpg",
+    image: "/images/courses/ai-content-creation.webp",
     imageAlt: "AI content creation training at Wisnotech Academy",
   },
   {
@@ -395,7 +395,7 @@ export const COURSES: Course[] = [
     seoTitle: "Digital Marketing Training | Wisnotech Academy, Uromi",
     seoDescription:
       "Learn digital marketing in Uromi, Edo State. Social media ads, Google Ads, email marketing, and campaign strategy.",
-    image: "/images/courses/digital-marketing.jpg",
+    image: "/images/courses/digital-marketing.webp",
     imageAlt: "Digital marketing training at Wisnotech Academy",
   },
   {
@@ -451,7 +451,7 @@ export const COURSES: Course[] = [
     seoTitle: "Software Development Training | Wisnotech Academy, Uromi",
     seoDescription:
       "Learn software development in Uromi, Edo State. Backend development, databases, APIs, and deployment training.",
-    image: "/images/courses/software-development.jpg",
+    image: "/images/courses/software-development.webp",
     imageAlt: "Software development training at Wisnotech Academy",
   },
   {
@@ -511,7 +511,7 @@ export const COURSES: Course[] = [
     seoTitle: "Business Automation and AI Workflow Training | Wisnotech",
     seoDescription:
       "Learn business automation and AI workflow development. No-code tools, process automation, and AI assistants for businesses.",
-    image: "/images/courses/business-automation.jpg",
+    image: "/images/courses/business-automation.webp",
     imageAlt: "Business automation training at Wisnotech Academy",
   },
   {
@@ -565,7 +565,7 @@ export const COURSES: Course[] = [
     seoTitle: "Microsoft Office and Digital Productivity Training | Wisnotech",
     seoDescription:
       "Learn Microsoft Office and digital productivity skills in Uromi, Edo State. Word, Excel, PowerPoint, and Outlook training.",
-    image: "/images/courses/digital-productivity.jpg",
+    image: "/images/courses/digital-productivity.webp",
     imageAlt: "Digital productivity training at Wisnotech Academy",
   },
   {
@@ -619,7 +619,7 @@ export const COURSES: Course[] = [
     seoTitle: "Data Processing and Digital Office Skills | Wisnotech Academy",
     seoDescription:
       "Learn data processing and digital office skills in Uromi, Edo State. Data entry, Excel, and database administration training.",
-    image: "/images/courses/data-processing.jpg",
+    image: "/images/courses/data-processing.webp",
     imageAlt: "Data processing training at Wisnotech Academy",
   },
 ];

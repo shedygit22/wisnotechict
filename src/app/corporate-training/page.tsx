@@ -2,6 +2,14 @@ import Link from "next/link";
 import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { PageHero } from "@/components/layout/page-hero";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Corporate AI & Technology Training",
+  description:
+    "Custom digital skills and AI training for teams and organizations, delivered in person in Edo State or remotely across Nigeria and internationally by Wisnotech.",
+  path: "/corporate-training",
+});
 
 const TRAINING_AREAS = [
   "Digital skills training for employees",

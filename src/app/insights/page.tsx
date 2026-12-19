@@ -1,6 +1,14 @@
 import Link from "next/link";
 import Card from "@/components/ui/card";
 import { PageHero } from "@/components/layout/page-hero";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Insights & Guides",
+  description:
+    "Practical guides on digital skills, AI tools for small business, and technology for schools from the Wisnotech team in Uromi, Edo State, Nigeria.",
+  path: "/insights",
+});
 
 const ARTICLES = [
   {
@@ -11,7 +19,7 @@ const ARTICLES = [
       "A practical guide to the digital skills that open opportunities for students, graduates, and young professionals in Nigeria.",
     date: "2024-01-15",
     readTime: "5 min read",
-    image: "/images/courses/students-collaborating.jpg",
+    image: "/images/courses/students-collaborating.webp",
     imageAlt: "Students learning digital skills together at Wisnotech Academy",
   },
   {
@@ -22,7 +30,7 @@ const ARTICLES = [
       "How small businesses can use AI tools for customer service, content creation, and workflow automation without technical complexity.",
     date: "2024-02-10",
     readTime: "6 min read",
-    image: "/images/courses/ai-content-creation.jpg",
+    image: "/images/courses/ai-content-creation.webp",
     imageAlt: "Content creator using AI tools for a small business",
   },
   {
@@ -33,7 +41,7 @@ const ARTICLES = [
       "The benefits of digitizing student records, admissions, and administration for Nigerian schools.",
     date: "2024-03-05",
     readTime: "7 min read",
-    image: "/images/courses/data-processing.jpg",
+    image: "/images/courses/data-processing.webp",
     imageAlt: "Administrator working with digital records on a computer",
   },
 ];

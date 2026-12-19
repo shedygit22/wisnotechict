@@ -3,6 +3,14 @@ import Card from "@/components/ui/card";
 import Button from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
 import { AiAssistantDemo } from "@/components/projects/ai-assistant-demo";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Projects & Demonstrations",
+  description:
+    "Demonstration projects by Wisnotech: school management systems, business websites, e-commerce platforms and AI assistants. Each project is clearly labeled as a demonstration.",
+  path: "/projects",
+});
 
 const PROJECTS = [
   {

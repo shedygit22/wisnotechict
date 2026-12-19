@@ -1,4 +1,12 @@
 import Link from "next/link";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Technology Courses & Training",
+  description:
+    "Browse Wisnotech Academy courses in web development, graphic design, UI/UX, video editing, AI content creation, digital marketing and more. Fees and duration shown.",
+  path: "/courses",
+});
 import {
   getAvailableCourses,
   getPlannedCourses,

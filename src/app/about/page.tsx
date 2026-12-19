@@ -2,6 +2,14 @@ import Link from "next/link";
 import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { PageHero } from "@/components/layout/page-hero";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "About Us",
+  description:
+    "Who Wisnotech is: a technology company and digital training academy based in Uromi, Edo State, Nigeria, serving individuals, businesses, schools and organizations locally and worldwide.",
+  path: "/about",
+});
 import {
   CONTACT_INFO,
   WHATSAPP_URL,

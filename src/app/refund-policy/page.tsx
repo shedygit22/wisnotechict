@@ -1,3 +1,11 @@
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Refund and Cancellation Policy",
+  description: "Refund and cancellation terms for Wisnotech Academy courses and Wisnotech digital projects.",
+  path: "/refund-policy",
+});
+
 export default function RefundPolicyPage() {
   return (
     <section className="px-4 py-16">

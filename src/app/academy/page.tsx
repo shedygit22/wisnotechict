@@ -4,6 +4,14 @@ import Button from "@/components/ui/button";
 import Card from "@/components/ui/card";
 import { PageHero } from "@/components/layout/page-hero";
 import { CourseCard } from "@/components/courses/course-card";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Digital Skills Academy in Uromi, Edo State",
+  description:
+    "Practical, project-based technology training at Wisnotech Academy in Uromi, Edo State: web development, design, AI content creation, video editing and more. In-person, online and hybrid.",
+  path: "/academy",
+});
 import { TiltCard } from "@/components/ui/tilt-card";
 
 const TRAINING_GROUPS = [
@@ -100,7 +108,7 @@ export default function AcademyPage() {
             <TiltCard className="relative">
               <div className="image-frame">
                 <img
-                  src="/images/courses/students-collaborating.jpg"
+                  src="/images/courses/students-collaborating.webp"
                   alt="Students collaborating during a practical technology training session at Wisnotech Academy"
                   className="h-[420px] w-full object-cover object-center md:h-[500px]"
                   loading="eager"

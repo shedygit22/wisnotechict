@@ -1,5 +1,9 @@
 import Link from "next/link";
 import Button from "@/components/ui/button";
+export const metadata = {
+  title: "Thank You",
+  robots: { index: false, follow: true },
+};
 
 export default function ThankYouPage() {
   return (

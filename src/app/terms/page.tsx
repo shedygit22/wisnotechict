@@ -1,3 +1,11 @@
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Terms and Conditions",
+  description: "The terms that apply when you use the Wisnotech website or enroll in a Wisnotech Academy course.",
+  path: "/terms",
+});
+
 export default function TermsPage() {
   return (
     <section className="px-4 py-16">
