@@ -10,6 +10,9 @@ const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope" });
 export const metadata: Metadata = {
   title: BRAND.name,
   description: BRAND.positioning,
+  verification: {
+    google: "googlec54dac0562a8c846.html",
+  },
   openGraph: {
     title: `${BRAND.name} — ${BRAND.tagline}`,
     description: BRAND.positioning,
