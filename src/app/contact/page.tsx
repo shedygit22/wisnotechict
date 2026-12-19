@@ -92,6 +92,10 @@ export default function ContactPage() {
                 For the quickest response, message us on WhatsApp. For detailed
                 proposals or documentation, email is best.
               </p>
+              <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 px-3 py-1 text-xs font-semibold text-[#BFFF3C]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#BFFF3C]" aria-hidden="true" />
+                Open 24/7 for enquiries
+              </p>
 
               <div className="mt-7 space-y-3">
                 {CONTACT_METHODS.map((method) => {
@@ -125,7 +129,7 @@ export default function ContactPage() {
               </div>
 
               <div className="mt-6 rounded-2xl border border-[#BFFF3C]/25 bg-[#BFFF3C]/10 px-5 py-4">
-                <p className="text-sm leading-relaxed text-[#7A5A22]">
+                <p className="text-sm leading-relaxed text-[#D9FF7A]">
                   <strong className="font-bold">Note:</strong> {BRAND.name} does
                   not publish fixed prices for bespoke software. Projects are
                   quoted after a requirements assessment.
